@@ -49,11 +49,10 @@ def build(entries, menu: str, version: int) -> str:
     out = [
         f"# Spamhaus DROP (IPv{version}) converted for RouterOS - {len(entries)} entries",
         f"{menu} remove [find list={LIST_NAME}]",
-        menu,
     ]
     for cidr, sbl in entries:
-        comment = f" comment={sbl}" if sbl else ""
-        out.append(f"add list={LIST_NAME} address={cidr}{comment}")
+        comment = f' comment="{sbl}"' if sbl else ""
+        out.append(f"{menu} add list={LIST_NAME} address={cidr}{comment}")
     return "\n".join(out) + "\n"
 
 
