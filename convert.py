@@ -68,8 +68,16 @@ def main() -> int:
         else:
             text = fetch(url)
 
-        entries = sorted(set(parse(text, version)),
-                         key=lambda e: ipaddress.ip_network(e[0]))
+        # RouterOS refuses two entries with the same list+address, so
+        # deduplicate by network and merge the SBL ids into one comment.
+        merged = {}
+        for cidr, sbl in parse(text, version):
+            ids = merged.setdefault(cidr, [])
+            if sbl and sbl not in ids:
+                ids.append(sbl)
+        entries = [(c, ",".join(ids)) for c, ids in
+                   sorted(merged.items(),
+                          key=lambda kv: ipaddress.ip_network(kv[0]))]
         # Safety: a broken/empty download must never wipe the router's list.
         if len(entries) < min_entries:
             print(f"ERROR: {url}: only {len(entries)} entries "
