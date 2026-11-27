@@ -1,93 +1,92 @@
 # Spamhaus DROP (IPv6) converted for RouterOS - 90 entries
 /ipv6 firewall address-list remove [find list=spamhaus-drop]
-/ipv6 firewall address-list
-add list=spamhaus-drop address=2001:678:254::/48 comment=SBL697648
-add list=spamhaus-drop address=2001:678:6c0::/48 comment=SBL624855
-add list=spamhaus-drop address=2001:678:6c4::/48 comment=SBL626637
-add list=spamhaus-drop address=2001:678:724::/48 comment=SBL631364
-add list=spamhaus-drop address=2001:678:738::/48 comment=SBL635837
-add list=spamhaus-drop address=2001:678:73c::/48 comment=SBL618306
-add list=spamhaus-drop address=2001:678:754::/48 comment=SBL430383
-add list=spamhaus-drop address=2001:678:758::/48 comment=SBL618312
-add list=spamhaus-drop address=2001:678:770::/48 comment=SBL619324
-add list=spamhaus-drop address=2001:678:780::/48 comment=SBL619747
-add list=spamhaus-drop address=2001:678:788::/48 comment=SBL618311
-add list=spamhaus-drop address=2001:678:c5c::/48 comment=SBL634452
-add list=spamhaus-drop address=2001:678:e38::/48 comment=SBL619318
-add list=spamhaus-drop address=2001:678:e4c::/48 comment=SBL623571
-add list=spamhaus-drop address=2001:678:11b8::/48 comment=SBL699751
-add list=spamhaus-drop address=2001:67c:508::/48 comment=SBL679052
-add list=spamhaus-drop address=2001:67c:f38::/48 comment=SBL675589
-add list=spamhaus-drop address=2001:67c:2dbc::/48 comment=SBL675591
-add list=spamhaus-drop address=2001:43f8:a21::/48 comment=SBL694560
-add list=spamhaus-drop address=2401:1760::/48 comment=SBL655827
-add list=spamhaus-drop address=2401:c580::/32 comment=SBL246818
-add list=spamhaus-drop address=2402:6680::/32 comment=SBL310886
-add list=spamhaus-drop address=2405:9fc0:1::/48 comment=SBL648396
-add list=spamhaus-drop address=2405:b180::/32 comment=SBL312915
-add list=spamhaus-drop address=2405:e880::/32 comment=SBL327648
-add list=spamhaus-drop address=2602:f9bb::/36 comment=SBL679675
-add list=spamhaus-drop address=2602:fa5d::/36 comment=SBL701052
-add list=spamhaus-drop address=2602:ff84::/36 comment=SBL700865
-add list=spamhaus-drop address=2602:ffa0::/36 comment=SBL262027
-add list=spamhaus-drop address=2604:be0:fff0::/44 comment=SBL683025
-add list=spamhaus-drop address=2607:d100::/32 comment=SBL347495
-add list=spamhaus-drop address=2607:f2d0::/32 comment=SBL287940
-add list=spamhaus-drop address=2803:4860::/32 comment=SBL676057
-add list=spamhaus-drop address=2803:5380:ffff::/48 comment=SBL262056
-add list=spamhaus-drop address=2803:8700::/32 comment=SBL389795
-add list=spamhaus-drop address=2a00:4c80::/29 comment=SBL303520
-add list=spamhaus-drop address=2a04:5200:5977::/48 comment=SBL655362
-add list=spamhaus-drop address=2a05:b0c6:a000::/39 comment=SBL639450
-add list=spamhaus-drop address=2a05:b0c6:a200::/39 comment=SBL639451
-add list=spamhaus-drop address=2a05:b0c7:6000::/36 comment=SBL639452
-add list=spamhaus-drop address=2a05:f680::/32 comment=SBL692420
-add list=spamhaus-drop address=2a05:f681::/32 comment=SBL692421
-add list=spamhaus-drop address=2a05:f682::/32 comment=SBL692422
-add list=spamhaus-drop address=2a05:f686::/32 comment=SBL692423
-add list=spamhaus-drop address=2a06:e80:3000::/36 comment=SBL594400
-add list=spamhaus-drop address=2a06:b440::/29 comment=SBL654213
-add list=spamhaus-drop address=2a06:d240::/29 comment=SBL303521
-add list=spamhaus-drop address=2a07:4180::/29 comment=SBL463002
-add list=spamhaus-drop address=2a07:5780::/29 comment=SBL303524
-add list=spamhaus-drop address=2a07:6800::/29 comment=SBL300238
-add list=spamhaus-drop address=2a07:7700::/29 comment=SBL342975
-add list=spamhaus-drop address=2a07:9b80::/29 comment=SBL342980
-add list=spamhaus-drop address=2a07:b300::/29 comment=SBL335961
-add list=spamhaus-drop address=2a09:ac80::/29 comment=SBL494347
-add list=spamhaus-drop address=2a0a:c00::/29 comment=SBL311394
-add list=spamhaus-drop address=2a0a:53c0:938::/48 comment=SBL635702
-add list=spamhaus-drop address=2a0a:6240::/29 comment=SBL353065
-add list=spamhaus-drop address=2a0b:3e80::/29 comment=SBL340167
-add list=spamhaus-drop address=2a0b:7ec0::/29 comment=SBL689991
-add list=spamhaus-drop address=2a0b:88c0:16::/48 comment=SBL689998
-add list=spamhaus-drop address=2a0b:88c0:32::/48 comment=SBL689999
-add list=spamhaus-drop address=2a0d:6c2::/32 comment=SBL635654
-add list=spamhaus-drop address=2a0d:c700::/29 comment=SBL389715
-add list=spamhaus-drop address=2a0d:e7c7:ffff::/48 comment=SBL494346
-add list=spamhaus-drop address=2a0e:b107:1a10::/44 comment=SBL647147
-add list=spamhaus-drop address=2a0f:1580::/32 comment=SBL692425
-add list=spamhaus-drop address=2a10:2f01:215::/48 comment=SBL647148
-add list=spamhaus-drop address=2a10:9700::/29 comment=SBL635189
-add list=spamhaus-drop address=2a11:2081::/32 comment=SBL689992
-add list=spamhaus-drop address=2a11:6502::/32 comment=SBL689993
-add list=spamhaus-drop address=2a11:9880::/32 comment=SBL689994
-add list=spamhaus-drop address=2a11:c102::/32 comment=SBL689995
-add list=spamhaus-drop address=2a11:f080::/32 comment=SBL683237
-add list=spamhaus-drop address=2a11:f081::/32 comment=SBL683238
-add list=spamhaus-drop address=2a11:f082::/32 comment=SBL683239
-add list=spamhaus-drop address=2a11:f083::/32 comment=SBL683240
-add list=spamhaus-drop address=2a11:f084::/32 comment=SBL688278
-add list=spamhaus-drop address=2a12:2640::/29 comment=SBL639454
-add list=spamhaus-drop address=2a12:6740::/30 comment=SBL654214
-add list=spamhaus-drop address=2a12:a800:1::/48 comment=SBL687517
-add list=spamhaus-drop address=2a12:a800:7::/48 comment=SBL687518
-add list=spamhaus-drop address=2a12:a800:8::/48 comment=SBL687519
-add list=spamhaus-drop address=2a13:df84::/32 comment=SBL641929
-add list=spamhaus-drop address=2a13:df87:b600::/39 comment=SBL639437
-add list=spamhaus-drop address=2a13:ef45::/32 comment=SBL639438
-add list=spamhaus-drop address=2a14:7c2::/32 comment=SBL648565
-add list=spamhaus-drop address=2a14:7c3::/32 comment=SBL641930
-add list=spamhaus-drop address=2a14:8000::/29 comment=SBL690641
-add list=spamhaus-drop address=2a14:c380:11::/48 comment=SBL688279
-add list=spamhaus-drop address=2a14:c380:12::/48 comment=SBL688015
+/ipv6 firewall address-list add list=spamhaus-drop address=2001:678:254::/48 comment="SBL697648"
+/ipv6 firewall address-list add list=spamhaus-drop address=2001:678:6c0::/48 comment="SBL624855"
+/ipv6 firewall address-list add list=spamhaus-drop address=2001:678:6c4::/48 comment="SBL626637"
+/ipv6 firewall address-list add list=spamhaus-drop address=2001:678:724::/48 comment="SBL631364"
+/ipv6 firewall address-list add list=spamhaus-drop address=2001:678:738::/48 comment="SBL635837"
+/ipv6 firewall address-list add list=spamhaus-drop address=2001:678:73c::/48 comment="SBL618306"
+/ipv6 firewall address-list add list=spamhaus-drop address=2001:678:754::/48 comment="SBL430383"
+/ipv6 firewall address-list add list=spamhaus-drop address=2001:678:758::/48 comment="SBL618312"
+/ipv6 firewall address-list add list=spamhaus-drop address=2001:678:770::/48 comment="SBL619324"
+/ipv6 firewall address-list add list=spamhaus-drop address=2001:678:780::/48 comment="SBL619747"
+/ipv6 firewall address-list add list=spamhaus-drop address=2001:678:788::/48 comment="SBL618311"
+/ipv6 firewall address-list add list=spamhaus-drop address=2001:678:c5c::/48 comment="SBL634452"
+/ipv6 firewall address-list add list=spamhaus-drop address=2001:678:e38::/48 comment="SBL619318"
+/ipv6 firewall address-list add list=spamhaus-drop address=2001:678:e4c::/48 comment="SBL623571"
+/ipv6 firewall address-list add list=spamhaus-drop address=2001:678:11b8::/48 comment="SBL699751"
+/ipv6 firewall address-list add list=spamhaus-drop address=2001:67c:508::/48 comment="SBL679052"
+/ipv6 firewall address-list add list=spamhaus-drop address=2001:67c:f38::/48 comment="SBL675589"
+/ipv6 firewall address-list add list=spamhaus-drop address=2001:67c:2dbc::/48 comment="SBL675591"
+/ipv6 firewall address-list add list=spamhaus-drop address=2001:43f8:a21::/48 comment="SBL694560"
+/ipv6 firewall address-list add list=spamhaus-drop address=2401:1760::/48 comment="SBL655827"
+/ipv6 firewall address-list add list=spamhaus-drop address=2401:c580::/32 comment="SBL246818"
+/ipv6 firewall address-list add list=spamhaus-drop address=2402:6680::/32 comment="SBL310886"
+/ipv6 firewall address-list add list=spamhaus-drop address=2405:9fc0:1::/48 comment="SBL648396"
+/ipv6 firewall address-list add list=spamhaus-drop address=2405:b180::/32 comment="SBL312915"
+/ipv6 firewall address-list add list=spamhaus-drop address=2405:e880::/32 comment="SBL327648"
+/ipv6 firewall address-list add list=spamhaus-drop address=2602:f9bb::/36 comment="SBL679675"
+/ipv6 firewall address-list add list=spamhaus-drop address=2602:fa5d::/36 comment="SBL701052"
+/ipv6 firewall address-list add list=spamhaus-drop address=2602:ff84::/36 comment="SBL700865"
+/ipv6 firewall address-list add list=spamhaus-drop address=2602:ffa0::/36 comment="SBL262027"
+/ipv6 firewall address-list add list=spamhaus-drop address=2604:be0:fff0::/44 comment="SBL683025"
+/ipv6 firewall address-list add list=spamhaus-drop address=2607:d100::/32 comment="SBL347495"
+/ipv6 firewall address-list add list=spamhaus-drop address=2607:f2d0::/32 comment="SBL287940"
+/ipv6 firewall address-list add list=spamhaus-drop address=2803:4860::/32 comment="SBL676057"
+/ipv6 firewall address-list add list=spamhaus-drop address=2803:5380:ffff::/48 comment="SBL262056"
+/ipv6 firewall address-list add list=spamhaus-drop address=2803:8700::/32 comment="SBL389795"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a00:4c80::/29 comment="SBL303520"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a04:5200:5977::/48 comment="SBL655362"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a05:b0c6:a000::/39 comment="SBL639450"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a05:b0c6:a200::/39 comment="SBL639451"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a05:b0c7:6000::/36 comment="SBL639452"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a05:f680::/32 comment="SBL692420"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a05:f681::/32 comment="SBL692421"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a05:f682::/32 comment="SBL692422"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a05:f686::/32 comment="SBL692423"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a06:e80:3000::/36 comment="SBL594400"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a06:b440::/29 comment="SBL654213"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a06:d240::/29 comment="SBL303521"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a07:4180::/29 comment="SBL463002"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a07:5780::/29 comment="SBL303524"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a07:6800::/29 comment="SBL300238"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a07:7700::/29 comment="SBL342975"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a07:9b80::/29 comment="SBL342980"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a07:b300::/29 comment="SBL335961"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a09:ac80::/29 comment="SBL494347"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a0a:c00::/29 comment="SBL311394"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a0a:53c0:938::/48 comment="SBL635702"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a0a:6240::/29 comment="SBL353065"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a0b:3e80::/29 comment="SBL340167"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a0b:7ec0::/29 comment="SBL689991"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a0b:88c0:16::/48 comment="SBL689998"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a0b:88c0:32::/48 comment="SBL689999"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a0d:6c2::/32 comment="SBL635654"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a0d:c700::/29 comment="SBL389715"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a0d:e7c7:ffff::/48 comment="SBL494346"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a0e:b107:1a10::/44 comment="SBL647147"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a0f:1580::/32 comment="SBL692425"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a10:2f01:215::/48 comment="SBL647148"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a10:9700::/29 comment="SBL635189"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a11:2081::/32 comment="SBL689992"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a11:6502::/32 comment="SBL689993"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a11:9880::/32 comment="SBL689994"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a11:c102::/32 comment="SBL689995"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a11:f080::/32 comment="SBL683237"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a11:f081::/32 comment="SBL683238"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a11:f082::/32 comment="SBL683239"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a11:f083::/32 comment="SBL683240"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a11:f084::/32 comment="SBL688278"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a12:2640::/29 comment="SBL639454"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a12:6740::/30 comment="SBL654214"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a12:a800:1::/48 comment="SBL687517"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a12:a800:7::/48 comment="SBL687518"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a12:a800:8::/48 comment="SBL687519"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a13:df84::/32 comment="SBL641929"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a13:df87:b600::/39 comment="SBL639437"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a13:ef45::/32 comment="SBL639438"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a14:7c2::/32 comment="SBL648565"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a14:7c3::/32 comment="SBL641930"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a14:8000::/29 comment="SBL690641"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a14:c380:11::/48 comment="SBL688279"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a14:c380:12::/48 comment="SBL688015"

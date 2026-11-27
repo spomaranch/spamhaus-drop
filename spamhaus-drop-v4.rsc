@@ -1,1740 +1,1739 @@
 # Spamhaus DROP (IPv4) converted for RouterOS - 1737 entries
 /ip firewall address-list remove [find list=spamhaus-drop]
-/ip firewall address-list
-add list=spamhaus-drop address=1.10.16.0/20 comment=SBL256894
-add list=spamhaus-drop address=1.19.0.0/16 comment=SBL434604
-add list=spamhaus-drop address=1.32.128.0/18 comment=SBL286275
-add list=spamhaus-drop address=2.26.75.0/24 comment=SBL698389
-add list=spamhaus-drop address=2.27.5.0/24 comment=SBL698390
-add list=spamhaus-drop address=2.27.62.0/24 comment=SBL699649
-add list=spamhaus-drop address=2.56.192.0/22 comment=SBL459831
-add list=spamhaus-drop address=2.57.122.0/24 comment=SBL636050
-add list=spamhaus-drop address=2.57.232.0/23 comment=SBL538946
-add list=spamhaus-drop address=2.57.234.0/23 comment=SBL538947
-add list=spamhaus-drop address=2.58.56.0/24 comment=SBL696366
-add list=spamhaus-drop address=2.59.152.0/24 comment=SBL697455
-add list=spamhaus-drop address=2.59.153.0/24 comment=SBL697501
-add list=spamhaus-drop address=5.42.92.0/24 comment=SBL625300
-add list=spamhaus-drop address=5.101.86.0/24 comment=SBL694579
-add list=spamhaus-drop address=5.105.220.0/24 comment=SBL627956
-add list=spamhaus-drop address=5.175.169.0/24 comment=SBL699722
-add list=spamhaus-drop address=5.175.182.0/24 comment=SBL700511
-add list=spamhaus-drop address=5.175.189.0/24 comment=SBL699033
-add list=spamhaus-drop address=5.175.253.0/24 comment=SBL701126
-add list=spamhaus-drop address=5.183.60.0/22 comment=SBL463004
-add list=spamhaus-drop address=5.188.236.0/23 comment=SBL544034
-add list=spamhaus-drop address=5.230.201.0/24 comment=SBL698393
-add list=spamhaus-drop address=5.231.63.0/24 comment=SBL699034
-add list=spamhaus-drop address=14.128.32.0/20 comment=SBL657011
-add list=spamhaus-drop address=14.128.48.0/21 comment=SBL656501
-add list=spamhaus-drop address=14.152.94.0/24 comment=SBL656012
-add list=spamhaus-drop address=19.200.0.0/16 comment=SBL698680
-add list=spamhaus-drop address=23.94.145.0/24 comment=SBL701223
-add list=spamhaus-drop address=23.94.252.0/24 comment=SBL699757
-add list=spamhaus-drop address=23.128.48.0/24 comment=SBL699695
-add list=spamhaus-drop address=23.129.252.0/23 comment=SBL630797
-add list=spamhaus-drop address=23.132.164.0/24 comment=SBL688228
-add list=spamhaus-drop address=23.142.16.0/24 comment=SBL699696
-add list=spamhaus-drop address=23.143.16.0/24 comment=SBL698941
-add list=spamhaus-drop address=23.146.240.0/24 comment=SBL680468
-add list=spamhaus-drop address=23.146.241.0/24 comment=SBL681852
-add list=spamhaus-drop address=23.146.242.0/24 comment=SBL679712
-add list=spamhaus-drop address=23.147.52.0/24 comment=SBL689777
-add list=spamhaus-drop address=23.147.148.0/24 comment=SBL689966
-add list=spamhaus-drop address=23.147.156.0/24 comment=SBL689967
-add list=spamhaus-drop address=23.147.164.0/24 comment=SBL689968
-add list=spamhaus-drop address=23.148.144.0/24 comment=SBL680469
-add list=spamhaus-drop address=23.164.152.0/24 comment=SBL680302
-add list=spamhaus-drop address=23.164.153.0/24 comment=SBL680303
-add list=spamhaus-drop address=23.172.112.0/24 comment=SBL655002
-add list=spamhaus-drop address=23.176.184.0/24 comment=SBL688276
-add list=spamhaus-drop address=23.235.128.0/19 comment=SBL226494
-add list=spamhaus-drop address=23.247.176.0/22 comment=SBL694690
-add list=spamhaus-drop address=24.137.16.0/20 comment=SBL502541
-add list=spamhaus-drop address=24.170.208.0/20 comment=SBL502917
-add list=spamhaus-drop address=24.233.0.0/19 comment=SBL210084
-add list=spamhaus-drop address=24.236.0.0/19 comment=SBL502928
-add list=spamhaus-drop address=27.50.63.0/24 comment=SBL613485
-add list=spamhaus-drop address=27.99.128.0/17 comment=SBL677409
-add list=spamhaus-drop address=27.100.28.0/22 comment=SBL124545
-add list=spamhaus-drop address=27.112.32.0/19 comment=SBL237955
-add list=spamhaus-drop address=27.122.32.0/20 comment=SBL682162
-add list=spamhaus-drop address=27.123.208.0/22 comment=SBL137265
-add list=spamhaus-drop address=27.124.0.0/18 comment=SBL668364
-add list=spamhaus-drop address=27.124.17.0/24 comment=SBL613430
-add list=spamhaus-drop address=27.124.41.0/24 comment=SBL613196
-add list=spamhaus-drop address=27.126.160.0/20 comment=SBL257064
-add list=spamhaus-drop address=27.146.0.0/16 comment=SBL326434
-add list=spamhaus-drop address=31.40.204.0/24 comment=SBL701049
-add list=spamhaus-drop address=31.43.185.0/24 comment=SBL699431
-add list=spamhaus-drop address=31.56.19.0/24 comment=SBL700257
-add list=spamhaus-drop address=31.56.52.0/23 comment=SBL699585
-add list=spamhaus-drop address=31.56.209.0/24 comment=SBL695375
-add list=spamhaus-drop address=31.57.37.0/24 comment=SBL701221
-add list=spamhaus-drop address=31.57.184.0/24 comment=SBL694577
-add list=spamhaus-drop address=31.57.185.0/24 comment=SBL700870
-add list=spamhaus-drop address=31.57.216.0/24 comment=SBL694576
-add list=spamhaus-drop address=31.59.163.0/24 comment=SBL701038
-add list=spamhaus-drop address=31.76.32.0/24 comment=SBL698391
-add list=spamhaus-drop address=31.129.49.0/24 comment=SBL680605
-add list=spamhaus-drop address=31.217.252.0/24 comment=SBL618813
-add list=spamhaus-drop address=31.222.236.0/24 comment=SBL618814
-add list=spamhaus-drop address=36.0.8.0/21 comment=SBL225949
-add list=spamhaus-drop address=36.0.128.0/17 comment=SBL677404
-add list=spamhaus-drop address=36.37.48.0/20 comment=SBL258006
-add list=spamhaus-drop address=36.116.0.0/16 comment=SBL303895
-add list=spamhaus-drop address=36.119.0.0/16 comment=SBL303894
-add list=spamhaus-drop address=36.255.97.0/24 comment=SBL693107
-add list=spamhaus-drop address=36.255.98.0/24 comment=SBL688268
-add list=spamhaus-drop address=36.255.216.0/22 comment=SBL395331
-add list=spamhaus-drop address=36.255.236.0/22 comment=SBL395332
-add list=spamhaus-drop address=37.49.148.0/24 comment=SBL675012
-add list=spamhaus-drop address=37.72.140.0/24 comment=SBL693418
-add list=spamhaus-drop address=37.77.150.0/24 comment=SBL692136
-add list=spamhaus-drop address=37.140.251.0/24 comment=SBL618815
-add list=spamhaus-drop address=37.156.64.0/23 comment=SBL493556
-add list=spamhaus-drop address=38.107.120.0/21 comment=SBL693166
-add list=spamhaus-drop address=38.133.213.0/24 comment=SBL700494
-add list=spamhaus-drop address=38.134.3.0/24 comment=SBL700495
-add list=spamhaus-drop address=40.183.136.0/22 comment=SBL697037
-add list=spamhaus-drop address=41.71.128.0/17 comment=SBL647149
-add list=spamhaus-drop address=41.71.150.0/24 comment=SBL647138
-add list=spamhaus-drop address=41.71.222.0/24 comment=SBL647139
-add list=spamhaus-drop address=41.71.223.0/24 comment=SBL647140
-add list=spamhaus-drop address=41.71.224.0/24 comment=SBL647141
-add list=spamhaus-drop address=41.71.225.0/24 comment=SBL647142
-add list=spamhaus-drop address=41.71.226.0/24 comment=SBL647143
-add list=spamhaus-drop address=41.71.229.0/24 comment=SBL647144
-add list=spamhaus-drop address=41.71.230.0/24 comment=SBL647145
-add list=spamhaus-drop address=41.71.240.0/24 comment=SBL647146
-add list=spamhaus-drop address=41.79.219.0/24 comment=SBL216949
-add list=spamhaus-drop address=41.138.192.0/18 comment=SBL699037
-add list=spamhaus-drop address=42.0.32.0/19 comment=SBL265729
-add list=spamhaus-drop address=42.0.128.0/17 comment=SBL677405
-add list=spamhaus-drop address=42.128.0.0/12 comment=SBL262062
-add list=spamhaus-drop address=42.160.0.0/12 comment=SBL262364
-add list=spamhaus-drop address=42.208.0.0/12 comment=SBL283229
-add list=spamhaus-drop address=43.228.156.0/22 comment=SBL697584
-add list=spamhaus-drop address=43.228.157.0/24 comment=SBL692930
-add list=spamhaus-drop address=43.229.52.0/22 comment=SBL256092
-add list=spamhaus-drop address=43.229.240.0/22 comment=SBL287973
-add list=spamhaus-drop address=43.229.244.0/22 comment=SBL261014
-add list=spamhaus-drop address=43.231.220.0/22 comment=SBL501564
-add list=spamhaus-drop address=43.236.0.0/16 comment=SBL240624
-add list=spamhaus-drop address=43.239.104.0/22 comment=SBL480922
-add list=spamhaus-drop address=43.240.12.0/22 comment=SBL693192
-add list=spamhaus-drop address=43.248.40.0/22 comment=SBL287975
-add list=spamhaus-drop address=43.249.92.0/22 comment=SBL655250
-add list=spamhaus-drop address=45.3.62.0/24 comment=SBL692224
-add list=spamhaus-drop address=45.9.168.0/24 comment=SBL655464
-add list=spamhaus-drop address=45.11.76.0/22 comment=SBL695649
-add list=spamhaus-drop address=45.13.37.0/24 comment=SBL682859
-add list=spamhaus-drop address=45.13.213.0/24 comment=SBL682860
-add list=spamhaus-drop address=45.15.21.0/24 comment=SBL689965
-add list=spamhaus-drop address=45.42.80.0/20 comment=SBL696146
-add list=spamhaus-drop address=45.56.192.0/23 comment=SBL700030
-add list=spamhaus-drop address=45.56.194.0/24 comment=SBL700031
-add list=spamhaus-drop address=45.56.200.0/22 comment=SBL700021
-add list=spamhaus-drop address=45.64.52.0/22 comment=SBL676674
-add list=spamhaus-drop address=45.64.74.0/23 comment=SBL675893
-add list=spamhaus-drop address=45.65.32.0/22 comment=SBL462997
-add list=spamhaus-drop address=45.66.118.0/24 comment=SBL693981
-add list=spamhaus-drop address=45.74.0.0/18 comment=SBL690740
-add list=spamhaus-drop address=45.74.3.0/24 comment=SBL699754
-add list=spamhaus-drop address=45.74.7.0/24 comment=SBL696401
-add list=spamhaus-drop address=45.74.10.0/24 comment=SBL682262
-add list=spamhaus-drop address=45.74.16.0/24 comment=SBL677596
-add list=spamhaus-drop address=45.74.21.0/24 comment=SBL699814
-add list=spamhaus-drop address=45.74.40.0/24 comment=SBL692243
-add list=spamhaus-drop address=45.74.47.0/24 comment=SBL692150
-add list=spamhaus-drop address=45.74.52.0/24 comment=SBL700857
-add list=spamhaus-drop address=45.74.59.0/24 comment=SBL697035
-add list=spamhaus-drop address=45.74.252.0/23 comment=SBL697484
-add list=spamhaus-drop address=45.80.37.0/24 comment=SBL690077
-add list=spamhaus-drop address=45.80.158.0/24 comment=SBL696368
-add list=spamhaus-drop address=45.80.248.0/23 comment=SBL494022
-add list=spamhaus-drop address=45.81.154.0/24 comment=SBL700455
-add list=spamhaus-drop address=45.83.28.0/24 comment=SBL696369
-add list=spamhaus-drop address=45.83.31.0/24 comment=SBL697646
-add list=spamhaus-drop address=45.88.186.0/24 comment=SBL682998
-add list=spamhaus-drop address=45.91.227.0/24 comment=SBL508101
-add list=spamhaus-drop address=45.92.1.0/24 comment=SBL696370
-add list=spamhaus-drop address=45.93.20.0/24 comment=SBL690072
-add list=spamhaus-drop address=45.94.31.0/24 comment=SBL696372
-add list=spamhaus-drop address=45.95.82.0/24 comment=SBL692989
-add list=spamhaus-drop address=45.113.4.0/22 comment=SBL265059
-add list=spamhaus-drop address=45.114.184.0/22 comment=SBL265063
-add list=spamhaus-drop address=45.114.200.0/22 comment=SBL679559
-add list=spamhaus-drop address=45.115.26.0/24 comment=SBL701266
-add list=spamhaus-drop address=45.116.76.0/22 comment=SBL697966
-add list=spamhaus-drop address=45.116.224.0/22 comment=SBL261016
-add list=spamhaus-drop address=45.117.140.0/22 comment=SBL265068
-add list=spamhaus-drop address=45.121.204.0/22 comment=SBL283285
-add list=spamhaus-drop address=45.125.12.0/22 comment=SBL692280
-add list=spamhaus-drop address=45.125.32.0/22 comment=SBL692453
-add list=spamhaus-drop address=45.125.33.0/24 comment=SBL687352
-add list=spamhaus-drop address=45.125.66.0/24 comment=SBL625544
-add list=spamhaus-drop address=45.129.187.0/24 comment=SBL692448
-add list=spamhaus-drop address=45.133.73.0/24 comment=SBL692432
-add list=spamhaus-drop address=45.133.246.0/24 comment=SBL639581
-add list=spamhaus-drop address=45.135.48.0/22 comment=SBL645086
-add list=spamhaus-drop address=45.135.193.0/24 comment=SBL679273
-add list=spamhaus-drop address=45.135.194.0/24 comment=SBL679271
-add list=spamhaus-drop address=45.136.5.0/24 comment=SBL694282
-add list=spamhaus-drop address=45.137.201.0/24 comment=SBL692437
-add list=spamhaus-drop address=45.138.12.0/24 comment=SBL700608
-add list=spamhaus-drop address=45.138.16.0/24 comment=SBL687508
-add list=spamhaus-drop address=45.139.104.0/24 comment=SBL636771
-add list=spamhaus-drop address=45.141.12.0/22 comment=SBL692272
-add list=spamhaus-drop address=45.141.56.0/24 comment=SBL635065
-add list=spamhaus-drop address=45.141.58.0/23 comment=SBL632422
-add list=spamhaus-drop address=45.141.84.0/22 comment=SBL680524
-add list=spamhaus-drop address=45.141.148.0/24 comment=SBL701050
-add list=spamhaus-drop address=45.141.215.0/24 comment=SBL682999
-add list=spamhaus-drop address=45.142.152.0/22 comment=SBL691440
-add list=spamhaus-drop address=45.142.155.0/24 comment=SBL640405
-add list=spamhaus-drop address=45.142.193.0/24 comment=SBL671783
-add list=spamhaus-drop address=45.144.212.0/22 comment=SBL687164
-add list=spamhaus-drop address=45.144.212.0/24 comment=SBL673344
-add list=spamhaus-drop address=45.148.10.0/24 comment=SBL678435
-add list=spamhaus-drop address=45.150.212.0/22 comment=SBL698531
-add list=spamhaus-drop address=45.152.149.0/24 comment=SBL687509
-add list=spamhaus-drop address=45.153.34.0/24 comment=SBL679667
-add list=spamhaus-drop address=45.154.98.0/24 comment=SBL687510
-add list=spamhaus-drop address=45.156.87.0/24 comment=SBL688017
-add list=spamhaus-drop address=45.192.178.0/23 comment=SBL498361
-add list=spamhaus-drop address=45.192.211.0/24 comment=SBL699311
-add list=spamhaus-drop address=45.194.92.0/24 comment=SBL690638
-add list=spamhaus-drop address=45.197.176.0/24 comment=SBL697075
-add list=spamhaus-drop address=45.197.177.0/24 comment=SBL697073
-add list=spamhaus-drop address=45.197.178.0/24 comment=SBL697072
-add list=spamhaus-drop address=45.197.179.0/24 comment=SBL697074
-add list=spamhaus-drop address=45.198.224.0/24 comment=SBL701300
-add list=spamhaus-drop address=45.221.116.0/22 comment=SBL698397
-add list=spamhaus-drop address=45.230.66.0/24 comment=SBL681084
-add list=spamhaus-drop address=45.248.88.0/22 comment=SBL677713
-add list=spamhaus-drop address=46.29.26.0/24 comment=SBL701057
-add list=spamhaus-drop address=46.151.182.0/24 comment=SBL692140
-add list=spamhaus-drop address=46.151.183.0/24 comment=SBL693860
-add list=spamhaus-drop address=46.173.240.0/20 comment=SBL266465
-add list=spamhaus-drop address=46.174.204.0/22 comment=SBL463014
-add list=spamhaus-drop address=49.89.240.0/22 comment=SBL641952
-add list=spamhaus-drop address=49.156.160.0/19 comment=SBL169202
-add list=spamhaus-drop address=49.238.64.0/18 comment=SBL286276
-add list=spamhaus-drop address=57.14.0.0/15 comment=SBL688338
-add list=spamhaus-drop address=57.37.0.0/16 comment=SBL679050
-add list=spamhaus-drop address=58.2.0.0/17 comment=SBL249532
-add list=spamhaus-drop address=58.147.0.0/17 comment=SBL695321
-add list=spamhaus-drop address=59.153.204.0/22 comment=SBL304780
-add list=spamhaus-drop address=59.155.0.0/16 comment=SBL677406
-add list=spamhaus-drop address=60.200.0.0/16 comment=SBL677715
-add list=spamhaus-drop address=60.233.0.0/16 comment=SBL266791
-add list=spamhaus-drop address=61.11.224.0/19 comment=SBL221384
-add list=spamhaus-drop address=61.45.251.0/24 comment=SBL209995
-add list=spamhaus-drop address=62.60.130.0/24 comment=SBL683637
-add list=spamhaus-drop address=62.60.131.0/24 comment=SBL688269
-add list=spamhaus-drop address=62.60.134.0/24 comment=SBL700391
-add list=spamhaus-drop address=62.60.135.0/24 comment=SBL689243
-add list=spamhaus-drop address=62.60.188.0/22 comment=SBL657458
-add list=spamhaus-drop address=62.60.226.0/24 comment=SBL671779
-add list=spamhaus-drop address=62.60.226.0/24 comment=SBL697779
-add list=spamhaus-drop address=62.204.41.0/24 comment=SBL690073
-add list=spamhaus-drop address=63.80.8.0/22 comment=SBL623896
-add list=spamhaus-drop address=64.15.0.0/20 comment=SBL530365
-add list=spamhaus-drop address=64.69.97.0/24 comment=SBL700931
-add list=spamhaus-drop address=64.69.98.0/24 comment=SBL700932
-add list=spamhaus-drop address=64.69.100.0/24 comment=SBL700933
-add list=spamhaus-drop address=64.69.101.0/24 comment=SBL700934
-add list=spamhaus-drop address=64.69.102.0/24 comment=SBL700935
-add list=spamhaus-drop address=64.69.122.0/24 comment=SBL700936
-add list=spamhaus-drop address=64.69.125.0/24 comment=SBL700937
-add list=spamhaus-drop address=64.69.126.0/24 comment=SBL700938
-add list=spamhaus-drop address=64.77.128.0/18 comment=SBL697964
-add list=spamhaus-drop address=64.89.160.0/22 comment=SBL692143
-add list=spamhaus-drop address=64.89.160.0/23 comment=SBL692141
-add list=spamhaus-drop address=64.92.224.0/20 comment=SBL503523
-add list=spamhaus-drop address=64.116.200.0/21 comment=SBL635859
-add list=spamhaus-drop address=64.204.37.0/24 comment=SBL700738
-add list=spamhaus-drop address=64.205.156.0/22 comment=SBL700939
-add list=spamhaus-drop address=64.205.164.0/22 comment=SBL700940
-add list=spamhaus-drop address=64.205.172.0/22 comment=SBL700941
-add list=spamhaus-drop address=64.205.188.0/22 comment=SBL700942
-add list=spamhaus-drop address=64.250.144.0/20 comment=SBL502906
-add list=spamhaus-drop address=65.166.249.0/24 comment=SBL694571
-add list=spamhaus-drop address=65.205.64.0/22 comment=SBL623899
-add list=spamhaus-drop address=65.216.208.0/21 comment=SBL623885
-add list=spamhaus-drop address=66.6.59.0/24 comment=SBL700854
-add list=spamhaus-drop address=66.198.225.0/24 comment=SBL697038
-add list=spamhaus-drop address=67.219.208.0/20 comment=SBL634338
-add list=spamhaus-drop address=69.33.250.0/23 comment=SBL700943
-add list=spamhaus-drop address=69.33.252.0/22 comment=SBL700944
-add list=spamhaus-drop address=69.40.207.0/24 comment=SBL697214
-add list=spamhaus-drop address=69.165.0.0/20 comment=SBL204706
-add list=spamhaus-drop address=74.0.80.0/22 comment=SBL700945
-add list=spamhaus-drop address=74.0.92.0/22 comment=SBL700946
-add list=spamhaus-drop address=74.2.112.0/22 comment=SBL700947
-add list=spamhaus-drop address=74.114.148.0/22 comment=SBL288405
-add list=spamhaus-drop address=76.74.0.0/24 comment=SBL682547
-add list=spamhaus-drop address=76.74.36.0/24 comment=SBL682548
-add list=spamhaus-drop address=76.74.40.0/24 comment=SBL682546
-add list=spamhaus-drop address=76.74.42.0/24 comment=SBL620979
-add list=spamhaus-drop address=76.74.52.0/24 comment=SBL682549
-add list=spamhaus-drop address=76.74.60.0/24 comment=SBL682550
-add list=spamhaus-drop address=76.74.78.0/24 comment=SBL682551
-add list=spamhaus-drop address=77.36.112.0/21 comment=SBL638846
-add list=spamhaus-drop address=77.47.242.0/24 comment=SBL654726
-add list=spamhaus-drop address=77.81.84.0/23 comment=SBL493562
-add list=spamhaus-drop address=77.81.86.0/24 comment=SBL493581
-add list=spamhaus-drop address=77.81.89.0/24 comment=SBL493582
-add list=spamhaus-drop address=77.83.36.0/22 comment=SBL690640
-add list=spamhaus-drop address=77.83.39.0/24 comment=SBL690639
-add list=spamhaus-drop address=77.90.154.0/24 comment=SBL681782
-add list=spamhaus-drop address=77.90.185.0/24 comment=SBL654925
-add list=spamhaus-drop address=77.109.3.0/24 comment=SBL679506
-add list=spamhaus-drop address=78.40.143.0/24 comment=SBL627920
-add list=spamhaus-drop address=78.108.119.0/24 comment=SBL700855
-add list=spamhaus-drop address=78.153.140.0/24 comment=SBL655362
-add list=spamhaus-drop address=79.124.62.0/24 comment=SBL683416
-add list=spamhaus-drop address=80.94.92.0/22 comment=SBL682858
-add list=spamhaus-drop address=80.94.92.0/24 comment=SBL636056
-add list=spamhaus-drop address=80.94.95.0/24 comment=SBL620743
-add list=spamhaus-drop address=80.97.47.0/24 comment=SBL689961
-add list=spamhaus-drop address=80.208.192.0/20 comment=SBL594333
-add list=spamhaus-drop address=80.244.11.0/24 comment=SBL641942
-add list=spamhaus-drop address=81.28.110.0/24 comment=SBL687579
-add list=spamhaus-drop address=81.30.98.0/24 comment=SBL697631
-add list=spamhaus-drop address=81.30.107.0/24 comment=SBL677595
-add list=spamhaus-drop address=81.94.150.0/24 comment=SBL639765
-add list=spamhaus-drop address=81.94.159.0/24 comment=SBL639846
-add list=spamhaus-drop address=82.135.156.0/23 comment=SBL619774
-add list=spamhaus-drop address=82.135.228.0/22 comment=SBL496439
-add list=spamhaus-drop address=82.152.234.0/24 comment=SBL700948
-add list=spamhaus-drop address=82.152.241.0/24 comment=SBL700949
-add list=spamhaus-drop address=82.163.28.0/22 comment=SBL700950
-add list=spamhaus-drop address=83.175.0.0/18 comment=SBL241020
-add list=spamhaus-drop address=83.218.218.0/24 comment=SBL528002
-add list=spamhaus-drop address=84.54.33.0/24 comment=SBL687511
-add list=spamhaus-drop address=85.11.167.0/24 comment=SBL694610
-add list=spamhaus-drop address=85.114.120.0/21 comment=SBL639443
-add list=spamhaus-drop address=85.121.4.0/24 comment=SBL686817
-add list=spamhaus-drop address=85.155.14.0/23 comment=SBL701265
-add list=spamhaus-drop address=85.158.149.0/24 comment=SBL619050
-add list=spamhaus-drop address=85.203.26.0/24 comment=SBL635066
-add list=spamhaus-drop address=85.203.46.0/24 comment=SBL697754
-add list=spamhaus-drop address=85.208.212.0/22 comment=SBL677714
-add list=spamhaus-drop address=85.209.204.0/22 comment=SBL698066
-add list=spamhaus-drop address=85.239.144.0/24 comment=SBL699969
-add list=spamhaus-drop address=85.239.147.0/24 comment=SBL700369
-add list=spamhaus-drop address=86.54.25.0/24 comment=SBL697974
-add list=spamhaus-drop address=86.104.222.0/23 comment=SBL461195
-add list=spamhaus-drop address=86.104.224.0/23 comment=SBL461196
-add list=spamhaus-drop address=86.105.2.0/24 comment=SBL493587
-add list=spamhaus-drop address=86.105.6.0/24 comment=SBL493588
-add list=spamhaus-drop address=86.105.176.0/24 comment=SBL493589
-add list=spamhaus-drop address=86.105.178.0/24 comment=SBL493590
-add list=spamhaus-drop address=86.105.186.0/24 comment=SBL493881
-add list=spamhaus-drop address=86.105.229.0/24 comment=SBL493592
-add list=spamhaus-drop address=86.105.230.0/24 comment=SBL493593
-add list=spamhaus-drop address=86.106.10.0/24 comment=SBL493595
-add list=spamhaus-drop address=86.106.13.0/24 comment=SBL493596
-add list=spamhaus-drop address=86.106.14.0/23 comment=SBL493597
-add list=spamhaus-drop address=86.106.80.0/24 comment=SBL676378
-add list=spamhaus-drop address=86.106.94.0/23 comment=SBL493599
-add list=spamhaus-drop address=86.106.106.0/23 comment=SBL493601
-add list=spamhaus-drop address=86.106.110.0/23 comment=SBL493605
-add list=spamhaus-drop address=86.106.140.0/23 comment=SBL461198
-add list=spamhaus-drop address=86.106.174.0/23 comment=SBL493627
-add list=spamhaus-drop address=86.107.72.0/24 comment=SBL493628
-add list=spamhaus-drop address=86.107.193.0/24 comment=SBL493629
-add list=spamhaus-drop address=86.107.194.0/23 comment=SBL493630
-add list=spamhaus-drop address=86.111.228.0/24 comment=SBL647008
-add list=spamhaus-drop address=87.120.104.0/24 comment=SBL699922
-add list=spamhaus-drop address=87.121.84.0/24 comment=SBL683025
-add list=spamhaus-drop address=87.228.25.0/24 comment=SBL681696
-add list=spamhaus-drop address=87.228.109.0/24 comment=SBL692458
-add list=spamhaus-drop address=87.228.110.0/24 comment=SBL693159
-add list=spamhaus-drop address=87.251.79.0/24 comment=SBL654217
-add list=spamhaus-drop address=89.18.16.0/22 comment=SBL691132
-add list=spamhaus-drop address=89.18.20.0/22 comment=SBL681822
-add list=spamhaus-drop address=89.23.126.0/24 comment=SBL682845
-add list=spamhaus-drop address=89.32.41.0/24 comment=SBL700621
-add list=spamhaus-drop address=89.32.43.0/24 comment=SBL493631
-add list=spamhaus-drop address=89.32.170.0/24 comment=SBL493632
-add list=spamhaus-drop address=89.32.202.0/24 comment=SBL493882
-add list=spamhaus-drop address=89.33.46.0/23 comment=SBL493633
-add list=spamhaus-drop address=89.33.134.0/24 comment=SBL493635
-add list=spamhaus-drop address=89.33.206.0/24 comment=SBL493638
-add list=spamhaus-drop address=89.33.250.0/23 comment=SBL493639
-add list=spamhaus-drop address=89.33.254.0/23 comment=SBL493640
-add list=spamhaus-drop address=89.34.0.0/24 comment=SBL493883
-add list=spamhaus-drop address=89.34.4.0/24 comment=SBL493884
-add list=spamhaus-drop address=89.34.102.0/24 comment=SBL493641
-add list=spamhaus-drop address=89.34.104.0/23 comment=SBL493642
-add list=spamhaus-drop address=89.35.89.0/24 comment=SBL493647
-add list=spamhaus-drop address=89.35.90.0/24 comment=SBL461199
-add list=spamhaus-drop address=89.36.136.0/24 comment=SBL493649
-add list=spamhaus-drop address=89.36.141.0/24 comment=SBL493651
-add list=spamhaus-drop address=89.37.96.0/24 comment=SBL493654
-add list=spamhaus-drop address=89.37.136.0/24 comment=SBL695186
-add list=spamhaus-drop address=89.38.240.0/24 comment=SBL493660
-add list=spamhaus-drop address=89.39.69.0/24 comment=SBL461209
-add list=spamhaus-drop address=89.39.215.0/24 comment=SBL493663
-add list=spamhaus-drop address=89.40.138.0/24 comment=SBL493885
-add list=spamhaus-drop address=89.40.207.0/24 comment=SBL461200
-add list=spamhaus-drop address=89.40.209.0/24 comment=SBL493667
-add list=spamhaus-drop address=89.41.50.0/23 comment=SBL463471
-add list=spamhaus-drop address=89.43.50.0/24 comment=SBL518722
-add list=spamhaus-drop address=89.45.34.0/24 comment=SBL696331
-add list=spamhaus-drop address=89.45.35.0/24 comment=SBL700874
-add list=spamhaus-drop address=89.45.82.0/24 comment=SBL493676
-add list=spamhaus-drop address=89.46.47.0/24 comment=SBL493677
-add list=spamhaus-drop address=89.106.83.0/24 comment=SBL698811
-add list=spamhaus-drop address=89.190.156.0/24 comment=SBL635688
-add list=spamhaus-drop address=91.92.40.0/24 comment=SBL699444
-add list=spamhaus-drop address=91.92.41.0/24 comment=SBL701005
-add list=spamhaus-drop address=91.92.42.0/24 comment=SBL699857
-add list=spamhaus-drop address=91.92.47.0/24 comment=SBL699855
-add list=spamhaus-drop address=91.92.240.0/22 comment=SBL686267
-add list=spamhaus-drop address=91.188.254.0/24 comment=SBL693545
-add list=spamhaus-drop address=91.200.133.0/24 comment=SBL494045
-add list=spamhaus-drop address=91.200.164.0/22 comment=SBL524130
-add list=spamhaus-drop address=91.202.233.0/24 comment=SBL677411
-add list=spamhaus-drop address=91.204.224.0/22 comment=SBL599737
-add list=spamhaus-drop address=91.206.71.0/24 comment=SBL700929
-add list=spamhaus-drop address=91.206.169.0/24 comment=SBL687512
-add list=spamhaus-drop address=91.214.109.0/24 comment=SBL680201
-add list=spamhaus-drop address=91.215.85.0/24 comment=SBL615768
-add list=spamhaus-drop address=91.218.236.0/22 comment=SBL461201
-add list=spamhaus-drop address=91.220.163.0/24 comment=SBL690067
-add list=spamhaus-drop address=91.224.92.0/24 comment=SBL642214
-add list=spamhaus-drop address=91.229.52.0/22 comment=SBL504770
-add list=spamhaus-drop address=91.232.18.0/24 comment=SBL494046
-add list=spamhaus-drop address=91.233.0.0/23 comment=SBL442807
-add list=spamhaus-drop address=91.235.130.0/23 comment=SBL493678
-add list=spamhaus-drop address=91.240.118.0/24 comment=SBL636085
-add list=spamhaus-drop address=91.243.93.0/24 comment=SBL502562
-add list=spamhaus-drop address=91.246.43.0/24 comment=SBL618816
-add list=spamhaus-drop address=91.246.176.0/21 comment=SBL638847
-add list=spamhaus-drop address=92.87.6.0/24 comment=SBL631194
-add list=spamhaus-drop address=92.118.39.0/24 comment=SBL636057
-add list=spamhaus-drop address=92.242.62.0/24 comment=SBL691651
-add list=spamhaus-drop address=92.255.57.0/24 comment=SBL638391
-add list=spamhaus-drop address=92.255.85.0/24 comment=SBL638392
-add list=spamhaus-drop address=93.90.72.0/23 comment=SBL677732
-add list=spamhaus-drop address=93.92.72.0/21 comment=SBL697941
-add list=spamhaus-drop address=93.114.51.0/24 comment=SBL461206
-add list=spamhaus-drop address=93.114.52.0/23 comment=SBL461207
-add list=spamhaus-drop address=93.114.54.0/24 comment=SBL461208
-add list=spamhaus-drop address=93.114.55.0/24 comment=SBL695187
-add list=spamhaus-drop address=93.114.58.0/23 comment=SBL493679
-add list=spamhaus-drop address=93.114.99.0/24 comment=SBL692102
-add list=spamhaus-drop address=93.114.187.0/24 comment=SBL697259
-add list=spamhaus-drop address=93.115.59.0/24 comment=SBL493680
-add list=spamhaus-drop address=93.119.118.0/23 comment=SBL493681
-add list=spamhaus-drop address=93.119.120.0/23 comment=SBL493682
-add list=spamhaus-drop address=93.123.109.0/24 comment=SBL677469
-add list=spamhaus-drop address=93.152.219.0/24 comment=SBL681135
-add list=spamhaus-drop address=93.152.221.0/24 comment=SBL699858
-add list=spamhaus-drop address=93.152.223.0/24 comment=SBL699427
-add list=spamhaus-drop address=93.177.76.0/22 comment=SBL677733
-add list=spamhaus-drop address=93.187.128.0/22 comment=SBL677718
-add list=spamhaus-drop address=94.26.0.0/24 comment=SBL700364
-add list=spamhaus-drop address=94.26.38.0/24 comment=SBL683769
-add list=spamhaus-drop address=94.26.88.0/24 comment=SBL682629
-add list=spamhaus-drop address=94.26.105.0/24 comment=SBL682630
-add list=spamhaus-drop address=94.26.106.0/24 comment=SBL695376
-add list=spamhaus-drop address=94.74.164.0/24 comment=SBL656295
-add list=spamhaus-drop address=94.154.40.0/24 comment=SBL700376
-add list=spamhaus-drop address=94.154.43.0/24 comment=SBL699296
-add list=spamhaus-drop address=94.154.46.0/24 comment=SBL699430
-add list=spamhaus-drop address=94.183.168.0/24 comment=SBL686932
-add list=spamhaus-drop address=94.183.174.0/24 comment=SBL700875
-add list=spamhaus-drop address=95.155.168.0/22 comment=SBL700951
-add list=spamhaus-drop address=95.155.174.0/23 comment=SBL700952
-add list=spamhaus-drop address=95.164.131.0/24 comment=SBL681903
-add list=spamhaus-drop address=95.164.162.0/24 comment=SBL687788
-add list=spamhaus-drop address=95.169.180.0/24 comment=SBL692156
-add list=spamhaus-drop address=96.31.94.0/24 comment=SBL679448
-add list=spamhaus-drop address=96.126.64.0/22 comment=SBL701206
-add list=spamhaus-drop address=96.126.68.0/24 comment=SBL701207
-add list=spamhaus-drop address=98.98.195.0/24 comment=SBL656003
-add list=spamhaus-drop address=101.0.16.0/20 comment=SBL137263
-add list=spamhaus-drop address=101.1.16.0/24 comment=SBL701039
-add list=spamhaus-drop address=101.36.96.0/19 comment=SBL627127
-add list=spamhaus-drop address=101.99.75.0/24 comment=SBL693547
-add list=spamhaus-drop address=101.99.76.0/24 comment=SBL693549
-add list=spamhaus-drop address=101.99.82.0/23 comment=SBL700496
-add list=spamhaus-drop address=101.99.85.0/24 comment=SBL700497
-add list=spamhaus-drop address=101.99.88.0/23 comment=SBL693550
-add list=spamhaus-drop address=101.99.90.0/23 comment=SBL693551
-add list=spamhaus-drop address=101.99.92.0/24 comment=SBL630248
-add list=spamhaus-drop address=101.99.93.0/24 comment=SBL693553
-add list=spamhaus-drop address=101.99.94.0/24 comment=SBL693555
-add list=spamhaus-drop address=101.99.95.0/24 comment=SBL629939
-add list=spamhaus-drop address=101.134.0.0/15 comment=SBL434605
-add list=spamhaus-drop address=101.192.72.0/22 comment=SBL696211
-add list=spamhaus-drop address=101.192.84.0/22 comment=SBL696212
-add list=spamhaus-drop address=101.193.104.0/22 comment=SBL696213
-add list=spamhaus-drop address=101.193.116.0/22 comment=SBL696214
-add list=spamhaus-drop address=101.203.128.0/19 comment=SBL257142
-add list=spamhaus-drop address=102.129.152.0/24 comment=SBL696940
-add list=spamhaus-drop address=102.134.32.0/19 comment=SBL695367
-add list=spamhaus-drop address=102.135.106.0/24 comment=SBL700252
-add list=spamhaus-drop address=102.220.112.0/22 comment=SBL680504
-add list=spamhaus-drop address=102.220.160.0/22 comment=SBL697582
-add list=spamhaus-drop address=103.1.43.0/24 comment=SBL654731
-add list=spamhaus-drop address=103.3.212.0/22 comment=SBL638808
-add list=spamhaus-drop address=103.4.32.0/22 comment=SBL441798
-add list=spamhaus-drop address=103.5.116.0/22 comment=SBL137266
-add list=spamhaus-drop address=103.6.36.0/22 comment=SBL675009
-add list=spamhaus-drop address=103.7.198.0/23 comment=SBL213945
-add list=spamhaus-drop address=103.12.220.0/22 comment=SBL657661
-add list=spamhaus-drop address=103.13.140.0/22 comment=SBL175620
-add list=spamhaus-drop address=103.19.116.0/22 comment=SBL183284
-add list=spamhaus-drop address=103.19.188.0/22 comment=SBL654997
-add list=spamhaus-drop address=103.20.72.0/22 comment=SBL175926
-add list=spamhaus-drop address=103.20.156.0/22 comment=SBL480920
-add list=spamhaus-drop address=103.23.12.0/22 comment=SBL339751
-add list=spamhaus-drop address=103.24.0.0/22 comment=SBL697965
-add list=spamhaus-drop address=103.25.88.0/22 comment=SBL213941
-add list=spamhaus-drop address=103.27.248.0/22 comment=SBL697795
-add list=spamhaus-drop address=103.29.120.0/22 comment=SBL641023
-add list=spamhaus-drop address=103.30.12.0/22 comment=SBL295418
-add list=spamhaus-drop address=103.30.40.0/22 comment=SBL689942
-add list=spamhaus-drop address=103.32.0.0/16 comment=SBL434611
-add list=spamhaus-drop address=103.32.132.0/22 comment=SBL389071
-add list=spamhaus-drop address=103.34.0.0/16 comment=SBL434612
-add list=spamhaus-drop address=103.36.64.0/22 comment=SBL247953
-add list=spamhaus-drop address=103.37.118.0/24 comment=SBL653998
-add list=spamhaus-drop address=103.39.108.0/22 comment=SBL697967
-add list=spamhaus-drop address=103.40.8.0/24 comment=SBL678219
-add list=spamhaus-drop address=103.40.52.0/23 comment=SBL698502
-add list=spamhaus-drop address=103.40.96.0/22 comment=SBL243441
-add list=spamhaus-drop address=103.43.140.0/22 comment=SBL258609
-add list=spamhaus-drop address=103.44.208.0/22 comment=SBL395335
-add list=spamhaus-drop address=103.47.145.0/24 comment=SBL701268
-add list=spamhaus-drop address=103.48.36.0/22 comment=SBL272678
-add list=spamhaus-drop address=103.48.136.0/22 comment=SBL276115
-add list=spamhaus-drop address=103.52.48.0/22 comment=SBL626778
-add list=spamhaus-drop address=103.54.164.0/22 comment=SBL679562
-add list=spamhaus-drop address=103.55.84.0/22 comment=SBL626779
-add list=spamhaus-drop address=103.56.112.0/22 comment=SBL689941
-add list=spamhaus-drop address=103.58.68.0/22 comment=SBL275172
-add list=spamhaus-drop address=103.67.252.0/22 comment=SBL677734
-add list=spamhaus-drop address=103.72.200.0/24 comment=SBL655357
-add list=spamhaus-drop address=103.76.84.0/22 comment=SBL677735
-add list=spamhaus-drop address=103.80.132.0/22 comment=SBL519241
-add list=spamhaus-drop address=103.81.44.0/22 comment=SBL618908
-add list=spamhaus-drop address=103.83.86.0/23 comment=SBL676886
-add list=spamhaus-drop address=103.84.170.0/23 comment=SBL680500
-add list=spamhaus-drop address=103.84.196.0/23 comment=SBL680501
-add list=spamhaus-drop address=103.95.180.0/22 comment=SBL395338
-add list=spamhaus-drop address=103.100.156.0/22 comment=SBL677719
-add list=spamhaus-drop address=103.102.236.0/22 comment=SBL399514
-add list=spamhaus-drop address=103.104.0.0/21 comment=SBL381634
-add list=spamhaus-drop address=103.106.160.0/22 comment=SBL677736
-add list=spamhaus-drop address=103.107.20.0/22 comment=SBL588964
-add list=spamhaus-drop address=103.109.28.0/22 comment=SBL698668
-add list=spamhaus-drop address=103.110.104.0/22 comment=SBL647022
-add list=spamhaus-drop address=103.112.172.0/22 comment=SBL677737
-add list=spamhaus-drop address=103.112.184.0/22 comment=SBL677738
-add list=spamhaus-drop address=103.113.144.0/22 comment=SBL673923
-add list=spamhaus-drop address=103.115.48.0/22 comment=SBL697033
-add list=spamhaus-drop address=103.115.56.0/22 comment=SBL697283
-add list=spamhaus-drop address=103.118.196.0/22 comment=SBL694644
-add list=spamhaus-drop address=103.118.241.0/24 comment=SBL677739
-add list=spamhaus-drop address=103.118.244.0/22 comment=SBL677721
-add list=spamhaus-drop address=103.118.246.0/24 comment=SBL677720
-add list=spamhaus-drop address=103.119.0.0/22 comment=SBL698395
-add list=spamhaus-drop address=103.122.223.0/24 comment=SBL698602
-add list=spamhaus-drop address=103.133.136.0/23 comment=SBL683219
-add list=spamhaus-drop address=103.146.208.0/23 comment=SBL648396
-add list=spamhaus-drop address=103.148.42.0/24 comment=SBL537291
-add list=spamhaus-drop address=103.155.92.0/23 comment=SBL693556
-add list=spamhaus-drop address=103.155.236.0/24 comment=SBL655366
-add list=spamhaus-drop address=103.157.75.0/24 comment=SBL620261
-add list=spamhaus-drop address=103.163.50.0/23 comment=SBL698603
-add list=spamhaus-drop address=103.171.86.0/24 comment=SBL695848
-add list=spamhaus-drop address=103.171.236.0/23 comment=SBL626777
-add list=spamhaus-drop address=103.173.40.0/24 comment=SBL652521
-add list=spamhaus-drop address=103.174.130.0/23 comment=SBL637444
-add list=spamhaus-drop address=103.176.192.0/23 comment=SBL697530
-add list=spamhaus-drop address=103.177.228.0/23 comment=SBL629006
-add list=spamhaus-drop address=103.179.148.0/24 comment=SBL639191
-add list=spamhaus-drop address=103.180.180.0/23 comment=SBL654624
-add list=spamhaus-drop address=103.184.162.0/23 comment=SBL692325
-add list=spamhaus-drop address=103.185.134.0/23 comment=SBL692154
-add list=spamhaus-drop address=103.185.162.0/23 comment=SBL683028
-add list=spamhaus-drop address=103.192.228.0/22 comment=SBL310419
-add list=spamhaus-drop address=103.193.148.0/24 comment=SBL693194
-add list=spamhaus-drop address=103.193.150.0/24 comment=SBL629137
-add list=spamhaus-drop address=103.193.184.0/22 comment=SBL650046
-add list=spamhaus-drop address=103.195.144.0/22 comment=SBL387220
-add list=spamhaus-drop address=103.198.36.0/22 comment=SBL293924
-add list=spamhaus-drop address=103.200.28.0/22 comment=SBL696061
-add list=spamhaus-drop address=103.209.192.0/22 comment=SBL698522
-add list=spamhaus-drop address=103.212.32.0/22 comment=SBL677741
-add list=spamhaus-drop address=103.215.80.0/22 comment=SBL675896
-add list=spamhaus-drop address=103.225.144.0/22 comment=SBL220050
-add list=spamhaus-drop address=103.228.60.0/22 comment=SBL261012
-add list=spamhaus-drop address=103.228.196.0/22 comment=SBL259697
-add list=spamhaus-drop address=103.229.124.0/22 comment=SBL675895
-add list=spamhaus-drop address=103.230.24.0/22 comment=SBL246664
-add list=spamhaus-drop address=103.231.12.0/22 comment=SBL698396
-add list=spamhaus-drop address=103.232.200.0/22 comment=SBL230279
-add list=spamhaus-drop address=103.236.32.0/22 comment=SBL270821
-add list=spamhaus-drop address=103.237.86.0/23 comment=SBL655827
-add list=spamhaus-drop address=103.240.116.0/22 comment=SBL395343
-add list=spamhaus-drop address=103.240.252.0/22 comment=SBL213844
-add list=spamhaus-drop address=103.243.152.0/22 comment=SBL220054
-add list=spamhaus-drop address=103.243.240.0/22 comment=SBL220056
-add list=spamhaus-drop address=103.246.244.0/22 comment=SBL692275
-add list=spamhaus-drop address=103.248.68.0/22 comment=SBL220034
-add list=spamhaus-drop address=103.248.76.0/22 comment=SBL696899
-add list=spamhaus-drop address=103.249.72.0/22 comment=SBL258918
-add list=spamhaus-drop address=103.250.224.0/22 comment=SBL689688
-add list=spamhaus-drop address=103.253.216.0/22 comment=SBL220045
-add list=spamhaus-drop address=103.254.108.0/22 comment=SBL657512
-add list=spamhaus-drop address=104.37.0.0/21 comment=SBL700862
-add list=spamhaus-drop address=104.152.52.0/24 comment=SBL683405
-add list=spamhaus-drop address=104.167.19.0/24 comment=SBL692281
-add list=spamhaus-drop address=104.167.25.0/24 comment=SBL692282
-add list=spamhaus-drop address=104.193.228.0/22 comment=SBL294936
-add list=spamhaus-drop address=104.223.26.0/24 comment=SBL700448
-add list=spamhaus-drop address=104.232.96.0/20 comment=SBL696150
-add list=spamhaus-drop address=104.243.240.0/20 comment=SBL695168
-add list=spamhaus-drop address=104.244.56.0/21 comment=SBL294937
-add list=spamhaus-drop address=104.244.80.0/22 comment=SBL288111
-add list=spamhaus-drop address=104.249.10.0/24 comment=SBL699646
-add list=spamhaus-drop address=104.250.160.0/19 comment=SBL679230
-add list=spamhaus-drop address=104.250.163.0/24 comment=SBL682263
-add list=spamhaus-drop address=104.250.164.0/24 comment=SBL683393
-add list=spamhaus-drop address=104.250.165.0/24 comment=SBL700672
-add list=spamhaus-drop address=104.250.176.0/24 comment=SBL700858
-add list=spamhaus-drop address=104.250.184.0/24 comment=SBL700366
-add list=spamhaus-drop address=104.251.180.0/22 comment=SBL697039
-add list=spamhaus-drop address=106.48.64.0/18 comment=SBL681779
-add list=spamhaus-drop address=106.95.0.0/16 comment=SBL434614
-add list=spamhaus-drop address=107.150.72.0/24 comment=SBL699752
-add list=spamhaus-drop address=107.155.224.0/22 comment=SBL616009
-add list=spamhaus-drop address=107.182.240.0/20 comment=SBL390277
-add list=spamhaus-drop address=108.164.0.0/20 comment=SBL697051
-add list=spamhaus-drop address=108.164.128.0/17 comment=SBL697052
-add list=spamhaus-drop address=108.187.43.0/24 comment=SBL700443
-add list=spamhaus-drop address=109.160.32.0/24 comment=SBL699996
-add list=spamhaus-drop address=109.202.104.0/24 comment=SBL692427
-add list=spamhaus-drop address=109.206.244.0/22 comment=SBL686370
-add list=spamhaus-drop address=109.238.86.0/23 comment=SBL696993
-add list=spamhaus-drop address=110.34.48.0/22 comment=SBL680499
-add list=spamhaus-drop address=110.44.144.0/20 comment=SBL635340
-add list=spamhaus-drop address=110.48.0.0/16 comment=SBL695356
-add list=spamhaus-drop address=110.48.0.0/18 comment=SBL677423
-add list=spamhaus-drop address=110.48.136.0/22 comment=SBL687116
-add list=spamhaus-drop address=110.48.148.0/22 comment=SBL687117
-add list=spamhaus-drop address=110.48.192.0/18 comment=SBL675594
-add list=spamhaus-drop address=110.172.192.0/20 comment=SBL677322
-add list=spamhaus-drop address=111.66.64.0/18 comment=SBL677407
-add list=spamhaus-drop address=111.68.64.0/19 comment=SBL677424
-add list=spamhaus-drop address=111.90.140.0/23 comment=SBL693557
-add list=spamhaus-drop address=111.90.142.0/23 comment=SBL693558
-add list=spamhaus-drop address=111.90.147.0/24 comment=SBL693560
-add list=spamhaus-drop address=111.90.152.0/22 comment=SBL700498
-add list=spamhaus-drop address=111.90.156.0/24 comment=SBL620128
-add list=spamhaus-drop address=111.90.157.0/24 comment=SBL628287
-add list=spamhaus-drop address=111.90.158.0/23 comment=SBL693561
-add list=spamhaus-drop address=111.223.244.0/24 comment=SBL693465
-add list=spamhaus-drop address=112.90.143.0/24 comment=SBL655491
-add list=spamhaus-drop address=112.142.0.0/15 comment=SBL682167
-add list=spamhaus-drop address=112.143.0.0/19 comment=SBL675595
-add list=spamhaus-drop address=112.213.96.0/19 comment=SBL668365
-add list=spamhaus-drop address=113.203.208.0/20 comment=SBL669279
-add list=spamhaus-drop address=113.212.128.0/19 comment=SBL78429
-add list=spamhaus-drop address=113.213.128.0/18 comment=SBL682168
-add list=spamhaus-drop address=114.134.28.0/22 comment=SBL395345
-add list=spamhaus-drop address=114.231.216.0/22 comment=SBL641058
-add list=spamhaus-drop address=114.239.188.0/24 comment=SBL641951
-add list=spamhaus-drop address=115.144.69.0/24 comment=SBL506125
-add list=spamhaus-drop address=115.167.3.0/24 comment=SBL683018
-add list=spamhaus-drop address=115.167.64.0/24 comment=SBL686921
-add list=spamhaus-drop address=117.18.0.0/24 comment=SBL628723
-add list=spamhaus-drop address=117.60.11.0/24 comment=SBL641284
-add list=spamhaus-drop address=117.120.136.0/22 comment=SBL689687
-add list=spamhaus-drop address=118.107.0.0/18 comment=SBL687374
-add list=spamhaus-drop address=118.107.16.0/20 comment=SBL657508
-add list=spamhaus-drop address=119.13.179.0/24 comment=SBL652308
-add list=spamhaus-drop address=119.27.192.0/18 comment=SBL675596
-add list=spamhaus-drop address=119.58.0.0/16 comment=SBL286278
-add list=spamhaus-drop address=119.82.8.0/21 comment=SBL419661
-add list=spamhaus-drop address=119.161.184.0/21 comment=SBL681778
-add list=spamhaus-drop address=119.161.248.0/22 comment=SBL695358
-add list=spamhaus-drop address=119.161.252.0/22 comment=SBL695359
-add list=spamhaus-drop address=119.227.224.0/19 comment=SBL237235
-add list=spamhaus-drop address=119.232.0.0/16 comment=SBL230571
-add list=spamhaus-drop address=120.30.0.0/16 comment=SBL687345
-add list=spamhaus-drop address=120.30.64.0/18 comment=SBL677408
-add list=spamhaus-drop address=120.64.0.0/16 comment=SBL253581
-add list=spamhaus-drop address=120.67.0.0/16 comment=SBL247795
-add list=spamhaus-drop address=120.128.128.0/17 comment=SBL266080
-add list=spamhaus-drop address=120.128.192.0/18 comment=SBL253828
-add list=spamhaus-drop address=120.129.0.0/17 comment=SBL251953
-add list=spamhaus-drop address=120.129.128.0/17 comment=SBL251954
-add list=spamhaus-drop address=120.130.0.0/16 comment=SBL253827
-add list=spamhaus-drop address=120.130.128.0/18 comment=SBL253829
-add list=spamhaus-drop address=120.233.59.0/24 comment=SBL656001
-add list=spamhaus-drop address=121.14.35.0/24 comment=SBL655995
-add list=spamhaus-drop address=121.127.233.0/24 comment=SBL673941
-add list=spamhaus-drop address=121.234.236.0/24 comment=SBL641953
-add list=spamhaus-drop address=122.0.196.0/22 comment=SBL695360
-add list=spamhaus-drop address=122.0.216.0/22 comment=SBL695361
-add list=spamhaus-drop address=122.0.240.0/22 comment=SBL695362
-add list=spamhaus-drop address=122.0.244.0/22 comment=SBL695363
-add list=spamhaus-drop address=122.10.112.0/21 comment=SBL675897
-add list=spamhaus-drop address=122.129.0.0/18 comment=SBL221386
-add list=spamhaus-drop address=123.108.108.0/22 comment=SBL675892
-add list=spamhaus-drop address=123.136.80.0/20 comment=SBL620843
-add list=spamhaus-drop address=123.136.92.0/22 comment=SBL689958
-add list=spamhaus-drop address=123.242.0.0/17 comment=SBL675597
-add list=spamhaus-drop address=123.253.204.0/22 comment=SBL664306
-add list=spamhaus-drop address=123.254.104.0/21 comment=SBL692279
-add list=spamhaus-drop address=124.20.0.0/16 comment=SBL677421
-add list=spamhaus-drop address=124.21.0.0/16 comment=SBL677712
-add list=spamhaus-drop address=124.68.0.0/16 comment=SBL211387
-add list=spamhaus-drop address=124.147.128.0/17 comment=SBL675598
-add list=spamhaus-drop address=124.157.0.0/18 comment=SBL221387
-add list=spamhaus-drop address=124.175.224.0/19 comment=SBL677711
-add list=spamhaus-drop address=124.198.131.0/24 comment=SBL687513
-add list=spamhaus-drop address=124.198.132.0/24 comment=SBL687514
-add list=spamhaus-drop address=124.242.0.0/16 comment=SBL262407
-add list=spamhaus-drop address=125.31.192.0/18 comment=SBL233458
-add list=spamhaus-drop address=125.58.0.0/18 comment=SBL221388
-add list=spamhaus-drop address=129.56.0.0/16 comment=SBL679048
-add list=spamhaus-drop address=129.73.0.0/16 comment=SBL701162
-add list=spamhaus-drop address=130.12.44.0/22 comment=SBL697029
-add list=spamhaus-drop address=130.12.180.0/22 comment=SBL690641
-add list=spamhaus-drop address=130.148.0.0/16 comment=SBL257919
-add list=spamhaus-drop address=130.196.0.0/16 comment=SBL257914
-add list=spamhaus-drop address=130.222.0.0/16 comment=SBL101196
-add list=spamhaus-drop address=131.108.16.0/22 comment=SBL276764
-add list=spamhaus-drop address=134.18.0.0/16 comment=SBL221372
-add list=spamhaus-drop address=134.122.128.0/17 comment=SBL657510
-add list=spamhaus-drop address=134.122.168.0/24 comment=SBL630283
-add list=spamhaus-drop address=134.122.188.0/24 comment=SBL629132
-add list=spamhaus-drop address=134.122.189.0/24 comment=SBL637586
-add list=spamhaus-drop address=134.195.104.0/22 comment=SBL690983
-add list=spamhaus-drop address=136.175.100.0/22 comment=SBL698797
-add list=spamhaus-drop address=136.230.0.0/16 comment=SBL211522
-add list=spamhaus-drop address=137.42.0.0/16 comment=SBL624889
-add list=spamhaus-drop address=137.59.60.0/22 comment=SBL635219
-add list=spamhaus-drop address=137.59.232.0/22 comment=SBL395346
-add list=spamhaus-drop address=137.72.0.0/16 comment=SBL101329
-add list=spamhaus-drop address=137.105.0.0/16 comment=SBL268209
-add list=spamhaus-drop address=137.218.0.0/16 comment=SBL278657
-add list=spamhaus-drop address=137.220.128.0/17 comment=SBL669374
-add list=spamhaus-drop address=138.36.92.0/22 comment=SBL249351
-add list=spamhaus-drop address=138.36.136.0/22 comment=SBL296343
-add list=spamhaus-drop address=138.59.4.0/22 comment=SBL291137
-add list=spamhaus-drop address=138.59.204.0/22 comment=SBL286073
-add list=spamhaus-drop address=138.94.216.0/22 comment=SBL276765
-add list=spamhaus-drop address=138.97.156.0/22 comment=SBL286076
-add list=spamhaus-drop address=138.99.36.0/22 comment=SBL261673
-add list=spamhaus-drop address=138.125.0.0/16 comment=SBL312494
-add list=spamhaus-drop address=138.185.116.0/22 comment=SBL492823
-add list=spamhaus-drop address=138.219.172.0/22 comment=SBL286074
-add list=spamhaus-drop address=138.226.236.0/23 comment=SBL693164
-add list=spamhaus-drop address=138.241.0.0/16 comment=SBL386948
-add list=spamhaus-drop address=138.249.125.0/24 comment=SBL700880
-add list=spamhaus-drop address=139.183.192.0/18 comment=SBL675599
-add list=spamhaus-drop address=140.82.64.0/19 comment=SBL502921
-add list=spamhaus-drop address=140.82.96.0/20 comment=SBL502920
-add list=spamhaus-drop address=140.222.0.0/16 comment=SBL693942
-add list=spamhaus-drop address=141.98.8.0/24 comment=SBL642215
-add list=spamhaus-drop address=141.98.9.0/24 comment=SBL692929
-add list=spamhaus-drop address=141.98.10.0/24 comment=SBL694569
-add list=spamhaus-drop address=141.98.11.0/24 comment=SBL620221
-add list=spamhaus-drop address=141.178.0.0/16 comment=SBL268203
-add list=spamhaus-drop address=141.206.128.0/20 comment=SBL502911
-add list=spamhaus-drop address=142.102.0.0/16 comment=SBL307428
-add list=spamhaus-drop address=143.92.32.0/20 comment=SBL654967
-add list=spamhaus-drop address=143.92.43.0/24 comment=SBL612606
-add list=spamhaus-drop address=143.92.48.0/20 comment=SBL664725
-add list=spamhaus-drop address=143.222.0.0/16 comment=SBL691991
-add list=spamhaus-drop address=144.215.0.0/16 comment=SBL641808
-add list=spamhaus-drop address=145.231.0.0/16 comment=SBL268204
-add list=spamhaus-drop address=146.3.0.0/16 comment=SBL220725
-add list=spamhaus-drop address=146.19.5.0/24 comment=SBL626016
-add list=spamhaus-drop address=146.19.125.0/24 comment=SBL683364
-add list=spamhaus-drop address=146.47.0.0/16 comment=SBL642235
-add list=spamhaus-drop address=146.51.0.0/16 comment=SBL458201
-add list=spamhaus-drop address=146.106.0.0/16 comment=SBL385377
-add list=spamhaus-drop address=146.185.222.0/24 comment=SBL634453
-add list=spamhaus-drop address=146.252.0.0/16 comment=SBL418513
-add list=spamhaus-drop address=147.7.0.0/16 comment=SBL268216
-add list=spamhaus-drop address=147.16.0.0/14 comment=SBL302620
-add list=spamhaus-drop address=147.45.47.0/24 comment=SBL647085
-add list=spamhaus-drop address=147.45.124.0/23 comment=SBL654216
-add list=spamhaus-drop address=147.78.224.0/22 comment=SBL463008
-add list=spamhaus-drop address=147.90.182.0/24 comment=SBL700378
-add list=spamhaus-drop address=147.90.214.0/24 comment=SBL700964
-add list=spamhaus-drop address=147.90.219.0/24 comment=SBL700930
-add list=spamhaus-drop address=147.119.0.0/16 comment=SBL267344
-add list=spamhaus-drop address=148.148.0.0/16 comment=SBL312498
-add list=spamhaus-drop address=148.178.0.0/16 comment=SBL79700
-add list=spamhaus-drop address=148.185.0.0/16 comment=SBL272522
-add list=spamhaus-drop address=148.248.0.0/16 comment=SBL84763
-add list=spamhaus-drop address=149.18.83.0/24 comment=SBL690005
-add list=spamhaus-drop address=149.57.11.0/24 comment=SBL671785
-add list=spamhaus-drop address=149.57.16.0/24 comment=SBL671786
-add list=spamhaus-drop address=150.10.0.0/16 comment=SBL222568
-add list=spamhaus-drop address=150.22.128.0/17 comment=SBL235649
-add list=spamhaus-drop address=150.25.0.0/16 comment=SBL268451
-add list=spamhaus-drop address=150.40.98.0/24 comment=SBL701171
-add list=spamhaus-drop address=150.129.212.0/22 comment=SBL277063
-add list=spamhaus-drop address=150.242.120.0/22 comment=SBL277066
-add list=spamhaus-drop address=151.131.0.0/16 comment=SBL691992
-add list=spamhaus-drop address=151.243.11.0/24 comment=SBL701301
-add list=spamhaus-drop address=152.109.0.0/16 comment=SBL307830
-add list=spamhaus-drop address=153.14.0.0/16 comment=SBL220726
-add list=spamhaus-drop address=153.51.160.0/22 comment=SBL693984
-add list=spamhaus-drop address=153.93.0.0/16 comment=SBL268208
-add list=spamhaus-drop address=154.23.189.0/24 comment=SBL699775
-add list=spamhaus-drop address=154.81.166.0/24 comment=SBL701277
-add list=spamhaus-drop address=154.85.48.0/21 comment=SBL639393
-add list=spamhaus-drop address=154.209.190.0/24 comment=SBL637315
-add list=spamhaus-drop address=154.211.12.0/24 comment=SBL636079
-add list=spamhaus-drop address=154.216.188.0/24 comment=SBL655979
-add list=spamhaus-drop address=154.220.66.0/24 comment=SBL689111
-add list=spamhaus-drop address=155.66.0.0/16 comment=SBL267343
-add list=spamhaus-drop address=155.71.0.0/16 comment=SBL410855
-add list=spamhaus-drop address=155.73.0.0/16 comment=SBL257918
-add list=spamhaus-drop address=155.94.203.0/24 comment=SBL681005
-add list=spamhaus-drop address=155.103.68.0/22 comment=SBL698394
-add list=spamhaus-drop address=155.159.0.0/16 comment=SBL457565
-add list=spamhaus-drop address=155.212.236.0/24 comment=SBL693778
-add list=spamhaus-drop address=155.212.238.0/24 comment=SBL693135
-add list=spamhaus-drop address=155.233.0.0/16 comment=SBL530025
-add list=spamhaus-drop address=155.249.0.0/16 comment=SBL257915
-add list=spamhaus-drop address=156.234.43.0/24 comment=SBL699312
-add list=spamhaus-drop address=156.247.40.0/24 comment=SBL699315
-add list=spamhaus-drop address=156.247.54.0/24 comment=SBL698412
-add list=spamhaus-drop address=157.20.182.0/23 comment=SBL655831
-add list=spamhaus-drop address=157.115.0.0/16 comment=SBL268212
-add list=spamhaus-drop address=157.119.64.0/22 comment=SBL395347
-add list=spamhaus-drop address=157.148.116.0/24 comment=SBL656014
-add list=spamhaus-drop address=157.162.0.0/16 comment=SBL220085
-add list=spamhaus-drop address=157.186.0.0/16 comment=SBL186753
-add list=spamhaus-drop address=158.94.208.0/22 comment=SBL686264
-add list=spamhaus-drop address=158.173.51.0/24 comment=SBL692244
-add list=spamhaus-drop address=158.249.0.0/16 comment=SBL307429
-add list=spamhaus-drop address=158.255.72.0/24 comment=SBL701224
-add list=spamhaus-drop address=159.80.0.0/16 comment=SBL307427
-add list=spamhaus-drop address=159.219.0.0/16 comment=SBL254875
-add list=spamhaus-drop address=160.14.0.0/16 comment=SBL249299
-add list=spamhaus-drop address=160.65.0.0/16 comment=SBL693360
-add list=spamhaus-drop address=160.104.0.0/16 comment=SBL688302
-add list=spamhaus-drop address=160.116.0.0/16 comment=SBL458209
-add list=spamhaus-drop address=160.117.0.0/16 comment=SBL316955
-add list=spamhaus-drop address=160.121.0.0/16 comment=SBL458199
-add list=spamhaus-drop address=160.122.0.0/16 comment=SBL457567
-add list=spamhaus-drop address=160.180.0.0/16 comment=SBL272081
-add list=spamhaus-drop address=160.188.0.0/16 comment=SBL331922
-add list=spamhaus-drop address=160.240.0.0/16 comment=SBL253946
-add list=spamhaus-drop address=161.0.0.0/19 comment=SBL233406
-add list=spamhaus-drop address=161.0.68.0/22 comment=SBL291136
-add list=spamhaus-drop address=161.1.0.0/16 comment=SBL390711
-add list=spamhaus-drop address=161.60.0.0/16 comment=SBL635104
-add list=spamhaus-drop address=161.248.6.0/23 comment=SBL698504
-add list=spamhaus-drop address=161.248.178.0/23 comment=SBL687556
-add list=spamhaus-drop address=162.71.0.0/19 comment=SBL642393
-add list=spamhaus-drop address=162.217.160.0/21 comment=SBL698118
-add list=spamhaus-drop address=162.246.184.0/22 comment=SBL700863
-add list=spamhaus-drop address=162.249.20.0/22 comment=SBL325380
-add list=spamhaus-drop address=163.47.19.0/24 comment=SBL209997
-add list=spamhaus-drop address=163.50.0.0/16 comment=SBL247800
-add list=spamhaus-drop address=163.61.188.0/23 comment=SBL697980
-add list=spamhaus-drop address=163.61.216.0/24 comment=SBL698607
-add list=spamhaus-drop address=163.198.0.0/16 comment=SBL458207
-add list=spamhaus-drop address=163.250.0.0/16 comment=SBL287443
-add list=spamhaus-drop address=163.254.0.0/16 comment=SBL242814
-add list=spamhaus-drop address=164.6.0.0/16 comment=SBL268270
-add list=spamhaus-drop address=164.79.0.0/16 comment=SBL287439
-add list=spamhaus-drop address=164.88.0.0/16 comment=SBL458132
-add list=spamhaus-drop address=164.155.0.0/16 comment=SBL457563
-add list=spamhaus-drop address=164.215.103.0/24 comment=SBL634681
-add list=spamhaus-drop address=165.3.0.0/16 comment=SBL457564
-add list=spamhaus-drop address=165.102.0.0/16 comment=SBL229889
-add list=spamhaus-drop address=167.31.0.0/16 comment=SBL697060
-add list=spamhaus-drop address=167.74.0.0/18 comment=SBL178647
-add list=spamhaus-drop address=167.87.0.0/16 comment=SBL701163
-add list=spamhaus-drop address=167.148.201.0/24 comment=SBL700504
-add list=spamhaus-drop address=167.158.0.0/16 comment=SBL325621
-add list=spamhaus-drop address=167.185.0.0/16 comment=SBL293152
-add list=spamhaus-drop address=167.224.48.0/21 comment=SBL502895
-add list=spamhaus-drop address=167.249.200.0/22 comment=SBL286077
-add list=spamhaus-drop address=167.253.48.0/22 comment=SBL699892
-add list=spamhaus-drop address=168.0.212.0/22 comment=SBL286078
-add list=spamhaus-drop address=168.64.0.0/16 comment=SBL287441
-add list=spamhaus-drop address=168.80.0.0/15 comment=SBL458208
-add list=spamhaus-drop address=168.151.4.0/23 comment=SBL430375
-add list=spamhaus-drop address=168.151.21.0/24 comment=SBL536567
-add list=spamhaus-drop address=168.151.32.0/21 comment=SBL477397
-add list=spamhaus-drop address=168.151.44.0/22 comment=SBL477399
-add list=spamhaus-drop address=168.151.48.0/22 comment=SBL477401
-add list=spamhaus-drop address=168.151.52.0/23 comment=SBL477400
-add list=spamhaus-drop address=168.151.56.0/21 comment=SBL477405
-add list=spamhaus-drop address=168.151.64.0/22 comment=SBL477404
-add list=spamhaus-drop address=168.151.68.0/23 comment=SBL477403
-add list=spamhaus-drop address=168.151.72.0/21 comment=SBL477406
-add list=spamhaus-drop address=168.151.80.0/20 comment=SBL477408
-add list=spamhaus-drop address=168.151.96.0/19 comment=SBL477409
-add list=spamhaus-drop address=168.151.128.0/20 comment=SBL477407
-add list=spamhaus-drop address=168.151.145.0/24 comment=SBL477412
-add list=spamhaus-drop address=168.151.146.0/23 comment=SBL477413
-add list=spamhaus-drop address=168.151.148.0/22 comment=SBL477410
-add list=spamhaus-drop address=168.151.152.0/22 comment=SBL477411
-add list=spamhaus-drop address=168.151.157.0/24 comment=SBL477416
-add list=spamhaus-drop address=168.151.158.0/23 comment=SBL477415
-add list=spamhaus-drop address=168.151.160.0/20 comment=SBL477417
-add list=spamhaus-drop address=168.151.184.0/22 comment=SBL477414
-add list=spamhaus-drop address=168.151.192.0/20 comment=SBL477388
-add list=spamhaus-drop address=168.151.208.0/21 comment=SBL477389
-add list=spamhaus-drop address=168.151.216.0/22 comment=SBL477390
-add list=spamhaus-drop address=168.151.220.0/23 comment=SBL477391
-add list=spamhaus-drop address=168.151.224.0/22 comment=SBL536565
-add list=spamhaus-drop address=168.151.228.0/23 comment=SBL536566
-add list=spamhaus-drop address=168.151.248.0/22 comment=SBL477393
-add list=spamhaus-drop address=168.151.252.0/23 comment=SBL536575
-add list=spamhaus-drop address=168.181.52.0/22 comment=SBL291135
-add list=spamhaus-drop address=168.195.76.0/22 comment=SBL379851
-add list=spamhaus-drop address=168.196.236.0/22 comment=SBL405273
-add list=spamhaus-drop address=168.196.240.0/22 comment=SBL424251
-add list=spamhaus-drop address=168.198.0.0/16 comment=SBL458174
-add list=spamhaus-drop address=168.206.0.0/16 comment=SBL458172
-add list=spamhaus-drop address=168.227.140.0/22 comment=SBL396809
-add list=spamhaus-drop address=169.40.60.0/22 comment=SBL700954
-add list=spamhaus-drop address=169.129.0.0/16 comment=SBL530031
-add list=spamhaus-drop address=169.136.224.0/19 comment=SBL530361
-add list=spamhaus-drop address=170.67.0.0/16 comment=SBL8148
-add list=spamhaus-drop address=170.83.232.0/22 comment=SBL396810
-add list=spamhaus-drop address=170.113.0.0/16 comment=SBL102573
-add list=spamhaus-drop address=170.130.10.0/23 comment=SBL696238
-add list=spamhaus-drop address=170.130.43.0/24 comment=SBL690003
-add list=spamhaus-drop address=170.179.0.0/16 comment=SBL221379
-add list=spamhaus-drop address=170.247.220.0/22 comment=SBL379853
-add list=spamhaus-drop address=171.26.0.0/16 comment=SBL268364
-add list=spamhaus-drop address=172.94.0.0/17 comment=SBL688689
-add list=spamhaus-drop address=172.94.9.0/24 comment=SBL692903
-add list=spamhaus-drop address=172.111.128.0/17 comment=SBL688605
-add list=spamhaus-drop address=172.111.246.0/24 comment=SBL700859
-add list=spamhaus-drop address=172.247.38.0/24 comment=SBL608973
-add list=spamhaus-drop address=173.44.0.0/19 comment=SBL682084
-add list=spamhaus-drop address=173.239.214.0/24 comment=SBL700625
-add list=spamhaus-drop address=173.239.224.0/24 comment=SBL699478
-add list=spamhaus-drop address=173.244.55.0/24 comment=SBL694455
-add list=spamhaus-drop address=175.103.64.0/18 comment=SBL221380
-add list=spamhaus-drop address=176.65.132.0/24 comment=SBL686258
-add list=spamhaus-drop address=176.65.134.0/24 comment=SBL689704
-add list=spamhaus-drop address=176.65.139.0/24 comment=SBL692426
-add list=spamhaus-drop address=176.65.144.0/24 comment=SBL701006
-add list=spamhaus-drop address=176.65.148.0/22 comment=SBL679272
-add list=spamhaus-drop address=176.65.149.0/24 comment=SBL676058
-add list=spamhaus-drop address=176.98.187.0/24 comment=SBL689997
-add list=spamhaus-drop address=176.120.22.0/24 comment=SBL692137
-add list=spamhaus-drop address=176.126.192.0/23 comment=SBL493684
-add list=spamhaus-drop address=176.126.194.0/24 comment=SBL493685
-add list=spamhaus-drop address=176.223.116.0/23 comment=SBL493686
-add list=spamhaus-drop address=176.223.118.0/24 comment=SBL493687
-add list=spamhaus-drop address=176.223.188.0/24 comment=SBL700881
-add list=spamhaus-drop address=177.234.136.0/21 comment=SBL291134
-add list=spamhaus-drop address=178.16.52.0/22 comment=SBL683901
-add list=spamhaus-drop address=178.20.210.0/24 comment=SBL697977
-add list=spamhaus-drop address=179.43.175.0/24 comment=SBL628730
-add list=spamhaus-drop address=180.178.180.0/24 comment=SBL700636
-add list=spamhaus-drop address=180.178.191.0/24 comment=SBL700965
-add list=spamhaus-drop address=180.178.192.0/18 comment=SBL240529
-add list=spamhaus-drop address=180.222.32.0/19 comment=SBL132914
-add list=spamhaus-drop address=180.235.124.0/22 comment=SBL304782
-add list=spamhaus-drop address=181.177.64.0/18 comment=SBL214239
-add list=spamhaus-drop address=181.214.147.0/24 comment=SBL693543
-add list=spamhaus-drop address=181.232.172.0/23 comment=SBL691431
-add list=spamhaus-drop address=182.237.0.0/22 comment=SBL692456
-add list=spamhaus-drop address=185.7.214.0/24 comment=SBL638393
-add list=spamhaus-drop address=185.7.215.0/24 comment=SBL618817
-add list=spamhaus-drop address=185.11.61.0/24 comment=SBL690074
-add list=spamhaus-drop address=185.14.192.0/24 comment=SBL394686
-add list=spamhaus-drop address=185.19.40.0/24 comment=SBL694572
-add list=spamhaus-drop address=185.30.160.0/23 comment=SBL677547
-add list=spamhaus-drop address=185.30.168.0/22 comment=SBL448551
-add list=spamhaus-drop address=185.34.147.0/24 comment=SBL699733
-add list=spamhaus-drop address=185.36.80.0/24 comment=SBL619176
-add list=spamhaus-drop address=185.36.81.0/24 comment=SBL641912
-add list=spamhaus-drop address=185.36.82.0/23 comment=SBL619177
-add list=spamhaus-drop address=185.37.195.0/24 comment=SBL682242
-add list=spamhaus-drop address=185.42.164.0/24 comment=SBL679454
-add list=spamhaus-drop address=185.56.83.0/24 comment=SBL594400
-add list=spamhaus-drop address=185.64.23.0/24 comment=SBL492825
-add list=spamhaus-drop address=185.66.220.0/22 comment=SBL701228
-add list=spamhaus-drop address=185.68.152.0/22 comment=SBL687109
-add list=spamhaus-drop address=185.81.68.0/24 comment=SBL690075
-add list=spamhaus-drop address=185.93.89.0/24 comment=SBL678921
-add list=spamhaus-drop address=185.100.120.0/22 comment=SBL698132
-add list=spamhaus-drop address=185.110.0.0/22 comment=SBL461185
-add list=spamhaus-drop address=185.116.172.0/23 comment=SBL310726
-add list=spamhaus-drop address=185.116.175.0/24 comment=SBL310727
-add list=spamhaus-drop address=185.120.8.0/22 comment=SBL493891
-add list=spamhaus-drop address=185.121.188.0/22 comment=SBL701225
-add list=spamhaus-drop address=185.122.128.0/22 comment=SBL310728
-add list=spamhaus-drop address=185.127.44.0/22 comment=SBL461184
-add list=spamhaus-drop address=185.127.56.0/22 comment=SBL310729
-add list=spamhaus-drop address=185.127.68.0/22 comment=SBL300243
-add list=spamhaus-drop address=185.127.76.0/22 comment=SBL300242
-add list=spamhaus-drop address=185.129.8.0/22 comment=SBL310730
-add list=spamhaus-drop address=185.129.208.0/22 comment=SBL448437
-add list=spamhaus-drop address=185.130.36.0/22 comment=SBL310731
-add list=spamhaus-drop address=185.132.8.0/22 comment=SBL461193
-add list=spamhaus-drop address=185.132.53.0/24 comment=SBL692133
-add list=spamhaus-drop address=185.134.48.0/22 comment=SBL300238
-add list=spamhaus-drop address=185.137.98.0/24 comment=SBL627582
-add list=spamhaus-drop address=185.139.96.0/22 comment=SBL701226
-add list=spamhaus-drop address=185.144.180.0/22 comment=SBL463001
-add list=spamhaus-drop address=185.148.240.0/22 comment=SBL688519
-add list=spamhaus-drop address=185.152.192.0/22 comment=SBL701227
-add list=spamhaus-drop address=185.161.148.0/22 comment=SBL463010
-add list=spamhaus-drop address=185.165.78.0/24 comment=SBL700856
-add list=spamhaus-drop address=185.166.92.0/24 comment=SBL697030
-add list=spamhaus-drop address=185.169.4.0/24 comment=SBL642216
-add list=spamhaus-drop address=185.189.73.0/24 comment=SBL618811
-add list=spamhaus-drop address=185.192.36.0/22 comment=SBL412029
-add list=spamhaus-drop address=185.192.100.0/23 comment=SBL693218
-add list=spamhaus-drop address=185.192.103.0/24 comment=SBL700275
-add list=spamhaus-drop address=185.197.182.0/24 comment=SBL700882
-add list=spamhaus-drop address=185.212.240.0/22 comment=SBL635928
-add list=spamhaus-drop address=185.215.132.0/22 comment=SBL448554
-add list=spamhaus-drop address=185.215.247.0/24 comment=SBL680980
-add list=spamhaus-drop address=185.218.16.0/24 comment=SBL696770
-add list=spamhaus-drop address=185.230.14.0/24 comment=SBL681783
-add list=spamhaus-drop address=185.232.45.0/24 comment=SBL618810
-add list=spamhaus-drop address=185.235.167.0/24 comment=SBL700883
-add list=spamhaus-drop address=185.237.104.0/24 comment=SBL675590
-add list=spamhaus-drop address=185.238.176.0/22 comment=SBL463012
-add list=spamhaus-drop address=185.239.44.0/22 comment=SBL641968
-add list=spamhaus-drop address=185.239.84.0/22 comment=SBL690071
-add list=spamhaus-drop address=185.241.208.0/24 comment=SBL683002
-add list=spamhaus-drop address=185.241.211.0/24 comment=SBL696402
-add list=spamhaus-drop address=185.242.3.0/24 comment=SBL692424
-add list=spamhaus-drop address=185.243.96.0/24 comment=SBL691553
-add list=spamhaus-drop address=185.244.249.0/24 comment=SBL619773
-add list=spamhaus-drop address=185.245.62.0/23 comment=SBL699998
-add list=spamhaus-drop address=185.255.20.0/22 comment=SBL698770
-add list=spamhaus-drop address=185.255.192.0/22 comment=SBL424022
-add list=spamhaus-drop address=186.65.112.0/20 comment=SBL264087
-add list=spamhaus-drop address=186.179.0.0/18 comment=SBL264520
-add list=spamhaus-drop address=187.19.64.0/20 comment=SBL544023
-add list=spamhaus-drop address=188.124.50.0/24 comment=SBL693776
-add list=spamhaus-drop address=188.172.160.0/20 comment=SBL308891
-add list=spamhaus-drop address=188.208.48.0/22 comment=SBL461202
-add list=spamhaus-drop address=188.208.52.0/22 comment=SBL493690
-add list=spamhaus-drop address=188.213.23.0/24 comment=SBL493895
-add list=spamhaus-drop address=188.213.206.0/23 comment=SBL493695
-add list=spamhaus-drop address=188.213.214.0/23 comment=SBL493696
-add list=spamhaus-drop address=188.213.248.0/22 comment=SBL461203
-add list=spamhaus-drop address=188.213.252.0/22 comment=SBL461204
-add list=spamhaus-drop address=188.214.140.0/24 comment=SBL493896
-add list=spamhaus-drop address=188.214.155.0/24 comment=SBL493897
-add list=spamhaus-drop address=188.214.193.0/24 comment=SBL493898
-add list=spamhaus-drop address=188.215.72.0/23 comment=SBL699833
-add list=spamhaus-drop address=188.240.14.0/24 comment=SBL688281
-add list=spamhaus-drop address=188.241.177.0/24 comment=SBL655144
-add list=spamhaus-drop address=188.247.230.0/24 comment=SBL122292
-add list=spamhaus-drop address=190.168.128.0/18 comment=SBL543827
-add list=spamhaus-drop address=190.168.192.0/18 comment=SBL544039
-add list=spamhaus-drop address=190.185.108.0/22 comment=SBL424254
-add list=spamhaus-drop address=190.196.253.0/24 comment=SBL699954
-add list=spamhaus-drop address=191.101.31.0/24 comment=SBL692717
-add list=spamhaus-drop address=192.5.56.0/24 comment=SBL698157
-add list=spamhaus-drop address=192.5.103.0/24 comment=SBL212979
-add list=spamhaus-drop address=192.34.90.0/24 comment=SBL698156
-add list=spamhaus-drop address=192.35.52.0/23 comment=SBL636031
-add list=spamhaus-drop address=192.35.54.0/24 comment=SBL636032
-add list=spamhaus-drop address=192.40.29.0/24 comment=SBL210095
-add list=spamhaus-drop address=192.42.146.0/24 comment=SBL698134
-add list=spamhaus-drop address=192.54.110.0/24 comment=SBL221778
-add list=spamhaus-drop address=192.65.202.0/24 comment=SBL698158
-add list=spamhaus-drop address=192.73.17.0/24 comment=SBL698135
-add list=spamhaus-drop address=192.80.44.0/24 comment=SBL676712
-add list=spamhaus-drop address=192.88.104.0/24 comment=SBL649953
-add list=spamhaus-drop address=192.88.117.0/24 comment=SBL649971
-add list=spamhaus-drop address=192.88.118.0/24 comment=SBL648563
-add list=spamhaus-drop address=192.88.120.0/24 comment=SBL649955
-add list=spamhaus-drop address=192.88.122.0/24 comment=SBL649956
-add list=spamhaus-drop address=192.88.128.0/24 comment=SBL648564
-add list=spamhaus-drop address=192.88.129.0/24 comment=SBL649957
-add list=spamhaus-drop address=192.88.130.0/24 comment=SBL649958
-add list=spamhaus-drop address=192.88.131.0/24 comment=SBL649959
-add list=spamhaus-drop address=192.88.133.0/24 comment=SBL649960
-add list=spamhaus-drop address=192.94.211.0/24 comment=SBL682308
-add list=spamhaus-drop address=192.94.240.0/24 comment=SBL675008
-add list=spamhaus-drop address=192.96.87.0/24 comment=SBL650001
-add list=spamhaus-drop address=192.96.146.0/24 comment=SBL461490
-add list=spamhaus-drop address=192.100.88.0/24 comment=SBL96642
-add list=spamhaus-drop address=192.101.44.0/24 comment=SBL210168
-add list=spamhaus-drop address=192.101.181.0/24 comment=SBL210187
-add list=spamhaus-drop address=192.101.187.0/24 comment=SBL96646
-add list=spamhaus-drop address=192.101.208.0/20 comment=SBL521793
-add list=spamhaus-drop address=192.101.224.0/20 comment=SBL521792
-add list=spamhaus-drop address=192.101.240.0/21 comment=SBL97209
-add list=spamhaus-drop address=192.101.248.0/23 comment=SBL97208
-add list=spamhaus-drop address=192.104.73.0/24 comment=SBL700026
-add list=spamhaus-drop address=192.108.0.0/24 comment=SBL700020
-add list=spamhaus-drop address=192.109.138.0/24 comment=SBL682631
-add list=spamhaus-drop address=192.109.200.0/24 comment=SBL692428
-add list=spamhaus-drop address=192.111.228.0/24 comment=SBL676713
-add list=spamhaus-drop address=192.119.167.0/24 comment=SBL683468
-add list=spamhaus-drop address=192.119.173.0/24 comment=SBL683469
-add list=spamhaus-drop address=192.124.123.0/24 comment=SBL693940
-add list=spamhaus-drop address=192.132.100.0/24 comment=SBL613557
-add list=spamhaus-drop address=192.133.3.0/24 comment=SBL221771
-add list=spamhaus-drop address=192.139.74.0/24 comment=SBL676714
-add list=spamhaus-drop address=192.147.254.0/24 comment=SBL676715
-add list=spamhaus-drop address=192.150.239.0/24 comment=SBL676716
-add list=spamhaus-drop address=192.152.194.0/24 comment=SBL221768
-add list=spamhaus-drop address=192.153.55.0/24 comment=SBL676717
-add list=spamhaus-drop address=192.154.11.0/24 comment=SBL226063
-add list=spamhaus-drop address=192.159.99.0/24 comment=SBL682997
-add list=spamhaus-drop address=192.160.44.0/24 comment=SBL9493
-add list=spamhaus-drop address=192.162.199.0/24 comment=SBL694563
-add list=spamhaus-drop address=192.190.97.0/24 comment=SBL223556
-add list=spamhaus-drop address=192.195.150.0/24 comment=SBL223555
-add list=spamhaus-drop address=192.195.187.0/24 comment=SBL676719
-add list=spamhaus-drop address=192.203.188.0/24 comment=SBL676720
-add list=spamhaus-drop address=192.203.252.0/24 comment=SBL223554
-add list=spamhaus-drop address=192.206.114.0/24 comment=SBL226064
-add list=spamhaus-drop address=192.207.169.0/24 comment=SBL698154
-add list=spamhaus-drop address=192.226.16.0/20 comment=SBL245072
-add list=spamhaus-drop address=192.229.32.0/19 comment=SBL106075
-add list=spamhaus-drop address=192.231.66.0/24 comment=SBL221765
-add list=spamhaus-drop address=192.231.100.0/24 comment=SBL521574
-add list=spamhaus-drop address=192.231.165.0/24 comment=SBL698155
-add list=spamhaus-drop address=192.234.55.0/24 comment=SBL698133
-add list=spamhaus-drop address=192.234.156.0/24 comment=SBL521493
-add list=spamhaus-drop address=192.234.189.0/24 comment=SBL221779
-add list=spamhaus-drop address=192.234.220.0/24 comment=SBL693938
-add list=spamhaus-drop address=192.245.101.0/24 comment=SBL210097
-add list=spamhaus-drop address=192.245.188.0/24 comment=SBL521494
-add list=spamhaus-drop address=192.251.231.0/24 comment=SBL419281
-add list=spamhaus-drop address=192.252.16.0/20 comment=SBL502925
-add list=spamhaus-drop address=192.252.176.0/20 comment=SBL655316
-add list=spamhaus-drop address=192.253.240.0/20 comment=SBL688701
-add list=spamhaus-drop address=192.253.248.0/24 comment=SBL692904
-add list=spamhaus-drop address=192.253.254.0/24 comment=SBL700860
-add list=spamhaus-drop address=193.3.164.0/24 comment=SBL618824
-add list=spamhaus-drop address=193.24.123.0/24 comment=SBL676666
-add list=spamhaus-drop address=193.26.115.0/24 comment=SBL687501
-add list=spamhaus-drop address=193.30.144.0/20 comment=SBL618910
-add list=spamhaus-drop address=193.30.241.0/24 comment=SBL694568
-add list=spamhaus-drop address=193.32.66.0/23 comment=SBL493700
-add list=spamhaus-drop address=193.32.162.0/24 comment=SBL636059
-add list=spamhaus-drop address=193.46.255.0/24 comment=SBL682862
-add list=spamhaus-drop address=193.139.0.0/16 comment=SBL268277
-add list=spamhaus-drop address=193.142.146.0/23 comment=SBL648581
-add list=spamhaus-drop address=193.143.1.0/24 comment=SBL634458
-add list=spamhaus-drop address=193.178.158.0/24 comment=SBL699557
-add list=spamhaus-drop address=193.202.82.0/23 comment=SBL687479
-add list=spamhaus-drop address=193.226.76.0/24 comment=SBL690001
-add list=spamhaus-drop address=193.233.200.0/24 comment=SBL619587
-add list=spamhaus-drop address=193.233.248.0/22 comment=SBL686883
-add list=spamhaus-drop address=193.233.255.0/24 comment=SBL625301
-add list=spamhaus-drop address=193.239.154.0/23 comment=SBL520298
-add list=spamhaus-drop address=193.242.153.0/24 comment=SBL689988
-add list=spamhaus-drop address=193.243.0.0/17 comment=SBL241018
-add list=spamhaus-drop address=194.0.234.0/24 comment=SBL654211
-add list=spamhaus-drop address=194.11.246.0/24 comment=SBL671713
-add list=spamhaus-drop address=194.26.29.0/24 comment=SBL689989
-add list=spamhaus-drop address=194.26.69.0/24 comment=SBL689990
-add list=spamhaus-drop address=194.26.192.0/24 comment=SBL687515
-add list=spamhaus-drop address=194.38.20.0/22 comment=SBL691383
-add list=spamhaus-drop address=194.38.21.0/24 comment=SBL690096
-add list=spamhaus-drop address=194.38.22.0/24 comment=SBL691355
-add list=spamhaus-drop address=194.41.60.0/23 comment=SBL493702
-add list=spamhaus-drop address=194.62.244.0/22 comment=SBL682240
-add list=spamhaus-drop address=194.85.250.0/24 comment=SBL689982
-add list=spamhaus-drop address=194.102.227.0/24 comment=SBL690000
-add list=spamhaus-drop address=194.116.236.0/24 comment=SBL701048
-add list=spamhaus-drop address=194.180.64.0/20 comment=SBL679673
-add list=spamhaus-drop address=195.24.237.0/24 comment=SBL694574
-add list=spamhaus-drop address=195.96.32.0/19 comment=SBL679674
-add list=spamhaus-drop address=195.133.16.0/24 comment=SBL689981
-add list=spamhaus-drop address=195.162.249.0/24 comment=SBL700955
-add list=spamhaus-drop address=195.162.250.0/23 comment=SBL700956
-add list=spamhaus-drop address=195.162.252.0/24 comment=SBL700957
-add list=spamhaus-drop address=195.177.92.0/24 comment=SBL672494
-add list=spamhaus-drop address=195.178.110.0/24 comment=SBL677468
-add list=spamhaus-drop address=195.178.148.0/23 comment=SBL688920
-add list=spamhaus-drop address=195.181.224.0/20 comment=SBL594334
-add list=spamhaus-drop address=196.10.61.0/24 comment=SBL530026
-add list=spamhaus-drop address=196.10.62.0/23 comment=SBL530030
-add list=spamhaus-drop address=196.10.64.0/19 comment=SBL458171
-add list=spamhaus-drop address=196.15.64.0/18 comment=SBL458198
-add list=spamhaus-drop address=196.16.0.0/14 comment=SBL364590
-add list=spamhaus-drop address=196.49.11.0/24 comment=SBL675329
-add list=spamhaus-drop address=196.216.1.0/24 comment=SBL698159
-add list=spamhaus-drop address=196.223.43.0/24 comment=SBL675328
-add list=spamhaus-drop address=196.251.64.0/18 comment=SBL678968
-add list=spamhaus-drop address=196.251.65.0/24 comment=SBL700367
-add list=spamhaus-drop address=196.251.66.0/23 comment=SBL675237
-add list=spamhaus-drop address=196.251.69.0/24 comment=SBL675241
-add list=spamhaus-drop address=196.251.80.0/23 comment=SBL675244
-add list=spamhaus-drop address=196.251.85.0/24 comment=SBL675254
-add list=spamhaus-drop address=196.251.92.0/22 comment=SBL675251
-add list=spamhaus-drop address=196.251.92.0/24 comment=SBL699923
-add list=spamhaus-drop address=196.251.96.0/24 comment=SBL675252
-add list=spamhaus-drop address=196.251.98.0/23 comment=SBL675253
-add list=spamhaus-drop address=196.251.100.0/24 comment=SBL699724
-add list=spamhaus-drop address=196.251.102.0/24 comment=SBL700258
-add list=spamhaus-drop address=196.251.107.0/24 comment=SBL689238
-add list=spamhaus-drop address=196.251.112.0/22 comment=SBL675238
-add list=spamhaus-drop address=196.251.116.0/23 comment=SBL675239
-add list=spamhaus-drop address=196.251.118.0/24 comment=SBL675240
-add list=spamhaus-drop address=196.251.121.0/24 comment=SBL699726
-add list=spamhaus-drop address=196.251.122.0/24 comment=SBL699622
-add list=spamhaus-drop address=197.11.156.0/24 comment=SBL696992
-add list=spamhaus-drop address=197.231.248.0/22 comment=SBL698608
-add list=spamhaus-drop address=197.234.221.0/24 comment=SBL430939
-add list=spamhaus-drop address=198.13.64.0/21 comment=SBL679727
-add list=spamhaus-drop address=198.13.72.0/23 comment=SBL679728
-add list=spamhaus-drop address=198.17.78.0/24 comment=SBL693937
-add list=spamhaus-drop address=198.17.197.0/24 comment=SBL676721
-add list=spamhaus-drop address=198.20.16.0/20 comment=SBL107773
-add list=spamhaus-drop address=198.37.0.0/22 comment=SBL624890
-add list=spamhaus-drop address=198.41.4.0/22 comment=SBL698164
-add list=spamhaus-drop address=198.45.32.0/20 comment=SBL110170
-add list=spamhaus-drop address=198.45.64.0/19 comment=SBL177843
-add list=spamhaus-drop address=198.46.0.0/21 comment=SBL693936
-add list=spamhaus-drop address=198.46.8.0/23 comment=SBL693935
-add list=spamhaus-drop address=198.51.77.0/24 comment=SBL685478
-add list=spamhaus-drop address=198.51.78.0/23 comment=SBL685479
-add list=spamhaus-drop address=198.51.80.0/23 comment=SBL685480
-add list=spamhaus-drop address=198.51.161.0/24 comment=SBL688014
-add list=spamhaus-drop address=198.54.232.0/24 comment=SBL458233
-add list=spamhaus-drop address=198.56.0.0/21 comment=SBL698138
-add list=spamhaus-drop address=198.56.64.0/18 comment=SBL178648
-add list=spamhaus-drop address=198.57.64.0/20 comment=SBL101250
-add list=spamhaus-drop address=198.62.0.0/21 comment=SBL698430
-add list=spamhaus-drop address=198.62.16.0/20 comment=SBL641798
-add list=spamhaus-drop address=198.62.70.0/24 comment=SBL210101
-add list=spamhaus-drop address=198.62.76.0/24 comment=SBL210161
-add list=spamhaus-drop address=198.62.119.0/24 comment=SBL698139
-add list=spamhaus-drop address=198.96.160.0/24 comment=SBL698140
-add list=spamhaus-drop address=198.96.224.0/20 comment=SBL110171
-add list=spamhaus-drop address=198.97.8.0/22 comment=SBL693934
-add list=spamhaus-drop address=198.97.12.0/24 comment=SBL693933
-add list=spamhaus-drop address=198.99.106.0/24 comment=SBL698141
-add list=spamhaus-drop address=198.99.178.0/24 comment=SBL698143
-add list=spamhaus-drop address=198.99.245.0/24 comment=SBL96862
-add list=spamhaus-drop address=198.102.222.0/24 comment=SBL221777
-add list=spamhaus-drop address=198.133.88.0/22 comment=SBL693932
-add list=spamhaus-drop address=198.133.120.0/24 comment=SBL522183
-add list=spamhaus-drop address=198.134.139.0/24 comment=SBL693931
-add list=spamhaus-drop address=198.135.205.0/24 comment=SBL700027
-add list=spamhaus-drop address=198.135.237.0/24 comment=SBL693930
-add list=spamhaus-drop address=198.136.189.0/24 comment=SBL700022
-add list=spamhaus-drop address=198.137.160.0/24 comment=SBL693929
-add list=spamhaus-drop address=198.140.157.0/24 comment=SBL676722
-add list=spamhaus-drop address=198.148.212.0/24 comment=SBL221776
-add list=spamhaus-drop address=198.151.16.0/20 comment=SBL244694
-add list=spamhaus-drop address=198.151.138.0/24 comment=SBL96863
-add list=spamhaus-drop address=198.151.152.0/22 comment=SBL23969
-add list=spamhaus-drop address=198.153.0.0/21 comment=SBL693928
-add list=spamhaus-drop address=198.153.32.0/20 comment=SBL503548
-add list=spamhaus-drop address=198.160.205.0/24 comment=SBL221774
-add list=spamhaus-drop address=198.160.212.0/22 comment=SBL698160
-add list=spamhaus-drop address=198.160.216.0/24 comment=SBL698161
-add list=spamhaus-drop address=198.160.231.0/24 comment=SBL331917
-add list=spamhaus-drop address=198.160.232.0/22 comment=SBL698910
-add list=spamhaus-drop address=198.160.236.0/24 comment=SBL698911
-add list=spamhaus-drop address=198.169.201.0/24 comment=SBL212980
-add list=spamhaus-drop address=198.177.175.0/24 comment=SBL210085
-add list=spamhaus-drop address=198.177.176.0/22 comment=SBL210086
-add list=spamhaus-drop address=198.177.180.0/24 comment=SBL210087
-add list=spamhaus-drop address=198.177.214.0/24 comment=SBL212981
-add list=spamhaus-drop address=198.177.216.0/24 comment=SBL676723
-add list=spamhaus-drop address=198.178.193.0/24 comment=SBL700028
-add list=spamhaus-drop address=198.179.22.0/24 comment=SBL217199
-add list=spamhaus-drop address=198.180.189.0/24 comment=SBL689235
-add list=spamhaus-drop address=198.180.196.0/24 comment=SBL698162
-add list=spamhaus-drop address=198.181.0.0/22 comment=SBL693927
-add list=spamhaus-drop address=198.182.246.0/24 comment=SBL693926
-add list=spamhaus-drop address=198.183.32.0/19 comment=SBL96708
-add list=spamhaus-drop address=198.183.238.0/24 comment=SBL689236
-add list=spamhaus-drop address=198.184.193.0/24 comment=SBL212982
-add list=spamhaus-drop address=198.186.25.0/24 comment=SBL23976
-add list=spamhaus-drop address=198.187.192.0/24 comment=SBL223552
-add list=spamhaus-drop address=198.187.207.0/24 comment=SBL676724
-add list=spamhaus-drop address=198.187.208.0/23 comment=SBL676725
-add list=spamhaus-drop address=198.187.210.0/24 comment=SBL676726
-add list=spamhaus-drop address=198.190.173.0/24 comment=SBL212764
-add list=spamhaus-drop address=198.193.0.0/16 comment=SBL697049
-add list=spamhaus-drop address=198.195.0.0/16 comment=SBL697050
-add list=spamhaus-drop address=198.195.238.0/23 comment=SBL697282
-add list=spamhaus-drop address=198.196.0.0/16 comment=SBL697053
-add list=spamhaus-drop address=198.198.0.0/16 comment=SBL679669
-add list=spamhaus-drop address=198.200.0.0/21 comment=SBL462737
-add list=spamhaus-drop address=198.200.8.0/23 comment=SBL462736
-add list=spamhaus-drop address=198.202.223.0/24 comment=SBL689237
-add list=spamhaus-drop address=198.202.237.0/24 comment=SBL217198
-add list=spamhaus-drop address=198.204.0.0/21 comment=SBL8179
-add list=spamhaus-drop address=198.206.140.0/24 comment=SBL301221
-add list=spamhaus-drop address=198.206.152.0/24 comment=SBL701041
-add list=spamhaus-drop address=198.212.132.0/24 comment=SBL223551
-add list=spamhaus-drop address=198.235.160.0/20 comment=SBL641799
-add list=spamhaus-drop address=198.240.64.0/18 comment=SBL264086
-add list=spamhaus-drop address=198.241.64.0/18 comment=SBL96706
-add list=spamhaus-drop address=198.244.32.0/21 comment=SBL676727
-add list=spamhaus-drop address=198.244.40.0/22 comment=SBL676728
-add list=spamhaus-drop address=198.244.44.0/23 comment=SBL676729
-add list=spamhaus-drop address=198.244.46.0/24 comment=SBL676730
-add list=spamhaus-drop address=198.246.162.0/24 comment=SBL462727
-add list=spamhaus-drop address=198.252.32.0/19 comment=SBL187517
-add list=spamhaus-drop address=198.252.174.0/24 comment=SBL676731
-add list=spamhaus-drop address=199.5.16.0/21 comment=SBL698146
-add list=spamhaus-drop address=199.5.24.0/23 comment=SBL698148
-add list=spamhaus-drop address=199.5.135.0/24 comment=SBL698145
-add list=spamhaus-drop address=199.5.152.0/23 comment=SBL96745
-add list=spamhaus-drop address=199.5.194.0/24 comment=SBL521558
-add list=spamhaus-drop address=199.5.229.0/24 comment=SBL221780
-add list=spamhaus-drop address=199.26.137.0/24 comment=SBL212765
-add list=spamhaus-drop address=199.26.207.0/24 comment=SBL221772
-add list=spamhaus-drop address=199.26.251.0/24 comment=SBL221782
-add list=spamhaus-drop address=199.33.146.0/24 comment=SBL521991
-add list=spamhaus-drop address=199.33.222.0/24 comment=SBL221781
-add list=spamhaus-drop address=199.34.128.0/18 comment=SBL96704
-add list=spamhaus-drop address=199.38.0.0/21 comment=SBL525955
-add list=spamhaus-drop address=199.38.252.0/22 comment=SBL693106
-add list=spamhaus-drop address=199.59.8.0/21 comment=SBL618473
-add list=spamhaus-drop address=199.67.8.0/21 comment=SBL693921
-add list=spamhaus-drop address=199.67.96.0/19 comment=SBL698130
-add list=spamhaus-drop address=199.71.192.0/20 comment=SBL147763
-add list=spamhaus-drop address=199.73.64.0/20 comment=SBL502551
-add list=spamhaus-drop address=199.84.16.0/20 comment=SBL503515
-add list=spamhaus-drop address=199.84.55.0/24 comment=SBL210094
-add list=spamhaus-drop address=199.84.56.0/22 comment=SBL210092
-add list=spamhaus-drop address=199.84.60.0/24 comment=SBL210093
-add list=spamhaus-drop address=199.84.64.0/19 comment=SBL96702
-add list=spamhaus-drop address=199.84.216.0/21 comment=SBL698149
-add list=spamhaus-drop address=199.84.224.0/21 comment=SBL698150
-add list=spamhaus-drop address=199.88.251.0/24 comment=SBL520065
-add list=spamhaus-drop address=199.89.16.0/20 comment=SBL156916
-add list=spamhaus-drop address=199.89.198.0/24 comment=SBL212766
-add list=spamhaus-drop address=199.103.64.0/22 comment=SBL647171
-add list=spamhaus-drop address=199.106.8.0/21 comment=SBL642241
-add list=spamhaus-drop address=199.107.96.0/22 comment=SBL635119
-add list=spamhaus-drop address=199.107.152.0/21 comment=SBL672877
-add list=spamhaus-drop address=199.108.212.0/22 comment=SBL624891
-add list=spamhaus-drop address=199.108.236.0/22 comment=SBL624892
-add list=spamhaus-drop address=199.120.12.0/22 comment=SBL698144
-add list=spamhaus-drop address=199.120.160.0/24 comment=SBL676732
-add list=spamhaus-drop address=199.120.163.0/24 comment=SBL6658
-add list=spamhaus-drop address=199.164.242.0/24 comment=SBL676735
-add list=spamhaus-drop address=199.165.32.0/19 comment=SBL97023
-add list=spamhaus-drop address=199.165.237.0/24 comment=SBL526140
-add list=spamhaus-drop address=199.165.238.0/24 comment=SBL526141
-add list=spamhaus-drop address=199.166.200.0/22 comment=SBL6026
-add list=spamhaus-drop address=199.166.214.0/23 comment=SBL521507
-add list=spamhaus-drop address=199.175.142.0/23 comment=SBL693919
-add list=spamhaus-drop address=199.175.144.0/21 comment=SBL693918
-add list=spamhaus-drop address=199.175.152.0/22 comment=SBL693920
-add list=spamhaus-drop address=199.175.156.0/24 comment=SBL693917
-add list=spamhaus-drop address=199.178.64.0/19 comment=SBL623099
-add list=spamhaus-drop address=199.178.144.0/20 comment=SBL635120
-add list=spamhaus-drop address=199.178.160.0/21 comment=SBL642242
-add list=spamhaus-drop address=199.178.168.0/23 comment=SBL642243
-add list=spamhaus-drop address=199.180.8.0/22 comment=SBL693916
-add list=spamhaus-drop address=199.180.12.0/23 comment=SBL693914
-add list=spamhaus-drop address=199.180.14.0/24 comment=SBL693915
-add list=spamhaus-drop address=199.184.0.0/21 comment=SBL629517
-add list=spamhaus-drop address=199.184.8.0/22 comment=SBL629518
-add list=spamhaus-drop address=199.184.12.0/23 comment=SBL629519
-add list=spamhaus-drop address=199.184.82.0/24 comment=SBL210159
-add list=spamhaus-drop address=199.184.223.0/24 comment=SBL522828
-add list=spamhaus-drop address=199.184.248.0/24 comment=SBL700029
-add list=spamhaus-drop address=199.185.144.0/20 comment=SBL503521
-add list=spamhaus-drop address=199.186.26.0/23 comment=SBL673042
-add list=spamhaus-drop address=199.187.16.0/21 comment=SBL578949
-add list=spamhaus-drop address=199.187.24.0/22 comment=SBL578950
-add list=spamhaus-drop address=199.187.32.0/20 comment=SBL668423
-add list=spamhaus-drop address=199.187.48.0/21 comment=SBL668424
-add list=spamhaus-drop address=199.196.192.0/19 comment=SBL106606
-add list=spamhaus-drop address=199.198.160.0/20 comment=SBL96701
-add list=spamhaus-drop address=199.198.176.0/21 comment=SBL109341
-add list=spamhaus-drop address=199.198.184.0/23 comment=SBL109342
-add list=spamhaus-drop address=199.198.188.0/22 comment=SBL109343
-add list=spamhaus-drop address=199.201.238.0/24 comment=SBL676736
-add list=spamhaus-drop address=199.201.239.0/24 comment=SBL676737
-add list=spamhaus-drop address=199.223.0.0/20 comment=SBL180441
-add list=spamhaus-drop address=199.230.64.0/19 comment=SBL97024
-add list=spamhaus-drop address=199.231.8.0/21 comment=SBL533523
-add list=spamhaus-drop address=199.233.85.0/24 comment=SBL212984
-add list=spamhaus-drop address=199.233.96.0/24 comment=SBL210099
-add list=spamhaus-drop address=199.241.0.0/21 comment=SBL521778
-add list=spamhaus-drop address=199.245.138.0/24 comment=SBL9923
-add list=spamhaus-drop address=199.246.215.0/24 comment=SBL103499
-add list=spamhaus-drop address=199.248.32.0/20 comment=SBL693912
-add list=spamhaus-drop address=199.248.48.0/21 comment=SBL693910
-add list=spamhaus-drop address=199.248.56.0/22 comment=SBL693913
-add list=spamhaus-drop address=199.248.60.0/23 comment=SBL693911
-add list=spamhaus-drop address=199.249.64.0/19 comment=SBL179270
-add list=spamhaus-drop address=199.253.32.0/20 comment=SBL245070
-add list=spamhaus-drop address=199.253.48.0/21 comment=SBL245071
-add list=spamhaus-drop address=199.253.224.0/20 comment=SBL180442
-add list=spamhaus-drop address=199.254.32.0/20 comment=SBL156983
-add list=spamhaus-drop address=199.254.190.0/24 comment=SBL676738
-add list=spamhaus-drop address=200.0.60.0/23 comment=SBL291133
-add list=spamhaus-drop address=200.1.0.0/22 comment=SBL689627
-add list=spamhaus-drop address=200.1.4.0/23 comment=SBL689628
-add list=spamhaus-drop address=200.13.64.0/20 comment=SBL544031
-add list=spamhaus-drop address=200.22.0.0/16 comment=SBL84896
-add list=spamhaus-drop address=200.23.137.0/24 comment=SBL692906
-add list=spamhaus-drop address=200.23.165.0/24 comment=SBL691436
-add list=spamhaus-drop address=200.33.170.0/24 comment=SBL692907
-add list=spamhaus-drop address=200.33.187.0/24 comment=SBL693108
-add list=spamhaus-drop address=200.34.30.0/23 comment=SBL692908
-add list=spamhaus-drop address=200.34.135.0/24 comment=SBL692909
-add list=spamhaus-drop address=200.34.156.0/24 comment=SBL692910
-add list=spamhaus-drop address=200.71.124.0/22 comment=SBL237882
-add list=spamhaus-drop address=200.189.44.0/22 comment=SBL291132
-add list=spamhaus-drop address=201.148.168.0/22 comment=SBL247631
-add list=spamhaus-drop address=202.12.101.0/24 comment=SBL642244
-add list=spamhaus-drop address=202.27.100.0/22 comment=SBL271129
-add list=spamhaus-drop address=202.40.32.0/19 comment=SBL222855
-add list=spamhaus-drop address=202.40.64.0/18 comment=SBL221383
-add list=spamhaus-drop address=202.46.96.0/20 comment=SBL655235
-add list=spamhaus-drop address=202.52.38.0/24 comment=SBL213943
-add list=spamhaus-drop address=202.59.234.0/23 comment=SBL213944
-add list=spamhaus-drop address=202.61.128.0/18 comment=SBL669380
-add list=spamhaus-drop address=202.61.141.0/24 comment=SBL648580
-add list=spamhaus-drop address=202.69.136.0/21 comment=SBL695357
-add list=spamhaus-drop address=202.78.164.0/24 comment=SBL694379
-add list=spamhaus-drop address=202.79.173.0/24 comment=SBL613433
-add list=spamhaus-drop address=202.95.7.0/24 comment=SBL677364
-add list=spamhaus-drop address=202.95.8.0/21 comment=SBL664724
-add list=spamhaus-drop address=202.122.64.0/19 comment=SBL677425
-add list=spamhaus-drop address=202.131.208.0/20 comment=SBL641025
-add list=spamhaus-drop address=202.148.32.0/20 comment=SBL264045
-add list=spamhaus-drop address=202.152.192.0/20 comment=SBL641026
-add list=spamhaus-drop address=202.159.80.0/20 comment=SBL643375
-add list=spamhaus-drop address=202.168.80.0/22 comment=SBL689689
-add list=spamhaus-drop address=202.170.75.0/24 comment=SBL700534
-add list=spamhaus-drop address=202.183.0.0/19 comment=SBL221385
-add list=spamhaus-drop address=202.189.80.0/20 comment=SBL270956
-add list=spamhaus-drop address=203.9.0.0/19 comment=SBL221390
-add list=spamhaus-drop address=203.26.150.0/24 comment=SBL693520
-add list=spamhaus-drop address=203.91.73.0/24 comment=SBL654190
-add list=spamhaus-drop address=203.128.0.0/23 comment=SBL694815
-add list=spamhaus-drop address=203.132.96.0/19 comment=SBL682232
-add list=spamhaus-drop address=203.159.90.0/24 comment=SBL687516
-add list=spamhaus-drop address=203.160.52.0/22 comment=SBL677747
-add list=spamhaus-drop address=203.171.224.0/20 comment=SBL675010
-add list=spamhaus-drop address=203.188.171.0/24 comment=SBL696249
-add list=spamhaus-drop address=203.189.234.0/23 comment=SBL693100
-add list=spamhaus-drop address=203.191.64.0/18 comment=SBL258585
-add list=spamhaus-drop address=203.195.0.0/18 comment=SBL410856
-add list=spamhaus-drop address=203.202.232.0/24 comment=SBL701051
-add list=spamhaus-drop address=204.14.80.0/22 comment=SBL492818
-add list=spamhaus-drop address=204.19.38.0/23 comment=SBL210079
-add list=spamhaus-drop address=204.27.155.0/24 comment=SBL521496
-add list=spamhaus-drop address=204.27.202.0/24 comment=SBL693909
-add list=spamhaus-drop address=204.27.218.0/24 comment=SBL693908
-add list=spamhaus-drop address=204.29.212.0/24 comment=SBL676739
-add list=spamhaus-drop address=204.29.220.0/22 comment=SBL700023
-add list=spamhaus-drop address=204.29.224.0/24 comment=SBL700024
-add list=spamhaus-drop address=204.44.32.0/20 comment=SBL104258
-add list=spamhaus-drop address=204.44.208.0/20 comment=SBL503530
-add list=spamhaus-drop address=204.44.224.0/20 comment=SBL110044
-add list=spamhaus-drop address=204.52.184.0/24 comment=SBL521497
-add list=spamhaus-drop address=204.52.255.0/24 comment=SBL13483
-add list=spamhaus-drop address=204.56.16.0/20 comment=SBL693907
-add list=spamhaus-drop address=204.58.188.0/22 comment=SBL622861
-add list=spamhaus-drop address=204.61.96.0/19 comment=SBL532255
-add list=spamhaus-drop address=204.62.177.0/24 comment=SBL521498
-add list=spamhaus-drop address=204.63.64.0/18 comment=SBL533524
-add list=spamhaus-drop address=204.74.32.0/19 comment=SBL532252
-add list=spamhaus-drop address=204.75.147.0/24 comment=SBL223550
-add list=spamhaus-drop address=204.75.174.0/24 comment=SBL101322
-add list=spamhaus-drop address=204.75.228.0/24 comment=SBL210096
-add list=spamhaus-drop address=204.76.16.0/21 comment=SBL693905
-add list=spamhaus-drop address=204.76.24.0/22 comment=SBL693904
-add list=spamhaus-drop address=204.76.28.0/24 comment=SBL693906
-add list=spamhaus-drop address=204.76.203.0/24 comment=SBL673234
-add list=spamhaus-drop address=204.80.180.0/24 comment=SBL521781
-add list=spamhaus-drop address=204.80.198.0/24 comment=SBL217200
-add list=spamhaus-drop address=204.80.210.0/24 comment=SBL698170
-add list=spamhaus-drop address=204.86.16.0/20 comment=SBL181088
-add list=spamhaus-drop address=204.87.199.0/24 comment=SBL210160
-add list=spamhaus-drop address=204.87.234.0/24 comment=SBL521856
-add list=spamhaus-drop address=204.88.160.0/20 comment=SBL530315
-add list=spamhaus-drop address=204.89.202.0/24 comment=SBL613528
-add list=spamhaus-drop address=204.89.224.0/24 comment=SBL11667
-add list=spamhaus-drop address=204.91.96.0/20 comment=SBL623100
-add list=spamhaus-drop address=204.107.132.0/24 comment=SBL521499
-add list=spamhaus-drop address=204.107.208.0/24 comment=SBL96699
-add list=spamhaus-drop address=204.110.8.0/21 comment=SBL672878
-add list=spamhaus-drop address=204.110.144.0/20 comment=SBL530313
-add list=spamhaus-drop address=204.110.176.0/21 comment=SBL698165
-add list=spamhaus-drop address=204.110.184.0/23 comment=SBL698166
-add list=spamhaus-drop address=204.115.112.0/22 comment=SBL698167
-add list=spamhaus-drop address=204.115.116.0/24 comment=SBL698168
-add list=spamhaus-drop address=204.115.128.0/21 comment=SBL521782
-add list=spamhaus-drop address=204.126.32.0/20 comment=SBL530310
-add list=spamhaus-drop address=204.126.48.0/21 comment=SBL532262
-add list=spamhaus-drop address=204.126.56.0/22 comment=SBL532260
-add list=spamhaus-drop address=204.126.60.0/23 comment=SBL532261
-add list=spamhaus-drop address=204.126.244.0/23 comment=SBL96747
-add list=spamhaus-drop address=204.128.32.0/20 comment=SBL503533
-add list=spamhaus-drop address=204.128.151.0/24 comment=SBL212985
-add list=spamhaus-drop address=204.128.180.0/24 comment=SBL210100
-add list=spamhaus-drop address=204.130.16.0/20 comment=SBL301223
-add list=spamhaus-drop address=204.130.134.0/24 comment=SBL693903
-add list=spamhaus-drop address=204.130.195.0/24 comment=SBL521501
-add list=spamhaus-drop address=204.140.104.0/21 comment=SBL624894
-add list=spamhaus-drop address=204.140.112.0/21 comment=SBL624895
-add list=spamhaus-drop address=204.140.120.0/22 comment=SBL624896
-add list=spamhaus-drop address=204.146.240.0/20 comment=SBL623101
-add list=spamhaus-drop address=204.147.64.0/21 comment=SBL287254
-add list=spamhaus-drop address=204.147.96.0/20 comment=SBL503525
-add list=spamhaus-drop address=204.147.240.0/20 comment=SBL502924
-add list=spamhaus-drop address=204.153.116.0/22 comment=SBL693902
-add list=spamhaus-drop address=204.153.160.0/23 comment=SBL697970
-add list=spamhaus-drop address=204.153.196.0/22 comment=SBL693901
-add list=spamhaus-drop address=204.155.80.0/21 comment=SBL629586
-add list=spamhaus-drop address=204.155.88.0/22 comment=SBL629587
-add list=spamhaus-drop address=204.155.92.0/23 comment=SBL629588
-add list=spamhaus-drop address=204.155.94.0/24 comment=SBL629589
-add list=spamhaus-drop address=204.178.16.0/20 comment=SBL623892
-add list=spamhaus-drop address=204.179.64.0/20 comment=SBL635121
-add list=spamhaus-drop address=204.187.156.0/22 comment=SBL697972
-add list=spamhaus-drop address=204.187.160.0/19 comment=SBL697961
-add list=spamhaus-drop address=204.187.192.0/19 comment=SBL641809
-add list=spamhaus-drop address=204.187.224.0/20 comment=SBL641810
-add list=spamhaus-drop address=204.187.240.0/21 comment=SBL641811
-add list=spamhaus-drop address=204.187.248.0/22 comment=SBL697962
-add list=spamhaus-drop address=204.187.252.0/23 comment=SBL697960
-add list=spamhaus-drop address=204.194.16.0/22 comment=SBL668425
-add list=spamhaus-drop address=204.194.40.0/21 comment=SBL668426
-add list=spamhaus-drop address=204.194.48.0/21 comment=SBL692952
-add list=spamhaus-drop address=204.225.153.0/24 comment=SBL676741
-add list=spamhaus-drop address=204.225.226.0/23 comment=SBL676742
-add list=spamhaus-drop address=204.227.32.0/19 comment=SBL534264
-add list=spamhaus-drop address=204.232.0.0/18 comment=SBL103685
-add list=spamhaus-drop address=204.235.16.0/20 comment=SBL530321
-add list=spamhaus-drop address=204.235.240.0/24 comment=SBL678355
-add list=spamhaus-drop address=204.235.242.0/24 comment=SBL678356
-add list=spamhaus-drop address=204.235.252.0/24 comment=SBL678357
-add list=spamhaus-drop address=204.238.40.0/24 comment=SBL521519
-add list=spamhaus-drop address=204.238.121.0/24 comment=SBL698169
-add list=spamhaus-drop address=204.238.137.0/24 comment=SBL223547
-add list=spamhaus-drop address=204.238.170.0/24 comment=SBL217201
-add list=spamhaus-drop address=204.238.183.0/24 comment=SBL221024
-add list=spamhaus-drop address=204.239.132.0/23 comment=SBL622862
-add list=spamhaus-drop address=204.239.134.0/23 comment=SBL622869
-add list=spamhaus-drop address=204.239.200.0/23 comment=SBL622863
-add list=spamhaus-drop address=205.137.0.0/20 comment=SBL116418
-add list=spamhaus-drop address=205.142.40.0/22 comment=SBL693898
-add list=spamhaus-drop address=205.142.104.0/22 comment=SBL98307
-add list=spamhaus-drop address=205.142.136.0/22 comment=SBL693897
-add list=spamhaus-drop address=205.142.208.0/22 comment=SBL693896
-add list=spamhaus-drop address=205.144.0.0/20 comment=SBL96698
-add list=spamhaus-drop address=205.148.128.0/18 comment=SBL277040
-add list=spamhaus-drop address=205.151.128.0/19 comment=SBL180437
-add list=spamhaus-drop address=205.151.216.0/24 comment=SBL521481
-add list=spamhaus-drop address=205.153.132.0/22 comment=SBL693895
-add list=spamhaus-drop address=205.153.160.0/22 comment=SBL693894
-add list=spamhaus-drop address=205.159.26.0/24 comment=SBL676743
-add list=spamhaus-drop address=205.159.174.0/24 comment=SBL221762
-add list=spamhaus-drop address=205.159.201.0/24 comment=SBL521489
-add list=spamhaus-drop address=205.159.241.0/24 comment=SBL521490
-add list=spamhaus-drop address=205.166.77.0/24 comment=SBL219931
-add list=spamhaus-drop address=205.166.84.0/24 comment=SBL210098
-add list=spamhaus-drop address=205.166.87.0/24 comment=SBL522824
-add list=spamhaus-drop address=205.166.130.0/24 comment=SBL221342
-add list=spamhaus-drop address=205.166.154.0/24 comment=SBL676744
-add list=spamhaus-drop address=205.166.168.0/24 comment=SBL223549
-add list=spamhaus-drop address=205.166.183.0/24 comment=SBL521492
-add list=spamhaus-drop address=205.166.211.0/24 comment=SBL221761
-add list=spamhaus-drop address=205.172.140.0/22 comment=SBL698151
-add list=spamhaus-drop address=205.172.244.0/22 comment=SBL96743
-add list=spamhaus-drop address=205.175.160.0/19 comment=SBL104260
-add list=spamhaus-drop address=205.189.71.0/24 comment=SBL105802
-add list=spamhaus-drop address=205.189.72.0/23 comment=SBL105804
-add list=spamhaus-drop address=205.189.207.0/24 comment=SBL521478
-add list=spamhaus-drop address=205.196.28.0/22 comment=SBL96838
-add list=spamhaus-drop address=205.196.48.0/23 comment=SBL96840
-add list=spamhaus-drop address=205.196.51.0/24 comment=SBL96841
-add list=spamhaus-drop address=205.196.52.0/24 comment=SBL695088
-add list=spamhaus-drop address=205.196.53.0/24 comment=SBL695089
-add list=spamhaus-drop address=205.196.54.0/24 comment=SBL693893
-add list=spamhaus-drop address=205.196.55.0/24 comment=SBL695090
-add list=spamhaus-drop address=205.196.56.0/22 comment=SBL96843
-add list=spamhaus-drop address=205.196.60.0/23 comment=SBL96844
-add list=spamhaus-drop address=205.196.62.0/24 comment=SBL96845
-add list=spamhaus-drop address=205.196.67.0/24 comment=SBL96846
-add list=spamhaus-drop address=205.196.68.0/23 comment=SBL96847
-add list=spamhaus-drop address=205.196.71.0/24 comment=SBL96848
-add list=spamhaus-drop address=205.196.72.0/22 comment=SBL96849
-add list=spamhaus-drop address=205.196.76.0/24 comment=SBL96850
-add list=spamhaus-drop address=205.196.96.0/23 comment=SBL96851
-add list=spamhaus-drop address=205.196.99.0/24 comment=SBL96852
-add list=spamhaus-drop address=205.196.100.0/22 comment=SBL96853
-add list=spamhaus-drop address=205.196.104.0/21 comment=SBL96854
-add list=spamhaus-drop address=205.196.112.0/22 comment=SBL96855
-add list=spamhaus-drop address=205.196.116.0/24 comment=SBL96856
-add list=spamhaus-drop address=205.196.151.0/24 comment=SBL700958
-add list=spamhaus-drop address=205.196.152.0/24 comment=SBL700959
-add list=spamhaus-drop address=205.196.154.0/24 comment=SBL700960
-add list=spamhaus-drop address=205.196.157.0/24 comment=SBL700961
-add list=spamhaus-drop address=205.196.159.0/24 comment=SBL700962
-add list=spamhaus-drop address=205.196.164.0/24 comment=SBL96858
-add list=spamhaus-drop address=205.196.165.0/24 comment=SBL695094
-add list=spamhaus-drop address=205.196.192.0/21 comment=SBL96859
-add list=spamhaus-drop address=205.196.200.0/24 comment=SBL96860
-add list=spamhaus-drop address=205.203.0.0/19 comment=SBL104616
-add list=spamhaus-drop address=205.203.224.0/19 comment=SBL104251
-add list=spamhaus-drop address=205.207.75.0/24 comment=SBL96903
-add list=spamhaus-drop address=205.207.134.0/24 comment=SBL210088
-add list=spamhaus-drop address=205.210.29.0/24 comment=SBL521480
-add list=spamhaus-drop address=205.210.107.0/24 comment=SBL210089
-add list=spamhaus-drop address=205.210.139.0/24 comment=SBL212767
-add list=spamhaus-drop address=205.210.171.0/24 comment=SBL243632
-add list=spamhaus-drop address=205.210.172.0/22 comment=SBL243633
-add list=spamhaus-drop address=205.210.249.0/24 comment=SBL521482
-add list=spamhaus-drop address=205.211.172.0/24 comment=SBL521483
-add list=spamhaus-drop address=205.211.179.0/24 comment=SBL521484
-add list=spamhaus-drop address=205.214.96.0/19 comment=SBL104252
-add list=spamhaus-drop address=205.214.128.0/19 comment=SBL104253
-add list=spamhaus-drop address=205.215.236.0/22 comment=SBL634281
-add list=spamhaus-drop address=205.233.156.0/24 comment=SBL521486
-add list=spamhaus-drop address=205.233.220.0/24 comment=SBL521487
-add list=spamhaus-drop address=205.233.224.0/20 comment=SBL156985
-add list=spamhaus-drop address=205.236.18.0/24 comment=SBL521488
-add list=spamhaus-drop address=205.236.185.0/24 comment=SBL210091
-add list=spamhaus-drop address=205.236.189.0/24 comment=SBL9442
-add list=spamhaus-drop address=205.237.8.0/24 comment=SBL625051
-add list=spamhaus-drop address=205.237.10.0/23 comment=SBL625052
-add list=spamhaus-drop address=205.237.12.0/22 comment=SBL625053
-add list=spamhaus-drop address=205.237.16.0/22 comment=SBL624902
-add list=spamhaus-drop address=206.41.128.0/20 comment=SBL502936
-add list=spamhaus-drop address=206.41.160.0/19 comment=SBL209495
-add list=spamhaus-drop address=206.51.29.0/24 comment=SBL210090
-add list=spamhaus-drop address=206.80.224.0/21 comment=SBL698152
-add list=spamhaus-drop address=206.83.128.0/21 comment=SBL693892
-add list=spamhaus-drop address=206.121.28.0/22 comment=SBL673043
-add list=spamhaus-drop address=206.121.32.0/23 comment=SBL673044
-add list=spamhaus-drop address=206.123.128.0/19 comment=SBL692931
-add list=spamhaus-drop address=206.123.145.0/24 comment=SBL679708
-add list=spamhaus-drop address=206.123.156.0/24 comment=SBL692905
-add list=spamhaus-drop address=206.125.16.0/20 comment=SBL503526
-add list=spamhaus-drop address=206.130.180.0/24 comment=SBL96905
-add list=spamhaus-drop address=206.130.188.0/24 comment=SBL212986
-add list=spamhaus-drop address=206.130.237.0/24 comment=SBL96904
-add list=spamhaus-drop address=206.130.240.0/24 comment=SBL96902
-add list=spamhaus-drop address=206.135.228.0/22 comment=SBL698920
-add list=spamhaus-drop address=206.135.252.0/22 comment=SBL698918
-add list=spamhaus-drop address=206.136.208.0/20 comment=SBL623102
-add list=spamhaus-drop address=206.143.128.0/17 comment=SBL226353
-add list=spamhaus-drop address=206.170.48.0/21 comment=SBL624903
-add list=spamhaus-drop address=206.170.56.0/22 comment=SBL624904
-add list=spamhaus-drop address=206.183.160.0/21 comment=SBL613559
-add list=spamhaus-drop address=206.197.77.0/24 comment=SBL221760
-add list=spamhaus-drop address=206.197.166.0/24 comment=SBL676746
-add list=spamhaus-drop address=206.197.171.0/24 comment=SBL693891
-add list=spamhaus-drop address=206.197.226.0/24 comment=SBL693890
-add list=spamhaus-drop address=206.209.48.0/20 comment=SBL504465
-add list=spamhaus-drop address=206.209.80.0/20 comment=SBL156986
-add list=spamhaus-drop address=206.209.192.0/20 comment=SBL530334
-add list=spamhaus-drop address=206.220.132.0/22 comment=SBL701205
-add list=spamhaus-drop address=206.221.0.0/20 comment=SBL530332
-add list=spamhaus-drop address=206.221.96.0/20 comment=SBL530331
-add list=spamhaus-drop address=206.221.192.0/20 comment=SBL530328
-add list=spamhaus-drop address=206.224.160.0/19 comment=SBL96697
-add list=spamhaus-drop address=206.225.64.0/22 comment=SBL693887
-add list=spamhaus-drop address=206.226.0.0/19 comment=SBL177387
-add list=spamhaus-drop address=206.226.32.0/19 comment=SBL177459
-add list=spamhaus-drop address=206.251.50.0/24 comment=SBL695859
-add list=spamhaus-drop address=206.251.56.0/22 comment=SBL689940
-add list=spamhaus-drop address=207.22.192.0/18 comment=SBL107317
-add list=spamhaus-drop address=207.45.56.0/21 comment=SBL96864
-add list=spamhaus-drop address=207.45.96.0/21 comment=SBL698153
-add list=spamhaus-drop address=207.45.104.0/21 comment=SBL693886
-add list=spamhaus-drop address=207.45.224.0/20 comment=SBL89255
-add list=spamhaus-drop address=207.70.192.0/19 comment=SBL641800
-add list=spamhaus-drop address=207.105.108.0/22 comment=SBL624906
-add list=spamhaus-drop address=207.110.64.0/18 comment=SBL177484
-add list=spamhaus-drop address=207.183.64.0/19 comment=SBL502907
-add list=spamhaus-drop address=207.183.96.0/20 comment=SBL387691
-add list=spamhaus-drop address=207.183.192.0/19 comment=SBL104254
-add list=spamhaus-drop address=207.228.200.0/22 comment=SBL678358
-add list=spamhaus-drop address=207.244.0.0/18 comment=SBL502898
-add list=spamhaus-drop address=207.252.136.0/21 comment=SBL642247
-add list=spamhaus-drop address=208.75.88.0/22 comment=SBL294938
-add list=spamhaus-drop address=208.90.32.0/21 comment=SBL294939
-add list=spamhaus-drop address=208.98.64.0/18 comment=SBL642249
-add list=spamhaus-drop address=208.187.240.0/22 comment=SBL642250
-add list=spamhaus-drop address=208.217.32.0/20 comment=SBL623103
-add list=spamhaus-drop address=209.17.192.0/19 comment=SBL502942
-add list=spamhaus-drop address=209.50.160.0/19 comment=SBL692221
-add list=spamhaus-drop address=209.66.0.0/18 comment=SBL502941
-add list=spamhaus-drop address=209.66.128.0/19 comment=SBL180438
-add list=spamhaus-drop address=209.79.220.0/22 comment=SBL624912
-add list=spamhaus-drop address=209.95.64.0/19 comment=SBL502940
-add list=spamhaus-drop address=209.95.192.0/19 comment=SBL107139
-add list=spamhaus-drop address=209.99.184.0/21 comment=SBL697040
-add list=spamhaus-drop address=209.120.205.0/24 comment=SBL630035
-add list=spamhaus-drop address=209.126.88.0/22 comment=SBL697885
-add list=spamhaus-drop address=209.148.16.0/20 comment=SBL502902
-add list=spamhaus-drop address=209.159.128.0/20 comment=SBL294940
-add list=spamhaus-drop address=209.161.64.0/19 comment=SBL502939
-add list=spamhaus-drop address=209.182.64.0/19 comment=SBL104261
-add list=spamhaus-drop address=209.186.20.0/22 comment=SBL623895
-add list=spamhaus-drop address=209.186.24.0/21 comment=SBL623894
-add list=spamhaus-drop address=209.186.224.0/21 comment=SBL623903
-add list=spamhaus-drop address=209.186.232.0/22 comment=SBL623904
-add list=spamhaus-drop address=209.186.236.0/24 comment=SBL623905
-add list=spamhaus-drop address=209.233.156.0/22 comment=SBL645263
-add list=spamhaus-drop address=210.56.48.0/21 comment=SBL669376
-add list=spamhaus-drop address=210.57.128.0/18 comment=SBL233459
-add list=spamhaus-drop address=210.87.69.0/24 comment=SBL698605
-add list=spamhaus-drop address=211.102.0.0/17 comment=SBL677403
-add list=spamhaus-drop address=211.102.136.0/22 comment=SBL696215
-add list=spamhaus-drop address=211.102.140.0/22 comment=SBL696216
-add list=spamhaus-drop address=212.68.164.0/22 comment=SBL693284
-add list=spamhaus-drop address=212.237.152.0/21 comment=SBL594332
-add list=spamhaus-drop address=213.5.130.0/24 comment=SBL691331
-add list=spamhaus-drop address=213.176.24.0/22 comment=SBL699429
-add list=spamhaus-drop address=213.177.179.0/24 comment=SBL691432
-add list=spamhaus-drop address=213.209.159.0/24 comment=SBL691429
-add list=spamhaus-drop address=216.7.96.0/20 comment=SBL682309
-add list=spamhaus-drop address=216.9.224.0/22 comment=SBL677075
-add list=spamhaus-drop address=216.26.224.0/19 comment=SBL692222
-add list=spamhaus-drop address=216.63.240.0/22 comment=SBL624913
-add list=spamhaus-drop address=216.93.48.0/21 comment=SBL697971
-add list=spamhaus-drop address=216.93.96.0/19 comment=SBL641801
-add list=spamhaus-drop address=216.137.144.0/20 comment=SBL530314
-add list=spamhaus-drop address=216.179.128.0/17 comment=SBL103083
-add list=spamhaus-drop address=216.189.29.0/24 comment=SBL693269
-add list=spamhaus-drop address=216.238.36.0/22 comment=SBL699893
-add list=spamhaus-drop address=216.250.16.0/20 comment=SBL530358
-add list=spamhaus-drop address=217.60.77.0/24 comment=SBL700377
-add list=spamhaus-drop address=217.60.102.0/24 comment=SBL699566
-add list=spamhaus-drop address=217.60.103.0/24 comment=SBL699567
-add list=spamhaus-drop address=217.60.195.0/24 comment=SBL697968
-add list=spamhaus-drop address=217.60.197.0/24 comment=SBL700885
-add list=spamhaus-drop address=217.60.199.0/24 comment=SBL695849
-add list=spamhaus-drop address=217.60.241.0/24 comment=SBL697916
-add list=spamhaus-drop address=217.60.250.0/24 comment=SBL694808
-add list=spamhaus-drop address=217.69.174.0/24 comment=SBL701127
-add list=spamhaus-drop address=218.99.0.0/16 comment=SBL675600
-add list=spamhaus-drop address=221.128.128.0/17 comment=SBL677746
-add list=spamhaus-drop address=222.123.0.0/16 comment=SBL695320
-add list=spamhaus-drop address=223.26.48.0/20 comment=SBL656504
-add list=spamhaus-drop address=223.29.226.0/24 comment=SBL683017
-add list=spamhaus-drop address=223.155.16.0/24 comment=SBL656595
-add list=spamhaus-drop address=223.169.0.0/16 comment=SBL208009
-add list=spamhaus-drop address=223.254.0.0/16 comment=SBL212803
+/ip firewall address-list add list=spamhaus-drop address=1.10.16.0/20 comment="SBL256894"
+/ip firewall address-list add list=spamhaus-drop address=1.19.0.0/16 comment="SBL434604"
+/ip firewall address-list add list=spamhaus-drop address=1.32.128.0/18 comment="SBL286275"
+/ip firewall address-list add list=spamhaus-drop address=2.26.75.0/24 comment="SBL698389"
+/ip firewall address-list add list=spamhaus-drop address=2.27.5.0/24 comment="SBL698390"
+/ip firewall address-list add list=spamhaus-drop address=2.27.62.0/24 comment="SBL699649"
+/ip firewall address-list add list=spamhaus-drop address=2.56.192.0/22 comment="SBL459831"
+/ip firewall address-list add list=spamhaus-drop address=2.57.122.0/24 comment="SBL636050"
+/ip firewall address-list add list=spamhaus-drop address=2.57.232.0/23 comment="SBL538946"
+/ip firewall address-list add list=spamhaus-drop address=2.57.234.0/23 comment="SBL538947"
+/ip firewall address-list add list=spamhaus-drop address=2.58.56.0/24 comment="SBL696366"
+/ip firewall address-list add list=spamhaus-drop address=2.59.152.0/24 comment="SBL697455"
+/ip firewall address-list add list=spamhaus-drop address=2.59.153.0/24 comment="SBL697501"
+/ip firewall address-list add list=spamhaus-drop address=5.42.92.0/24 comment="SBL625300"
+/ip firewall address-list add list=spamhaus-drop address=5.101.86.0/24 comment="SBL694579"
+/ip firewall address-list add list=spamhaus-drop address=5.105.220.0/24 comment="SBL627956"
+/ip firewall address-list add list=spamhaus-drop address=5.175.169.0/24 comment="SBL699722"
+/ip firewall address-list add list=spamhaus-drop address=5.175.182.0/24 comment="SBL700511"
+/ip firewall address-list add list=spamhaus-drop address=5.175.189.0/24 comment="SBL699033"
+/ip firewall address-list add list=spamhaus-drop address=5.175.253.0/24 comment="SBL701126"
+/ip firewall address-list add list=spamhaus-drop address=5.183.60.0/22 comment="SBL463004"
+/ip firewall address-list add list=spamhaus-drop address=5.188.236.0/23 comment="SBL544034"
+/ip firewall address-list add list=spamhaus-drop address=5.230.201.0/24 comment="SBL698393"
+/ip firewall address-list add list=spamhaus-drop address=5.231.63.0/24 comment="SBL699034"
+/ip firewall address-list add list=spamhaus-drop address=14.128.32.0/20 comment="SBL657011"
+/ip firewall address-list add list=spamhaus-drop address=14.128.48.0/21 comment="SBL656501"
+/ip firewall address-list add list=spamhaus-drop address=14.152.94.0/24 comment="SBL656012"
+/ip firewall address-list add list=spamhaus-drop address=19.200.0.0/16 comment="SBL698680"
+/ip firewall address-list add list=spamhaus-drop address=23.94.145.0/24 comment="SBL701223"
+/ip firewall address-list add list=spamhaus-drop address=23.94.252.0/24 comment="SBL699757"
+/ip firewall address-list add list=spamhaus-drop address=23.128.48.0/24 comment="SBL699695"
+/ip firewall address-list add list=spamhaus-drop address=23.129.252.0/23 comment="SBL630797"
+/ip firewall address-list add list=spamhaus-drop address=23.132.164.0/24 comment="SBL688228"
+/ip firewall address-list add list=spamhaus-drop address=23.142.16.0/24 comment="SBL699696"
+/ip firewall address-list add list=spamhaus-drop address=23.143.16.0/24 comment="SBL698941"
+/ip firewall address-list add list=spamhaus-drop address=23.146.240.0/24 comment="SBL680468"
+/ip firewall address-list add list=spamhaus-drop address=23.146.241.0/24 comment="SBL681852"
+/ip firewall address-list add list=spamhaus-drop address=23.146.242.0/24 comment="SBL679712"
+/ip firewall address-list add list=spamhaus-drop address=23.147.52.0/24 comment="SBL689777"
+/ip firewall address-list add list=spamhaus-drop address=23.147.148.0/24 comment="SBL689966"
+/ip firewall address-list add list=spamhaus-drop address=23.147.156.0/24 comment="SBL689967"
+/ip firewall address-list add list=spamhaus-drop address=23.147.164.0/24 comment="SBL689968"
+/ip firewall address-list add list=spamhaus-drop address=23.148.144.0/24 comment="SBL680469"
+/ip firewall address-list add list=spamhaus-drop address=23.164.152.0/24 comment="SBL680302"
+/ip firewall address-list add list=spamhaus-drop address=23.164.153.0/24 comment="SBL680303"
+/ip firewall address-list add list=spamhaus-drop address=23.172.112.0/24 comment="SBL655002"
+/ip firewall address-list add list=spamhaus-drop address=23.176.184.0/24 comment="SBL688276"
+/ip firewall address-list add list=spamhaus-drop address=23.235.128.0/19 comment="SBL226494"
+/ip firewall address-list add list=spamhaus-drop address=23.247.176.0/22 comment="SBL694690"
+/ip firewall address-list add list=spamhaus-drop address=24.137.16.0/20 comment="SBL502541"
+/ip firewall address-list add list=spamhaus-drop address=24.170.208.0/20 comment="SBL502917"
+/ip firewall address-list add list=spamhaus-drop address=24.233.0.0/19 comment="SBL210084"
+/ip firewall address-list add list=spamhaus-drop address=24.236.0.0/19 comment="SBL502928"
+/ip firewall address-list add list=spamhaus-drop address=27.50.63.0/24 comment="SBL613485"
+/ip firewall address-list add list=spamhaus-drop address=27.99.128.0/17 comment="SBL677409"
+/ip firewall address-list add list=spamhaus-drop address=27.100.28.0/22 comment="SBL124545"
+/ip firewall address-list add list=spamhaus-drop address=27.112.32.0/19 comment="SBL237955"
+/ip firewall address-list add list=spamhaus-drop address=27.122.32.0/20 comment="SBL682162"
+/ip firewall address-list add list=spamhaus-drop address=27.123.208.0/22 comment="SBL137265"
+/ip firewall address-list add list=spamhaus-drop address=27.124.0.0/18 comment="SBL668364"
+/ip firewall address-list add list=spamhaus-drop address=27.124.17.0/24 comment="SBL613430"
+/ip firewall address-list add list=spamhaus-drop address=27.124.41.0/24 comment="SBL613196"
+/ip firewall address-list add list=spamhaus-drop address=27.126.160.0/20 comment="SBL257064"
+/ip firewall address-list add list=spamhaus-drop address=27.146.0.0/16 comment="SBL326434"
+/ip firewall address-list add list=spamhaus-drop address=31.40.204.0/24 comment="SBL701049"
+/ip firewall address-list add list=spamhaus-drop address=31.43.185.0/24 comment="SBL699431"
+/ip firewall address-list add list=spamhaus-drop address=31.56.19.0/24 comment="SBL700257"
+/ip firewall address-list add list=spamhaus-drop address=31.56.52.0/23 comment="SBL699585"
+/ip firewall address-list add list=spamhaus-drop address=31.56.209.0/24 comment="SBL695375"
+/ip firewall address-list add list=spamhaus-drop address=31.57.37.0/24 comment="SBL701221"
+/ip firewall address-list add list=spamhaus-drop address=31.57.184.0/24 comment="SBL694577"
+/ip firewall address-list add list=spamhaus-drop address=31.57.185.0/24 comment="SBL700870"
+/ip firewall address-list add list=spamhaus-drop address=31.57.216.0/24 comment="SBL694576"
+/ip firewall address-list add list=spamhaus-drop address=31.59.163.0/24 comment="SBL701038"
+/ip firewall address-list add list=spamhaus-drop address=31.76.32.0/24 comment="SBL698391"
+/ip firewall address-list add list=spamhaus-drop address=31.129.49.0/24 comment="SBL680605"
+/ip firewall address-list add list=spamhaus-drop address=31.217.252.0/24 comment="SBL618813"
+/ip firewall address-list add list=spamhaus-drop address=31.222.236.0/24 comment="SBL618814"
+/ip firewall address-list add list=spamhaus-drop address=36.0.8.0/21 comment="SBL225949"
+/ip firewall address-list add list=spamhaus-drop address=36.0.128.0/17 comment="SBL677404"
+/ip firewall address-list add list=spamhaus-drop address=36.37.48.0/20 comment="SBL258006"
+/ip firewall address-list add list=spamhaus-drop address=36.116.0.0/16 comment="SBL303895"
+/ip firewall address-list add list=spamhaus-drop address=36.119.0.0/16 comment="SBL303894"
+/ip firewall address-list add list=spamhaus-drop address=36.255.97.0/24 comment="SBL693107"
+/ip firewall address-list add list=spamhaus-drop address=36.255.98.0/24 comment="SBL688268"
+/ip firewall address-list add list=spamhaus-drop address=36.255.216.0/22 comment="SBL395331"
+/ip firewall address-list add list=spamhaus-drop address=36.255.236.0/22 comment="SBL395332"
+/ip firewall address-list add list=spamhaus-drop address=37.49.148.0/24 comment="SBL675012"
+/ip firewall address-list add list=spamhaus-drop address=37.72.140.0/24 comment="SBL693418"
+/ip firewall address-list add list=spamhaus-drop address=37.77.150.0/24 comment="SBL692136"
+/ip firewall address-list add list=spamhaus-drop address=37.140.251.0/24 comment="SBL618815"
+/ip firewall address-list add list=spamhaus-drop address=37.156.64.0/23 comment="SBL493556"
+/ip firewall address-list add list=spamhaus-drop address=38.107.120.0/21 comment="SBL693166"
+/ip firewall address-list add list=spamhaus-drop address=38.133.213.0/24 comment="SBL700494"
+/ip firewall address-list add list=spamhaus-drop address=38.134.3.0/24 comment="SBL700495"
+/ip firewall address-list add list=spamhaus-drop address=40.183.136.0/22 comment="SBL697037"
+/ip firewall address-list add list=spamhaus-drop address=41.71.128.0/17 comment="SBL647149"
+/ip firewall address-list add list=spamhaus-drop address=41.71.150.0/24 comment="SBL647138"
+/ip firewall address-list add list=spamhaus-drop address=41.71.222.0/24 comment="SBL647139"
+/ip firewall address-list add list=spamhaus-drop address=41.71.223.0/24 comment="SBL647140"
+/ip firewall address-list add list=spamhaus-drop address=41.71.224.0/24 comment="SBL647141"
+/ip firewall address-list add list=spamhaus-drop address=41.71.225.0/24 comment="SBL647142"
+/ip firewall address-list add list=spamhaus-drop address=41.71.226.0/24 comment="SBL647143"
+/ip firewall address-list add list=spamhaus-drop address=41.71.229.0/24 comment="SBL647144"
+/ip firewall address-list add list=spamhaus-drop address=41.71.230.0/24 comment="SBL647145"
+/ip firewall address-list add list=spamhaus-drop address=41.71.240.0/24 comment="SBL647146"
+/ip firewall address-list add list=spamhaus-drop address=41.79.219.0/24 comment="SBL216949"
+/ip firewall address-list add list=spamhaus-drop address=41.138.192.0/18 comment="SBL699037"
+/ip firewall address-list add list=spamhaus-drop address=42.0.32.0/19 comment="SBL265729"
+/ip firewall address-list add list=spamhaus-drop address=42.0.128.0/17 comment="SBL677405"
+/ip firewall address-list add list=spamhaus-drop address=42.128.0.0/12 comment="SBL262062"
+/ip firewall address-list add list=spamhaus-drop address=42.160.0.0/12 comment="SBL262364"
+/ip firewall address-list add list=spamhaus-drop address=42.208.0.0/12 comment="SBL283229"
+/ip firewall address-list add list=spamhaus-drop address=43.228.156.0/22 comment="SBL697584"
+/ip firewall address-list add list=spamhaus-drop address=43.228.157.0/24 comment="SBL692930"
+/ip firewall address-list add list=spamhaus-drop address=43.229.52.0/22 comment="SBL256092"
+/ip firewall address-list add list=spamhaus-drop address=43.229.240.0/22 comment="SBL287973"
+/ip firewall address-list add list=spamhaus-drop address=43.229.244.0/22 comment="SBL261014"
+/ip firewall address-list add list=spamhaus-drop address=43.231.220.0/22 comment="SBL501564"
+/ip firewall address-list add list=spamhaus-drop address=43.236.0.0/16 comment="SBL240624"
+/ip firewall address-list add list=spamhaus-drop address=43.239.104.0/22 comment="SBL480922"
+/ip firewall address-list add list=spamhaus-drop address=43.240.12.0/22 comment="SBL693192"
+/ip firewall address-list add list=spamhaus-drop address=43.248.40.0/22 comment="SBL287975"
+/ip firewall address-list add list=spamhaus-drop address=43.249.92.0/22 comment="SBL655250"
+/ip firewall address-list add list=spamhaus-drop address=45.3.62.0/24 comment="SBL692224"
+/ip firewall address-list add list=spamhaus-drop address=45.9.168.0/24 comment="SBL655464"
+/ip firewall address-list add list=spamhaus-drop address=45.11.76.0/22 comment="SBL695649"
+/ip firewall address-list add list=spamhaus-drop address=45.13.37.0/24 comment="SBL682859"
+/ip firewall address-list add list=spamhaus-drop address=45.13.213.0/24 comment="SBL682860"
+/ip firewall address-list add list=spamhaus-drop address=45.15.21.0/24 comment="SBL689965"
+/ip firewall address-list add list=spamhaus-drop address=45.42.80.0/20 comment="SBL696146"
+/ip firewall address-list add list=spamhaus-drop address=45.56.192.0/23 comment="SBL700030"
+/ip firewall address-list add list=spamhaus-drop address=45.56.194.0/24 comment="SBL700031"
+/ip firewall address-list add list=spamhaus-drop address=45.56.200.0/22 comment="SBL700021"
+/ip firewall address-list add list=spamhaus-drop address=45.64.52.0/22 comment="SBL676674"
+/ip firewall address-list add list=spamhaus-drop address=45.64.74.0/23 comment="SBL675893"
+/ip firewall address-list add list=spamhaus-drop address=45.65.32.0/22 comment="SBL462997"
+/ip firewall address-list add list=spamhaus-drop address=45.66.118.0/24 comment="SBL693981"
+/ip firewall address-list add list=spamhaus-drop address=45.74.0.0/18 comment="SBL690740"
+/ip firewall address-list add list=spamhaus-drop address=45.74.3.0/24 comment="SBL699754"
+/ip firewall address-list add list=spamhaus-drop address=45.74.7.0/24 comment="SBL696401"
+/ip firewall address-list add list=spamhaus-drop address=45.74.10.0/24 comment="SBL682262"
+/ip firewall address-list add list=spamhaus-drop address=45.74.16.0/24 comment="SBL677596"
+/ip firewall address-list add list=spamhaus-drop address=45.74.21.0/24 comment="SBL699814"
+/ip firewall address-list add list=spamhaus-drop address=45.74.40.0/24 comment="SBL692243"
+/ip firewall address-list add list=spamhaus-drop address=45.74.47.0/24 comment="SBL692150"
+/ip firewall address-list add list=spamhaus-drop address=45.74.52.0/24 comment="SBL700857"
+/ip firewall address-list add list=spamhaus-drop address=45.74.59.0/24 comment="SBL697035"
+/ip firewall address-list add list=spamhaus-drop address=45.74.252.0/23 comment="SBL697484"
+/ip firewall address-list add list=spamhaus-drop address=45.80.37.0/24 comment="SBL690077"
+/ip firewall address-list add list=spamhaus-drop address=45.80.158.0/24 comment="SBL696368"
+/ip firewall address-list add list=spamhaus-drop address=45.80.248.0/23 comment="SBL494022"
+/ip firewall address-list add list=spamhaus-drop address=45.81.154.0/24 comment="SBL700455"
+/ip firewall address-list add list=spamhaus-drop address=45.83.28.0/24 comment="SBL696369"
+/ip firewall address-list add list=spamhaus-drop address=45.83.31.0/24 comment="SBL697646"
+/ip firewall address-list add list=spamhaus-drop address=45.88.186.0/24 comment="SBL682998"
+/ip firewall address-list add list=spamhaus-drop address=45.91.227.0/24 comment="SBL508101"
+/ip firewall address-list add list=spamhaus-drop address=45.92.1.0/24 comment="SBL696370"
+/ip firewall address-list add list=spamhaus-drop address=45.93.20.0/24 comment="SBL690072"
+/ip firewall address-list add list=spamhaus-drop address=45.94.31.0/24 comment="SBL696372"
+/ip firewall address-list add list=spamhaus-drop address=45.95.82.0/24 comment="SBL692989"
+/ip firewall address-list add list=spamhaus-drop address=45.113.4.0/22 comment="SBL265059"
+/ip firewall address-list add list=spamhaus-drop address=45.114.184.0/22 comment="SBL265063"
+/ip firewall address-list add list=spamhaus-drop address=45.114.200.0/22 comment="SBL679559"
+/ip firewall address-list add list=spamhaus-drop address=45.115.26.0/24 comment="SBL701266"
+/ip firewall address-list add list=spamhaus-drop address=45.116.76.0/22 comment="SBL697966"
+/ip firewall address-list add list=spamhaus-drop address=45.116.224.0/22 comment="SBL261016"
+/ip firewall address-list add list=spamhaus-drop address=45.117.140.0/22 comment="SBL265068"
+/ip firewall address-list add list=spamhaus-drop address=45.121.204.0/22 comment="SBL283285"
+/ip firewall address-list add list=spamhaus-drop address=45.125.12.0/22 comment="SBL692280"
+/ip firewall address-list add list=spamhaus-drop address=45.125.32.0/22 comment="SBL692453"
+/ip firewall address-list add list=spamhaus-drop address=45.125.33.0/24 comment="SBL687352"
+/ip firewall address-list add list=spamhaus-drop address=45.125.66.0/24 comment="SBL625544"
+/ip firewall address-list add list=spamhaus-drop address=45.129.187.0/24 comment="SBL692448"
+/ip firewall address-list add list=spamhaus-drop address=45.133.73.0/24 comment="SBL692432"
+/ip firewall address-list add list=spamhaus-drop address=45.133.246.0/24 comment="SBL639581"
+/ip firewall address-list add list=spamhaus-drop address=45.135.48.0/22 comment="SBL645086"
+/ip firewall address-list add list=spamhaus-drop address=45.135.193.0/24 comment="SBL679273"
+/ip firewall address-list add list=spamhaus-drop address=45.135.194.0/24 comment="SBL679271"
+/ip firewall address-list add list=spamhaus-drop address=45.136.5.0/24 comment="SBL694282"
+/ip firewall address-list add list=spamhaus-drop address=45.137.201.0/24 comment="SBL692437"
+/ip firewall address-list add list=spamhaus-drop address=45.138.12.0/24 comment="SBL700608"
+/ip firewall address-list add list=spamhaus-drop address=45.138.16.0/24 comment="SBL687508"
+/ip firewall address-list add list=spamhaus-drop address=45.139.104.0/24 comment="SBL636771"
+/ip firewall address-list add list=spamhaus-drop address=45.141.12.0/22 comment="SBL692272"
+/ip firewall address-list add list=spamhaus-drop address=45.141.56.0/24 comment="SBL635065"
+/ip firewall address-list add list=spamhaus-drop address=45.141.58.0/23 comment="SBL632422"
+/ip firewall address-list add list=spamhaus-drop address=45.141.84.0/22 comment="SBL680524"
+/ip firewall address-list add list=spamhaus-drop address=45.141.148.0/24 comment="SBL701050"
+/ip firewall address-list add list=spamhaus-drop address=45.141.215.0/24 comment="SBL682999"
+/ip firewall address-list add list=spamhaus-drop address=45.142.152.0/22 comment="SBL691440"
+/ip firewall address-list add list=spamhaus-drop address=45.142.155.0/24 comment="SBL640405"
+/ip firewall address-list add list=spamhaus-drop address=45.142.193.0/24 comment="SBL671783"
+/ip firewall address-list add list=spamhaus-drop address=45.144.212.0/22 comment="SBL687164"
+/ip firewall address-list add list=spamhaus-drop address=45.144.212.0/24 comment="SBL673344"
+/ip firewall address-list add list=spamhaus-drop address=45.148.10.0/24 comment="SBL678435"
+/ip firewall address-list add list=spamhaus-drop address=45.150.212.0/22 comment="SBL698531"
+/ip firewall address-list add list=spamhaus-drop address=45.152.149.0/24 comment="SBL687509"
+/ip firewall address-list add list=spamhaus-drop address=45.153.34.0/24 comment="SBL679667"
+/ip firewall address-list add list=spamhaus-drop address=45.154.98.0/24 comment="SBL687510"
+/ip firewall address-list add list=spamhaus-drop address=45.156.87.0/24 comment="SBL688017"
+/ip firewall address-list add list=spamhaus-drop address=45.192.178.0/23 comment="SBL498361"
+/ip firewall address-list add list=spamhaus-drop address=45.192.211.0/24 comment="SBL699311"
+/ip firewall address-list add list=spamhaus-drop address=45.194.92.0/24 comment="SBL690638"
+/ip firewall address-list add list=spamhaus-drop address=45.197.176.0/24 comment="SBL697075"
+/ip firewall address-list add list=spamhaus-drop address=45.197.177.0/24 comment="SBL697073"
+/ip firewall address-list add list=spamhaus-drop address=45.197.178.0/24 comment="SBL697072"
+/ip firewall address-list add list=spamhaus-drop address=45.197.179.0/24 comment="SBL697074"
+/ip firewall address-list add list=spamhaus-drop address=45.198.224.0/24 comment="SBL701300"
+/ip firewall address-list add list=spamhaus-drop address=45.221.116.0/22 comment="SBL698397"
+/ip firewall address-list add list=spamhaus-drop address=45.230.66.0/24 comment="SBL681084"
+/ip firewall address-list add list=spamhaus-drop address=45.248.88.0/22 comment="SBL677713"
+/ip firewall address-list add list=spamhaus-drop address=46.29.26.0/24 comment="SBL701057"
+/ip firewall address-list add list=spamhaus-drop address=46.151.182.0/24 comment="SBL692140"
+/ip firewall address-list add list=spamhaus-drop address=46.151.183.0/24 comment="SBL693860"
+/ip firewall address-list add list=spamhaus-drop address=46.173.240.0/20 comment="SBL266465"
+/ip firewall address-list add list=spamhaus-drop address=46.174.204.0/22 comment="SBL463014"
+/ip firewall address-list add list=spamhaus-drop address=49.89.240.0/22 comment="SBL641952"
+/ip firewall address-list add list=spamhaus-drop address=49.156.160.0/19 comment="SBL169202"
+/ip firewall address-list add list=spamhaus-drop address=49.238.64.0/18 comment="SBL286276"
+/ip firewall address-list add list=spamhaus-drop address=57.14.0.0/15 comment="SBL688338"
+/ip firewall address-list add list=spamhaus-drop address=57.37.0.0/16 comment="SBL679050"
+/ip firewall address-list add list=spamhaus-drop address=58.2.0.0/17 comment="SBL249532"
+/ip firewall address-list add list=spamhaus-drop address=58.147.0.0/17 comment="SBL695321"
+/ip firewall address-list add list=spamhaus-drop address=59.153.204.0/22 comment="SBL304780"
+/ip firewall address-list add list=spamhaus-drop address=59.155.0.0/16 comment="SBL677406"
+/ip firewall address-list add list=spamhaus-drop address=60.200.0.0/16 comment="SBL677715"
+/ip firewall address-list add list=spamhaus-drop address=60.233.0.0/16 comment="SBL266791"
+/ip firewall address-list add list=spamhaus-drop address=61.11.224.0/19 comment="SBL221384"
+/ip firewall address-list add list=spamhaus-drop address=61.45.251.0/24 comment="SBL209995"
+/ip firewall address-list add list=spamhaus-drop address=62.60.130.0/24 comment="SBL683637"
+/ip firewall address-list add list=spamhaus-drop address=62.60.131.0/24 comment="SBL688269"
+/ip firewall address-list add list=spamhaus-drop address=62.60.134.0/24 comment="SBL700391"
+/ip firewall address-list add list=spamhaus-drop address=62.60.135.0/24 comment="SBL689243"
+/ip firewall address-list add list=spamhaus-drop address=62.60.188.0/22 comment="SBL657458"
+/ip firewall address-list add list=spamhaus-drop address=62.60.226.0/24 comment="SBL697779"
+/ip firewall address-list add list=spamhaus-drop address=62.60.226.0/24 comment="SBL671779"
+/ip firewall address-list add list=spamhaus-drop address=62.204.41.0/24 comment="SBL690073"
+/ip firewall address-list add list=spamhaus-drop address=63.80.8.0/22 comment="SBL623896"
+/ip firewall address-list add list=spamhaus-drop address=64.15.0.0/20 comment="SBL530365"
+/ip firewall address-list add list=spamhaus-drop address=64.69.97.0/24 comment="SBL700931"
+/ip firewall address-list add list=spamhaus-drop address=64.69.98.0/24 comment="SBL700932"
+/ip firewall address-list add list=spamhaus-drop address=64.69.100.0/24 comment="SBL700933"
+/ip firewall address-list add list=spamhaus-drop address=64.69.101.0/24 comment="SBL700934"
+/ip firewall address-list add list=spamhaus-drop address=64.69.102.0/24 comment="SBL700935"
+/ip firewall address-list add list=spamhaus-drop address=64.69.122.0/24 comment="SBL700936"
+/ip firewall address-list add list=spamhaus-drop address=64.69.125.0/24 comment="SBL700937"
+/ip firewall address-list add list=spamhaus-drop address=64.69.126.0/24 comment="SBL700938"
+/ip firewall address-list add list=spamhaus-drop address=64.77.128.0/18 comment="SBL697964"
+/ip firewall address-list add list=spamhaus-drop address=64.89.160.0/22 comment="SBL692143"
+/ip firewall address-list add list=spamhaus-drop address=64.89.160.0/23 comment="SBL692141"
+/ip firewall address-list add list=spamhaus-drop address=64.92.224.0/20 comment="SBL503523"
+/ip firewall address-list add list=spamhaus-drop address=64.116.200.0/21 comment="SBL635859"
+/ip firewall address-list add list=spamhaus-drop address=64.204.37.0/24 comment="SBL700738"
+/ip firewall address-list add list=spamhaus-drop address=64.205.156.0/22 comment="SBL700939"
+/ip firewall address-list add list=spamhaus-drop address=64.205.164.0/22 comment="SBL700940"
+/ip firewall address-list add list=spamhaus-drop address=64.205.172.0/22 comment="SBL700941"
+/ip firewall address-list add list=spamhaus-drop address=64.205.188.0/22 comment="SBL700942"
+/ip firewall address-list add list=spamhaus-drop address=64.250.144.0/20 comment="SBL502906"
+/ip firewall address-list add list=spamhaus-drop address=65.166.249.0/24 comment="SBL694571"
+/ip firewall address-list add list=spamhaus-drop address=65.205.64.0/22 comment="SBL623899"
+/ip firewall address-list add list=spamhaus-drop address=65.216.208.0/21 comment="SBL623885"
+/ip firewall address-list add list=spamhaus-drop address=66.6.59.0/24 comment="SBL700854"
+/ip firewall address-list add list=spamhaus-drop address=66.198.225.0/24 comment="SBL697038"
+/ip firewall address-list add list=spamhaus-drop address=67.219.208.0/20 comment="SBL634338"
+/ip firewall address-list add list=spamhaus-drop address=69.33.250.0/23 comment="SBL700943"
+/ip firewall address-list add list=spamhaus-drop address=69.33.252.0/22 comment="SBL700944"
+/ip firewall address-list add list=spamhaus-drop address=69.40.207.0/24 comment="SBL697214"
+/ip firewall address-list add list=spamhaus-drop address=69.165.0.0/20 comment="SBL204706"
+/ip firewall address-list add list=spamhaus-drop address=74.0.80.0/22 comment="SBL700945"
+/ip firewall address-list add list=spamhaus-drop address=74.0.92.0/22 comment="SBL700946"
+/ip firewall address-list add list=spamhaus-drop address=74.2.112.0/22 comment="SBL700947"
+/ip firewall address-list add list=spamhaus-drop address=74.114.148.0/22 comment="SBL288405"
+/ip firewall address-list add list=spamhaus-drop address=76.74.0.0/24 comment="SBL682547"
+/ip firewall address-list add list=spamhaus-drop address=76.74.36.0/24 comment="SBL682548"
+/ip firewall address-list add list=spamhaus-drop address=76.74.40.0/24 comment="SBL682546"
+/ip firewall address-list add list=spamhaus-drop address=76.74.42.0/24 comment="SBL620979"
+/ip firewall address-list add list=spamhaus-drop address=76.74.52.0/24 comment="SBL682549"
+/ip firewall address-list add list=spamhaus-drop address=76.74.60.0/24 comment="SBL682550"
+/ip firewall address-list add list=spamhaus-drop address=76.74.78.0/24 comment="SBL682551"
+/ip firewall address-list add list=spamhaus-drop address=77.36.112.0/21 comment="SBL638846"
+/ip firewall address-list add list=spamhaus-drop address=77.47.242.0/24 comment="SBL654726"
+/ip firewall address-list add list=spamhaus-drop address=77.81.84.0/23 comment="SBL493562"
+/ip firewall address-list add list=spamhaus-drop address=77.81.86.0/24 comment="SBL493581"
+/ip firewall address-list add list=spamhaus-drop address=77.81.89.0/24 comment="SBL493582"
+/ip firewall address-list add list=spamhaus-drop address=77.83.36.0/22 comment="SBL690640"
+/ip firewall address-list add list=spamhaus-drop address=77.83.39.0/24 comment="SBL690639"
+/ip firewall address-list add list=spamhaus-drop address=77.90.154.0/24 comment="SBL681782"
+/ip firewall address-list add list=spamhaus-drop address=77.90.185.0/24 comment="SBL654925"
+/ip firewall address-list add list=spamhaus-drop address=77.109.3.0/24 comment="SBL679506"
+/ip firewall address-list add list=spamhaus-drop address=78.40.143.0/24 comment="SBL627920"
+/ip firewall address-list add list=spamhaus-drop address=78.108.119.0/24 comment="SBL700855"
+/ip firewall address-list add list=spamhaus-drop address=78.153.140.0/24 comment="SBL655362"
+/ip firewall address-list add list=spamhaus-drop address=79.124.62.0/24 comment="SBL683416"
+/ip firewall address-list add list=spamhaus-drop address=80.94.92.0/22 comment="SBL682858"
+/ip firewall address-list add list=spamhaus-drop address=80.94.92.0/24 comment="SBL636056"
+/ip firewall address-list add list=spamhaus-drop address=80.94.95.0/24 comment="SBL620743"
+/ip firewall address-list add list=spamhaus-drop address=80.97.47.0/24 comment="SBL689961"
+/ip firewall address-list add list=spamhaus-drop address=80.208.192.0/20 comment="SBL594333"
+/ip firewall address-list add list=spamhaus-drop address=80.244.11.0/24 comment="SBL641942"
+/ip firewall address-list add list=spamhaus-drop address=81.28.110.0/24 comment="SBL687579"
+/ip firewall address-list add list=spamhaus-drop address=81.30.98.0/24 comment="SBL697631"
+/ip firewall address-list add list=spamhaus-drop address=81.30.107.0/24 comment="SBL677595"
+/ip firewall address-list add list=spamhaus-drop address=81.94.150.0/24 comment="SBL639765"
+/ip firewall address-list add list=spamhaus-drop address=81.94.159.0/24 comment="SBL639846"
+/ip firewall address-list add list=spamhaus-drop address=82.135.156.0/23 comment="SBL619774"
+/ip firewall address-list add list=spamhaus-drop address=82.135.228.0/22 comment="SBL496439"
+/ip firewall address-list add list=spamhaus-drop address=82.152.234.0/24 comment="SBL700948"
+/ip firewall address-list add list=spamhaus-drop address=82.152.241.0/24 comment="SBL700949"
+/ip firewall address-list add list=spamhaus-drop address=82.163.28.0/22 comment="SBL700950"
+/ip firewall address-list add list=spamhaus-drop address=83.175.0.0/18 comment="SBL241020"
+/ip firewall address-list add list=spamhaus-drop address=83.218.218.0/24 comment="SBL528002"
+/ip firewall address-list add list=spamhaus-drop address=84.54.33.0/24 comment="SBL687511"
+/ip firewall address-list add list=spamhaus-drop address=85.11.167.0/24 comment="SBL694610"
+/ip firewall address-list add list=spamhaus-drop address=85.114.120.0/21 comment="SBL639443"
+/ip firewall address-list add list=spamhaus-drop address=85.121.4.0/24 comment="SBL686817"
+/ip firewall address-list add list=spamhaus-drop address=85.155.14.0/23 comment="SBL701265"
+/ip firewall address-list add list=spamhaus-drop address=85.158.149.0/24 comment="SBL619050"
+/ip firewall address-list add list=spamhaus-drop address=85.203.26.0/24 comment="SBL635066"
+/ip firewall address-list add list=spamhaus-drop address=85.203.46.0/24 comment="SBL697754"
+/ip firewall address-list add list=spamhaus-drop address=85.208.212.0/22 comment="SBL677714"
+/ip firewall address-list add list=spamhaus-drop address=85.209.204.0/22 comment="SBL698066"
+/ip firewall address-list add list=spamhaus-drop address=85.239.144.0/24 comment="SBL699969"
+/ip firewall address-list add list=spamhaus-drop address=85.239.147.0/24 comment="SBL700369"
+/ip firewall address-list add list=spamhaus-drop address=86.54.25.0/24 comment="SBL697974"
+/ip firewall address-list add list=spamhaus-drop address=86.104.222.0/23 comment="SBL461195"
+/ip firewall address-list add list=spamhaus-drop address=86.104.224.0/23 comment="SBL461196"
+/ip firewall address-list add list=spamhaus-drop address=86.105.2.0/24 comment="SBL493587"
+/ip firewall address-list add list=spamhaus-drop address=86.105.6.0/24 comment="SBL493588"
+/ip firewall address-list add list=spamhaus-drop address=86.105.176.0/24 comment="SBL493589"
+/ip firewall address-list add list=spamhaus-drop address=86.105.178.0/24 comment="SBL493590"
+/ip firewall address-list add list=spamhaus-drop address=86.105.186.0/24 comment="SBL493881"
+/ip firewall address-list add list=spamhaus-drop address=86.105.229.0/24 comment="SBL493592"
+/ip firewall address-list add list=spamhaus-drop address=86.105.230.0/24 comment="SBL493593"
+/ip firewall address-list add list=spamhaus-drop address=86.106.10.0/24 comment="SBL493595"
+/ip firewall address-list add list=spamhaus-drop address=86.106.13.0/24 comment="SBL493596"
+/ip firewall address-list add list=spamhaus-drop address=86.106.14.0/23 comment="SBL493597"
+/ip firewall address-list add list=spamhaus-drop address=86.106.80.0/24 comment="SBL676378"
+/ip firewall address-list add list=spamhaus-drop address=86.106.94.0/23 comment="SBL493599"
+/ip firewall address-list add list=spamhaus-drop address=86.106.106.0/23 comment="SBL493601"
+/ip firewall address-list add list=spamhaus-drop address=86.106.110.0/23 comment="SBL493605"
+/ip firewall address-list add list=spamhaus-drop address=86.106.140.0/23 comment="SBL461198"
+/ip firewall address-list add list=spamhaus-drop address=86.106.174.0/23 comment="SBL493627"
+/ip firewall address-list add list=spamhaus-drop address=86.107.72.0/24 comment="SBL493628"
+/ip firewall address-list add list=spamhaus-drop address=86.107.193.0/24 comment="SBL493629"
+/ip firewall address-list add list=spamhaus-drop address=86.107.194.0/23 comment="SBL493630"
+/ip firewall address-list add list=spamhaus-drop address=86.111.228.0/24 comment="SBL647008"
+/ip firewall address-list add list=spamhaus-drop address=87.120.104.0/24 comment="SBL699922"
+/ip firewall address-list add list=spamhaus-drop address=87.121.84.0/24 comment="SBL683025"
+/ip firewall address-list add list=spamhaus-drop address=87.228.25.0/24 comment="SBL681696"
+/ip firewall address-list add list=spamhaus-drop address=87.228.109.0/24 comment="SBL692458"
+/ip firewall address-list add list=spamhaus-drop address=87.228.110.0/24 comment="SBL693159"
+/ip firewall address-list add list=spamhaus-drop address=87.251.79.0/24 comment="SBL654217"
+/ip firewall address-list add list=spamhaus-drop address=89.18.16.0/22 comment="SBL691132"
+/ip firewall address-list add list=spamhaus-drop address=89.18.20.0/22 comment="SBL681822"
+/ip firewall address-list add list=spamhaus-drop address=89.23.126.0/24 comment="SBL682845"
+/ip firewall address-list add list=spamhaus-drop address=89.32.41.0/24 comment="SBL700621"
+/ip firewall address-list add list=spamhaus-drop address=89.32.43.0/24 comment="SBL493631"
+/ip firewall address-list add list=spamhaus-drop address=89.32.170.0/24 comment="SBL493632"
+/ip firewall address-list add list=spamhaus-drop address=89.32.202.0/24 comment="SBL493882"
+/ip firewall address-list add list=spamhaus-drop address=89.33.46.0/23 comment="SBL493633"
+/ip firewall address-list add list=spamhaus-drop address=89.33.134.0/24 comment="SBL493635"
+/ip firewall address-list add list=spamhaus-drop address=89.33.206.0/24 comment="SBL493638"
+/ip firewall address-list add list=spamhaus-drop address=89.33.250.0/23 comment="SBL493639"
+/ip firewall address-list add list=spamhaus-drop address=89.33.254.0/23 comment="SBL493640"
+/ip firewall address-list add list=spamhaus-drop address=89.34.0.0/24 comment="SBL493883"
+/ip firewall address-list add list=spamhaus-drop address=89.34.4.0/24 comment="SBL493884"
+/ip firewall address-list add list=spamhaus-drop address=89.34.102.0/24 comment="SBL493641"
+/ip firewall address-list add list=spamhaus-drop address=89.34.104.0/23 comment="SBL493642"
+/ip firewall address-list add list=spamhaus-drop address=89.35.89.0/24 comment="SBL493647"
+/ip firewall address-list add list=spamhaus-drop address=89.35.90.0/24 comment="SBL461199"
+/ip firewall address-list add list=spamhaus-drop address=89.36.136.0/24 comment="SBL493649"
+/ip firewall address-list add list=spamhaus-drop address=89.36.141.0/24 comment="SBL493651"
+/ip firewall address-list add list=spamhaus-drop address=89.37.96.0/24 comment="SBL493654"
+/ip firewall address-list add list=spamhaus-drop address=89.37.136.0/24 comment="SBL695186"
+/ip firewall address-list add list=spamhaus-drop address=89.38.240.0/24 comment="SBL493660"
+/ip firewall address-list add list=spamhaus-drop address=89.39.69.0/24 comment="SBL461209"
+/ip firewall address-list add list=spamhaus-drop address=89.39.215.0/24 comment="SBL493663"
+/ip firewall address-list add list=spamhaus-drop address=89.40.138.0/24 comment="SBL493885"
+/ip firewall address-list add list=spamhaus-drop address=89.40.207.0/24 comment="SBL461200"
+/ip firewall address-list add list=spamhaus-drop address=89.40.209.0/24 comment="SBL493667"
+/ip firewall address-list add list=spamhaus-drop address=89.41.50.0/23 comment="SBL463471"
+/ip firewall address-list add list=spamhaus-drop address=89.43.50.0/24 comment="SBL518722"
+/ip firewall address-list add list=spamhaus-drop address=89.45.34.0/24 comment="SBL696331"
+/ip firewall address-list add list=spamhaus-drop address=89.45.35.0/24 comment="SBL700874"
+/ip firewall address-list add list=spamhaus-drop address=89.45.82.0/24 comment="SBL493676"
+/ip firewall address-list add list=spamhaus-drop address=89.46.47.0/24 comment="SBL493677"
+/ip firewall address-list add list=spamhaus-drop address=89.106.83.0/24 comment="SBL698811"
+/ip firewall address-list add list=spamhaus-drop address=89.190.156.0/24 comment="SBL635688"
+/ip firewall address-list add list=spamhaus-drop address=91.92.40.0/24 comment="SBL699444"
+/ip firewall address-list add list=spamhaus-drop address=91.92.41.0/24 comment="SBL701005"
+/ip firewall address-list add list=spamhaus-drop address=91.92.42.0/24 comment="SBL699857"
+/ip firewall address-list add list=spamhaus-drop address=91.92.47.0/24 comment="SBL699855"
+/ip firewall address-list add list=spamhaus-drop address=91.92.240.0/22 comment="SBL686267"
+/ip firewall address-list add list=spamhaus-drop address=91.188.254.0/24 comment="SBL693545"
+/ip firewall address-list add list=spamhaus-drop address=91.200.133.0/24 comment="SBL494045"
+/ip firewall address-list add list=spamhaus-drop address=91.200.164.0/22 comment="SBL524130"
+/ip firewall address-list add list=spamhaus-drop address=91.202.233.0/24 comment="SBL677411"
+/ip firewall address-list add list=spamhaus-drop address=91.204.224.0/22 comment="SBL599737"
+/ip firewall address-list add list=spamhaus-drop address=91.206.71.0/24 comment="SBL700929"
+/ip firewall address-list add list=spamhaus-drop address=91.206.169.0/24 comment="SBL687512"
+/ip firewall address-list add list=spamhaus-drop address=91.214.109.0/24 comment="SBL680201"
+/ip firewall address-list add list=spamhaus-drop address=91.215.85.0/24 comment="SBL615768"
+/ip firewall address-list add list=spamhaus-drop address=91.218.236.0/22 comment="SBL461201"
+/ip firewall address-list add list=spamhaus-drop address=91.220.163.0/24 comment="SBL690067"
+/ip firewall address-list add list=spamhaus-drop address=91.224.92.0/24 comment="SBL642214"
+/ip firewall address-list add list=spamhaus-drop address=91.229.52.0/22 comment="SBL504770"
+/ip firewall address-list add list=spamhaus-drop address=91.232.18.0/24 comment="SBL494046"
+/ip firewall address-list add list=spamhaus-drop address=91.233.0.0/23 comment="SBL442807"
+/ip firewall address-list add list=spamhaus-drop address=91.235.130.0/23 comment="SBL493678"
+/ip firewall address-list add list=spamhaus-drop address=91.240.118.0/24 comment="SBL636085"
+/ip firewall address-list add list=spamhaus-drop address=91.243.93.0/24 comment="SBL502562"
+/ip firewall address-list add list=spamhaus-drop address=91.246.43.0/24 comment="SBL618816"
+/ip firewall address-list add list=spamhaus-drop address=91.246.176.0/21 comment="SBL638847"
+/ip firewall address-list add list=spamhaus-drop address=92.87.6.0/24 comment="SBL631194"
+/ip firewall address-list add list=spamhaus-drop address=92.118.39.0/24 comment="SBL636057"
+/ip firewall address-list add list=spamhaus-drop address=92.242.62.0/24 comment="SBL691651"
+/ip firewall address-list add list=spamhaus-drop address=92.255.57.0/24 comment="SBL638391"
+/ip firewall address-list add list=spamhaus-drop address=92.255.85.0/24 comment="SBL638392"
+/ip firewall address-list add list=spamhaus-drop address=93.90.72.0/23 comment="SBL677732"
+/ip firewall address-list add list=spamhaus-drop address=93.92.72.0/21 comment="SBL697941"
+/ip firewall address-list add list=spamhaus-drop address=93.114.51.0/24 comment="SBL461206"
+/ip firewall address-list add list=spamhaus-drop address=93.114.52.0/23 comment="SBL461207"
+/ip firewall address-list add list=spamhaus-drop address=93.114.54.0/24 comment="SBL461208"
+/ip firewall address-list add list=spamhaus-drop address=93.114.55.0/24 comment="SBL695187"
+/ip firewall address-list add list=spamhaus-drop address=93.114.58.0/23 comment="SBL493679"
+/ip firewall address-list add list=spamhaus-drop address=93.114.99.0/24 comment="SBL692102"
+/ip firewall address-list add list=spamhaus-drop address=93.114.187.0/24 comment="SBL697259"
+/ip firewall address-list add list=spamhaus-drop address=93.115.59.0/24 comment="SBL493680"
+/ip firewall address-list add list=spamhaus-drop address=93.119.118.0/23 comment="SBL493681"
+/ip firewall address-list add list=spamhaus-drop address=93.119.120.0/23 comment="SBL493682"
+/ip firewall address-list add list=spamhaus-drop address=93.123.109.0/24 comment="SBL677469"
+/ip firewall address-list add list=spamhaus-drop address=93.152.219.0/24 comment="SBL681135"
+/ip firewall address-list add list=spamhaus-drop address=93.152.221.0/24 comment="SBL699858"
+/ip firewall address-list add list=spamhaus-drop address=93.152.223.0/24 comment="SBL699427"
+/ip firewall address-list add list=spamhaus-drop address=93.177.76.0/22 comment="SBL677733"
+/ip firewall address-list add list=spamhaus-drop address=93.187.128.0/22 comment="SBL677718"
+/ip firewall address-list add list=spamhaus-drop address=94.26.0.0/24 comment="SBL700364"
+/ip firewall address-list add list=spamhaus-drop address=94.26.38.0/24 comment="SBL683769"
+/ip firewall address-list add list=spamhaus-drop address=94.26.88.0/24 comment="SBL682629"
+/ip firewall address-list add list=spamhaus-drop address=94.26.105.0/24 comment="SBL682630"
+/ip firewall address-list add list=spamhaus-drop address=94.26.106.0/24 comment="SBL695376"
+/ip firewall address-list add list=spamhaus-drop address=94.74.164.0/24 comment="SBL656295"
+/ip firewall address-list add list=spamhaus-drop address=94.154.40.0/24 comment="SBL700376"
+/ip firewall address-list add list=spamhaus-drop address=94.154.43.0/24 comment="SBL699296"
+/ip firewall address-list add list=spamhaus-drop address=94.154.46.0/24 comment="SBL699430"
+/ip firewall address-list add list=spamhaus-drop address=94.183.168.0/24 comment="SBL686932"
+/ip firewall address-list add list=spamhaus-drop address=94.183.174.0/24 comment="SBL700875"
+/ip firewall address-list add list=spamhaus-drop address=95.155.168.0/22 comment="SBL700951"
+/ip firewall address-list add list=spamhaus-drop address=95.155.174.0/23 comment="SBL700952"
+/ip firewall address-list add list=spamhaus-drop address=95.164.131.0/24 comment="SBL681903"
+/ip firewall address-list add list=spamhaus-drop address=95.164.162.0/24 comment="SBL687788"
+/ip firewall address-list add list=spamhaus-drop address=95.169.180.0/24 comment="SBL692156"
+/ip firewall address-list add list=spamhaus-drop address=96.31.94.0/24 comment="SBL679448"
+/ip firewall address-list add list=spamhaus-drop address=96.126.64.0/22 comment="SBL701206"
+/ip firewall address-list add list=spamhaus-drop address=96.126.68.0/24 comment="SBL701207"
+/ip firewall address-list add list=spamhaus-drop address=98.98.195.0/24 comment="SBL656003"
+/ip firewall address-list add list=spamhaus-drop address=101.0.16.0/20 comment="SBL137263"
+/ip firewall address-list add list=spamhaus-drop address=101.1.16.0/24 comment="SBL701039"
+/ip firewall address-list add list=spamhaus-drop address=101.36.96.0/19 comment="SBL627127"
+/ip firewall address-list add list=spamhaus-drop address=101.99.75.0/24 comment="SBL693547"
+/ip firewall address-list add list=spamhaus-drop address=101.99.76.0/24 comment="SBL693549"
+/ip firewall address-list add list=spamhaus-drop address=101.99.82.0/23 comment="SBL700496"
+/ip firewall address-list add list=spamhaus-drop address=101.99.85.0/24 comment="SBL700497"
+/ip firewall address-list add list=spamhaus-drop address=101.99.88.0/23 comment="SBL693550"
+/ip firewall address-list add list=spamhaus-drop address=101.99.90.0/23 comment="SBL693551"
+/ip firewall address-list add list=spamhaus-drop address=101.99.92.0/24 comment="SBL630248"
+/ip firewall address-list add list=spamhaus-drop address=101.99.93.0/24 comment="SBL693553"
+/ip firewall address-list add list=spamhaus-drop address=101.99.94.0/24 comment="SBL693555"
+/ip firewall address-list add list=spamhaus-drop address=101.99.95.0/24 comment="SBL629939"
+/ip firewall address-list add list=spamhaus-drop address=101.134.0.0/15 comment="SBL434605"
+/ip firewall address-list add list=spamhaus-drop address=101.192.72.0/22 comment="SBL696211"
+/ip firewall address-list add list=spamhaus-drop address=101.192.84.0/22 comment="SBL696212"
+/ip firewall address-list add list=spamhaus-drop address=101.193.104.0/22 comment="SBL696213"
+/ip firewall address-list add list=spamhaus-drop address=101.193.116.0/22 comment="SBL696214"
+/ip firewall address-list add list=spamhaus-drop address=101.203.128.0/19 comment="SBL257142"
+/ip firewall address-list add list=spamhaus-drop address=102.129.152.0/24 comment="SBL696940"
+/ip firewall address-list add list=spamhaus-drop address=102.134.32.0/19 comment="SBL695367"
+/ip firewall address-list add list=spamhaus-drop address=102.135.106.0/24 comment="SBL700252"
+/ip firewall address-list add list=spamhaus-drop address=102.220.112.0/22 comment="SBL680504"
+/ip firewall address-list add list=spamhaus-drop address=102.220.160.0/22 comment="SBL697582"
+/ip firewall address-list add list=spamhaus-drop address=103.1.43.0/24 comment="SBL654731"
+/ip firewall address-list add list=spamhaus-drop address=103.3.212.0/22 comment="SBL638808"
+/ip firewall address-list add list=spamhaus-drop address=103.4.32.0/22 comment="SBL441798"
+/ip firewall address-list add list=spamhaus-drop address=103.5.116.0/22 comment="SBL137266"
+/ip firewall address-list add list=spamhaus-drop address=103.6.36.0/22 comment="SBL675009"
+/ip firewall address-list add list=spamhaus-drop address=103.7.198.0/23 comment="SBL213945"
+/ip firewall address-list add list=spamhaus-drop address=103.12.220.0/22 comment="SBL657661"
+/ip firewall address-list add list=spamhaus-drop address=103.13.140.0/22 comment="SBL175620"
+/ip firewall address-list add list=spamhaus-drop address=103.19.116.0/22 comment="SBL183284"
+/ip firewall address-list add list=spamhaus-drop address=103.19.188.0/22 comment="SBL654997"
+/ip firewall address-list add list=spamhaus-drop address=103.20.72.0/22 comment="SBL175926"
+/ip firewall address-list add list=spamhaus-drop address=103.20.156.0/22 comment="SBL480920"
+/ip firewall address-list add list=spamhaus-drop address=103.23.12.0/22 comment="SBL339751"
+/ip firewall address-list add list=spamhaus-drop address=103.24.0.0/22 comment="SBL697965"
+/ip firewall address-list add list=spamhaus-drop address=103.25.88.0/22 comment="SBL213941"
+/ip firewall address-list add list=spamhaus-drop address=103.27.248.0/22 comment="SBL697795"
+/ip firewall address-list add list=spamhaus-drop address=103.29.120.0/22 comment="SBL641023"
+/ip firewall address-list add list=spamhaus-drop address=103.30.12.0/22 comment="SBL295418"
+/ip firewall address-list add list=spamhaus-drop address=103.30.40.0/22 comment="SBL689942"
+/ip firewall address-list add list=spamhaus-drop address=103.32.0.0/16 comment="SBL434611"
+/ip firewall address-list add list=spamhaus-drop address=103.32.132.0/22 comment="SBL389071"
+/ip firewall address-list add list=spamhaus-drop address=103.34.0.0/16 comment="SBL434612"
+/ip firewall address-list add list=spamhaus-drop address=103.36.64.0/22 comment="SBL247953"
+/ip firewall address-list add list=spamhaus-drop address=103.37.118.0/24 comment="SBL653998"
+/ip firewall address-list add list=spamhaus-drop address=103.39.108.0/22 comment="SBL697967"
+/ip firewall address-list add list=spamhaus-drop address=103.40.8.0/24 comment="SBL678219"
+/ip firewall address-list add list=spamhaus-drop address=103.40.52.0/23 comment="SBL698502"
+/ip firewall address-list add list=spamhaus-drop address=103.40.96.0/22 comment="SBL243441"
+/ip firewall address-list add list=spamhaus-drop address=103.43.140.0/22 comment="SBL258609"
+/ip firewall address-list add list=spamhaus-drop address=103.44.208.0/22 comment="SBL395335"
+/ip firewall address-list add list=spamhaus-drop address=103.47.145.0/24 comment="SBL701268"
+/ip firewall address-list add list=spamhaus-drop address=103.48.36.0/22 comment="SBL272678"
+/ip firewall address-list add list=spamhaus-drop address=103.48.136.0/22 comment="SBL276115"
+/ip firewall address-list add list=spamhaus-drop address=103.52.48.0/22 comment="SBL626778"
+/ip firewall address-list add list=spamhaus-drop address=103.54.164.0/22 comment="SBL679562"
+/ip firewall address-list add list=spamhaus-drop address=103.55.84.0/22 comment="SBL626779"
+/ip firewall address-list add list=spamhaus-drop address=103.56.112.0/22 comment="SBL689941"
+/ip firewall address-list add list=spamhaus-drop address=103.58.68.0/22 comment="SBL275172"
+/ip firewall address-list add list=spamhaus-drop address=103.67.252.0/22 comment="SBL677734"
+/ip firewall address-list add list=spamhaus-drop address=103.72.200.0/24 comment="SBL655357"
+/ip firewall address-list add list=spamhaus-drop address=103.76.84.0/22 comment="SBL677735"
+/ip firewall address-list add list=spamhaus-drop address=103.80.132.0/22 comment="SBL519241"
+/ip firewall address-list add list=spamhaus-drop address=103.81.44.0/22 comment="SBL618908"
+/ip firewall address-list add list=spamhaus-drop address=103.83.86.0/23 comment="SBL676886"
+/ip firewall address-list add list=spamhaus-drop address=103.84.170.0/23 comment="SBL680500"
+/ip firewall address-list add list=spamhaus-drop address=103.84.196.0/23 comment="SBL680501"
+/ip firewall address-list add list=spamhaus-drop address=103.95.180.0/22 comment="SBL395338"
+/ip firewall address-list add list=spamhaus-drop address=103.100.156.0/22 comment="SBL677719"
+/ip firewall address-list add list=spamhaus-drop address=103.102.236.0/22 comment="SBL399514"
+/ip firewall address-list add list=spamhaus-drop address=103.104.0.0/21 comment="SBL381634"
+/ip firewall address-list add list=spamhaus-drop address=103.106.160.0/22 comment="SBL677736"
+/ip firewall address-list add list=spamhaus-drop address=103.107.20.0/22 comment="SBL588964"
+/ip firewall address-list add list=spamhaus-drop address=103.109.28.0/22 comment="SBL698668"
+/ip firewall address-list add list=spamhaus-drop address=103.110.104.0/22 comment="SBL647022"
+/ip firewall address-list add list=spamhaus-drop address=103.112.172.0/22 comment="SBL677737"
+/ip firewall address-list add list=spamhaus-drop address=103.112.184.0/22 comment="SBL677738"
+/ip firewall address-list add list=spamhaus-drop address=103.113.144.0/22 comment="SBL673923"
+/ip firewall address-list add list=spamhaus-drop address=103.115.48.0/22 comment="SBL697033"
+/ip firewall address-list add list=spamhaus-drop address=103.115.56.0/22 comment="SBL697283"
+/ip firewall address-list add list=spamhaus-drop address=103.118.196.0/22 comment="SBL694644"
+/ip firewall address-list add list=spamhaus-drop address=103.118.241.0/24 comment="SBL677739"
+/ip firewall address-list add list=spamhaus-drop address=103.118.244.0/22 comment="SBL677721"
+/ip firewall address-list add list=spamhaus-drop address=103.118.246.0/24 comment="SBL677720"
+/ip firewall address-list add list=spamhaus-drop address=103.119.0.0/22 comment="SBL698395"
+/ip firewall address-list add list=spamhaus-drop address=103.122.223.0/24 comment="SBL698602"
+/ip firewall address-list add list=spamhaus-drop address=103.133.136.0/23 comment="SBL683219"
+/ip firewall address-list add list=spamhaus-drop address=103.146.208.0/23 comment="SBL648396"
+/ip firewall address-list add list=spamhaus-drop address=103.148.42.0/24 comment="SBL537291"
+/ip firewall address-list add list=spamhaus-drop address=103.155.92.0/23 comment="SBL693556"
+/ip firewall address-list add list=spamhaus-drop address=103.155.236.0/24 comment="SBL655366"
+/ip firewall address-list add list=spamhaus-drop address=103.157.75.0/24 comment="SBL620261"
+/ip firewall address-list add list=spamhaus-drop address=103.163.50.0/23 comment="SBL698603"
+/ip firewall address-list add list=spamhaus-drop address=103.171.86.0/24 comment="SBL695848"
+/ip firewall address-list add list=spamhaus-drop address=103.171.236.0/23 comment="SBL626777"
+/ip firewall address-list add list=spamhaus-drop address=103.173.40.0/24 comment="SBL652521"
+/ip firewall address-list add list=spamhaus-drop address=103.174.130.0/23 comment="SBL637444"
+/ip firewall address-list add list=spamhaus-drop address=103.176.192.0/23 comment="SBL697530"
+/ip firewall address-list add list=spamhaus-drop address=103.177.228.0/23 comment="SBL629006"
+/ip firewall address-list add list=spamhaus-drop address=103.179.148.0/24 comment="SBL639191"
+/ip firewall address-list add list=spamhaus-drop address=103.180.180.0/23 comment="SBL654624"
+/ip firewall address-list add list=spamhaus-drop address=103.184.162.0/23 comment="SBL692325"
+/ip firewall address-list add list=spamhaus-drop address=103.185.134.0/23 comment="SBL692154"
+/ip firewall address-list add list=spamhaus-drop address=103.185.162.0/23 comment="SBL683028"
+/ip firewall address-list add list=spamhaus-drop address=103.192.228.0/22 comment="SBL310419"
+/ip firewall address-list add list=spamhaus-drop address=103.193.148.0/24 comment="SBL693194"
+/ip firewall address-list add list=spamhaus-drop address=103.193.150.0/24 comment="SBL629137"
+/ip firewall address-list add list=spamhaus-drop address=103.193.184.0/22 comment="SBL650046"
+/ip firewall address-list add list=spamhaus-drop address=103.195.144.0/22 comment="SBL387220"
+/ip firewall address-list add list=spamhaus-drop address=103.198.36.0/22 comment="SBL293924"
+/ip firewall address-list add list=spamhaus-drop address=103.200.28.0/22 comment="SBL696061"
+/ip firewall address-list add list=spamhaus-drop address=103.209.192.0/22 comment="SBL698522"
+/ip firewall address-list add list=spamhaus-drop address=103.212.32.0/22 comment="SBL677741"
+/ip firewall address-list add list=spamhaus-drop address=103.215.80.0/22 comment="SBL675896"
+/ip firewall address-list add list=spamhaus-drop address=103.225.144.0/22 comment="SBL220050"
+/ip firewall address-list add list=spamhaus-drop address=103.228.60.0/22 comment="SBL261012"
+/ip firewall address-list add list=spamhaus-drop address=103.228.196.0/22 comment="SBL259697"
+/ip firewall address-list add list=spamhaus-drop address=103.229.124.0/22 comment="SBL675895"
+/ip firewall address-list add list=spamhaus-drop address=103.230.24.0/22 comment="SBL246664"
+/ip firewall address-list add list=spamhaus-drop address=103.231.12.0/22 comment="SBL698396"
+/ip firewall address-list add list=spamhaus-drop address=103.232.200.0/22 comment="SBL230279"
+/ip firewall address-list add list=spamhaus-drop address=103.236.32.0/22 comment="SBL270821"
+/ip firewall address-list add list=spamhaus-drop address=103.237.86.0/23 comment="SBL655827"
+/ip firewall address-list add list=spamhaus-drop address=103.240.116.0/22 comment="SBL395343"
+/ip firewall address-list add list=spamhaus-drop address=103.240.252.0/22 comment="SBL213844"
+/ip firewall address-list add list=spamhaus-drop address=103.243.152.0/22 comment="SBL220054"
+/ip firewall address-list add list=spamhaus-drop address=103.243.240.0/22 comment="SBL220056"
+/ip firewall address-list add list=spamhaus-drop address=103.246.244.0/22 comment="SBL692275"
+/ip firewall address-list add list=spamhaus-drop address=103.248.68.0/22 comment="SBL220034"
+/ip firewall address-list add list=spamhaus-drop address=103.248.76.0/22 comment="SBL696899"
+/ip firewall address-list add list=spamhaus-drop address=103.249.72.0/22 comment="SBL258918"
+/ip firewall address-list add list=spamhaus-drop address=103.250.224.0/22 comment="SBL689688"
+/ip firewall address-list add list=spamhaus-drop address=103.253.216.0/22 comment="SBL220045"
+/ip firewall address-list add list=spamhaus-drop address=103.254.108.0/22 comment="SBL657512"
+/ip firewall address-list add list=spamhaus-drop address=104.37.0.0/21 comment="SBL700862"
+/ip firewall address-list add list=spamhaus-drop address=104.152.52.0/24 comment="SBL683405"
+/ip firewall address-list add list=spamhaus-drop address=104.167.19.0/24 comment="SBL692281"
+/ip firewall address-list add list=spamhaus-drop address=104.167.25.0/24 comment="SBL692282"
+/ip firewall address-list add list=spamhaus-drop address=104.193.228.0/22 comment="SBL294936"
+/ip firewall address-list add list=spamhaus-drop address=104.223.26.0/24 comment="SBL700448"
+/ip firewall address-list add list=spamhaus-drop address=104.232.96.0/20 comment="SBL696150"
+/ip firewall address-list add list=spamhaus-drop address=104.243.240.0/20 comment="SBL695168"
+/ip firewall address-list add list=spamhaus-drop address=104.244.56.0/21 comment="SBL294937"
+/ip firewall address-list add list=spamhaus-drop address=104.244.80.0/22 comment="SBL288111"
+/ip firewall address-list add list=spamhaus-drop address=104.249.10.0/24 comment="SBL699646"
+/ip firewall address-list add list=spamhaus-drop address=104.250.160.0/19 comment="SBL679230"
+/ip firewall address-list add list=spamhaus-drop address=104.250.163.0/24 comment="SBL682263"
+/ip firewall address-list add list=spamhaus-drop address=104.250.164.0/24 comment="SBL683393"
+/ip firewall address-list add list=spamhaus-drop address=104.250.165.0/24 comment="SBL700672"
+/ip firewall address-list add list=spamhaus-drop address=104.250.176.0/24 comment="SBL700858"
+/ip firewall address-list add list=spamhaus-drop address=104.250.184.0/24 comment="SBL700366"
+/ip firewall address-list add list=spamhaus-drop address=104.251.180.0/22 comment="SBL697039"
+/ip firewall address-list add list=spamhaus-drop address=106.48.64.0/18 comment="SBL681779"
+/ip firewall address-list add list=spamhaus-drop address=106.95.0.0/16 comment="SBL434614"
+/ip firewall address-list add list=spamhaus-drop address=107.150.72.0/24 comment="SBL699752"
+/ip firewall address-list add list=spamhaus-drop address=107.155.224.0/22 comment="SBL616009"
+/ip firewall address-list add list=spamhaus-drop address=107.182.240.0/20 comment="SBL390277"
+/ip firewall address-list add list=spamhaus-drop address=108.164.0.0/20 comment="SBL697051"
+/ip firewall address-list add list=spamhaus-drop address=108.164.128.0/17 comment="SBL697052"
+/ip firewall address-list add list=spamhaus-drop address=108.187.43.0/24 comment="SBL700443"
+/ip firewall address-list add list=spamhaus-drop address=109.160.32.0/24 comment="SBL699996"
+/ip firewall address-list add list=spamhaus-drop address=109.202.104.0/24 comment="SBL692427"
+/ip firewall address-list add list=spamhaus-drop address=109.206.244.0/22 comment="SBL686370"
+/ip firewall address-list add list=spamhaus-drop address=109.238.86.0/23 comment="SBL696993"
+/ip firewall address-list add list=spamhaus-drop address=110.34.48.0/22 comment="SBL680499"
+/ip firewall address-list add list=spamhaus-drop address=110.44.144.0/20 comment="SBL635340"
+/ip firewall address-list add list=spamhaus-drop address=110.48.0.0/16 comment="SBL695356"
+/ip firewall address-list add list=spamhaus-drop address=110.48.0.0/18 comment="SBL677423"
+/ip firewall address-list add list=spamhaus-drop address=110.48.136.0/22 comment="SBL687116"
+/ip firewall address-list add list=spamhaus-drop address=110.48.148.0/22 comment="SBL687117"
+/ip firewall address-list add list=spamhaus-drop address=110.48.192.0/18 comment="SBL675594"
+/ip firewall address-list add list=spamhaus-drop address=110.172.192.0/20 comment="SBL677322"
+/ip firewall address-list add list=spamhaus-drop address=111.66.64.0/18 comment="SBL677407"
+/ip firewall address-list add list=spamhaus-drop address=111.68.64.0/19 comment="SBL677424"
+/ip firewall address-list add list=spamhaus-drop address=111.90.140.0/23 comment="SBL693557"
+/ip firewall address-list add list=spamhaus-drop address=111.90.142.0/23 comment="SBL693558"
+/ip firewall address-list add list=spamhaus-drop address=111.90.147.0/24 comment="SBL693560"
+/ip firewall address-list add list=spamhaus-drop address=111.90.152.0/22 comment="SBL700498"
+/ip firewall address-list add list=spamhaus-drop address=111.90.156.0/24 comment="SBL620128"
+/ip firewall address-list add list=spamhaus-drop address=111.90.157.0/24 comment="SBL628287"
+/ip firewall address-list add list=spamhaus-drop address=111.90.158.0/23 comment="SBL693561"
+/ip firewall address-list add list=spamhaus-drop address=111.223.244.0/24 comment="SBL693465"
+/ip firewall address-list add list=spamhaus-drop address=112.90.143.0/24 comment="SBL655491"
+/ip firewall address-list add list=spamhaus-drop address=112.142.0.0/15 comment="SBL682167"
+/ip firewall address-list add list=spamhaus-drop address=112.143.0.0/19 comment="SBL675595"
+/ip firewall address-list add list=spamhaus-drop address=112.213.96.0/19 comment="SBL668365"
+/ip firewall address-list add list=spamhaus-drop address=113.203.208.0/20 comment="SBL669279"
+/ip firewall address-list add list=spamhaus-drop address=113.212.128.0/19 comment="SBL78429"
+/ip firewall address-list add list=spamhaus-drop address=113.213.128.0/18 comment="SBL682168"
+/ip firewall address-list add list=spamhaus-drop address=114.134.28.0/22 comment="SBL395345"
+/ip firewall address-list add list=spamhaus-drop address=114.231.216.0/22 comment="SBL641058"
+/ip firewall address-list add list=spamhaus-drop address=114.239.188.0/24 comment="SBL641951"
+/ip firewall address-list add list=spamhaus-drop address=115.144.69.0/24 comment="SBL506125"
+/ip firewall address-list add list=spamhaus-drop address=115.167.3.0/24 comment="SBL683018"
+/ip firewall address-list add list=spamhaus-drop address=115.167.64.0/24 comment="SBL686921"
+/ip firewall address-list add list=spamhaus-drop address=117.18.0.0/24 comment="SBL628723"
+/ip firewall address-list add list=spamhaus-drop address=117.60.11.0/24 comment="SBL641284"
+/ip firewall address-list add list=spamhaus-drop address=117.120.136.0/22 comment="SBL689687"
+/ip firewall address-list add list=spamhaus-drop address=118.107.0.0/18 comment="SBL687374"
+/ip firewall address-list add list=spamhaus-drop address=118.107.16.0/20 comment="SBL657508"
+/ip firewall address-list add list=spamhaus-drop address=119.13.179.0/24 comment="SBL652308"
+/ip firewall address-list add list=spamhaus-drop address=119.27.192.0/18 comment="SBL675596"
+/ip firewall address-list add list=spamhaus-drop address=119.58.0.0/16 comment="SBL286278"
+/ip firewall address-list add list=spamhaus-drop address=119.82.8.0/21 comment="SBL419661"
+/ip firewall address-list add list=spamhaus-drop address=119.161.184.0/21 comment="SBL681778"
+/ip firewall address-list add list=spamhaus-drop address=119.161.248.0/22 comment="SBL695358"
+/ip firewall address-list add list=spamhaus-drop address=119.161.252.0/22 comment="SBL695359"
+/ip firewall address-list add list=spamhaus-drop address=119.227.224.0/19 comment="SBL237235"
+/ip firewall address-list add list=spamhaus-drop address=119.232.0.0/16 comment="SBL230571"
+/ip firewall address-list add list=spamhaus-drop address=120.30.0.0/16 comment="SBL687345"
+/ip firewall address-list add list=spamhaus-drop address=120.30.64.0/18 comment="SBL677408"
+/ip firewall address-list add list=spamhaus-drop address=120.64.0.0/16 comment="SBL253581"
+/ip firewall address-list add list=spamhaus-drop address=120.67.0.0/16 comment="SBL247795"
+/ip firewall address-list add list=spamhaus-drop address=120.128.128.0/17 comment="SBL266080"
+/ip firewall address-list add list=spamhaus-drop address=120.128.192.0/18 comment="SBL253828"
+/ip firewall address-list add list=spamhaus-drop address=120.129.0.0/17 comment="SBL251953"
+/ip firewall address-list add list=spamhaus-drop address=120.129.128.0/17 comment="SBL251954"
+/ip firewall address-list add list=spamhaus-drop address=120.130.0.0/16 comment="SBL253827"
+/ip firewall address-list add list=spamhaus-drop address=120.130.128.0/18 comment="SBL253829"
+/ip firewall address-list add list=spamhaus-drop address=120.233.59.0/24 comment="SBL656001"
+/ip firewall address-list add list=spamhaus-drop address=121.14.35.0/24 comment="SBL655995"
+/ip firewall address-list add list=spamhaus-drop address=121.127.233.0/24 comment="SBL673941"
+/ip firewall address-list add list=spamhaus-drop address=121.234.236.0/24 comment="SBL641953"
+/ip firewall address-list add list=spamhaus-drop address=122.0.196.0/22 comment="SBL695360"
+/ip firewall address-list add list=spamhaus-drop address=122.0.216.0/22 comment="SBL695361"
+/ip firewall address-list add list=spamhaus-drop address=122.0.240.0/22 comment="SBL695362"
+/ip firewall address-list add list=spamhaus-drop address=122.0.244.0/22 comment="SBL695363"
+/ip firewall address-list add list=spamhaus-drop address=122.10.112.0/21 comment="SBL675897"
+/ip firewall address-list add list=spamhaus-drop address=122.129.0.0/18 comment="SBL221386"
+/ip firewall address-list add list=spamhaus-drop address=123.108.108.0/22 comment="SBL675892"
+/ip firewall address-list add list=spamhaus-drop address=123.136.80.0/20 comment="SBL620843"
+/ip firewall address-list add list=spamhaus-drop address=123.136.92.0/22 comment="SBL689958"
+/ip firewall address-list add list=spamhaus-drop address=123.242.0.0/17 comment="SBL675597"
+/ip firewall address-list add list=spamhaus-drop address=123.253.204.0/22 comment="SBL664306"
+/ip firewall address-list add list=spamhaus-drop address=123.254.104.0/21 comment="SBL692279"
+/ip firewall address-list add list=spamhaus-drop address=124.20.0.0/16 comment="SBL677421"
+/ip firewall address-list add list=spamhaus-drop address=124.21.0.0/16 comment="SBL677712"
+/ip firewall address-list add list=spamhaus-drop address=124.68.0.0/16 comment="SBL211387"
+/ip firewall address-list add list=spamhaus-drop address=124.147.128.0/17 comment="SBL675598"
+/ip firewall address-list add list=spamhaus-drop address=124.157.0.0/18 comment="SBL221387"
+/ip firewall address-list add list=spamhaus-drop address=124.175.224.0/19 comment="SBL677711"
+/ip firewall address-list add list=spamhaus-drop address=124.198.131.0/24 comment="SBL687513"
+/ip firewall address-list add list=spamhaus-drop address=124.198.132.0/24 comment="SBL687514"
+/ip firewall address-list add list=spamhaus-drop address=124.242.0.0/16 comment="SBL262407"
+/ip firewall address-list add list=spamhaus-drop address=125.31.192.0/18 comment="SBL233458"
+/ip firewall address-list add list=spamhaus-drop address=125.58.0.0/18 comment="SBL221388"
+/ip firewall address-list add list=spamhaus-drop address=129.56.0.0/16 comment="SBL679048"
+/ip firewall address-list add list=spamhaus-drop address=129.73.0.0/16 comment="SBL701162"
+/ip firewall address-list add list=spamhaus-drop address=130.12.44.0/22 comment="SBL697029"
+/ip firewall address-list add list=spamhaus-drop address=130.12.180.0/22 comment="SBL690641"
+/ip firewall address-list add list=spamhaus-drop address=130.148.0.0/16 comment="SBL257919"
+/ip firewall address-list add list=spamhaus-drop address=130.196.0.0/16 comment="SBL257914"
+/ip firewall address-list add list=spamhaus-drop address=130.222.0.0/16 comment="SBL101196"
+/ip firewall address-list add list=spamhaus-drop address=131.108.16.0/22 comment="SBL276764"
+/ip firewall address-list add list=spamhaus-drop address=134.18.0.0/16 comment="SBL221372"
+/ip firewall address-list add list=spamhaus-drop address=134.122.128.0/17 comment="SBL657510"
+/ip firewall address-list add list=spamhaus-drop address=134.122.168.0/24 comment="SBL630283"
+/ip firewall address-list add list=spamhaus-drop address=134.122.188.0/24 comment="SBL629132"
+/ip firewall address-list add list=spamhaus-drop address=134.122.189.0/24 comment="SBL637586"
+/ip firewall address-list add list=spamhaus-drop address=134.195.104.0/22 comment="SBL690983"
+/ip firewall address-list add list=spamhaus-drop address=136.175.100.0/22 comment="SBL698797"
+/ip firewall address-list add list=spamhaus-drop address=136.230.0.0/16 comment="SBL211522"
+/ip firewall address-list add list=spamhaus-drop address=137.42.0.0/16 comment="SBL624889"
+/ip firewall address-list add list=spamhaus-drop address=137.59.60.0/22 comment="SBL635219"
+/ip firewall address-list add list=spamhaus-drop address=137.59.232.0/22 comment="SBL395346"
+/ip firewall address-list add list=spamhaus-drop address=137.72.0.0/16 comment="SBL101329"
+/ip firewall address-list add list=spamhaus-drop address=137.105.0.0/16 comment="SBL268209"
+/ip firewall address-list add list=spamhaus-drop address=137.218.0.0/16 comment="SBL278657"
+/ip firewall address-list add list=spamhaus-drop address=137.220.128.0/17 comment="SBL669374"
+/ip firewall address-list add list=spamhaus-drop address=138.36.92.0/22 comment="SBL249351"
+/ip firewall address-list add list=spamhaus-drop address=138.36.136.0/22 comment="SBL296343"
+/ip firewall address-list add list=spamhaus-drop address=138.59.4.0/22 comment="SBL291137"
+/ip firewall address-list add list=spamhaus-drop address=138.59.204.0/22 comment="SBL286073"
+/ip firewall address-list add list=spamhaus-drop address=138.94.216.0/22 comment="SBL276765"
+/ip firewall address-list add list=spamhaus-drop address=138.97.156.0/22 comment="SBL286076"
+/ip firewall address-list add list=spamhaus-drop address=138.99.36.0/22 comment="SBL261673"
+/ip firewall address-list add list=spamhaus-drop address=138.125.0.0/16 comment="SBL312494"
+/ip firewall address-list add list=spamhaus-drop address=138.185.116.0/22 comment="SBL492823"
+/ip firewall address-list add list=spamhaus-drop address=138.219.172.0/22 comment="SBL286074"
+/ip firewall address-list add list=spamhaus-drop address=138.226.236.0/23 comment="SBL693164"
+/ip firewall address-list add list=spamhaus-drop address=138.241.0.0/16 comment="SBL386948"
+/ip firewall address-list add list=spamhaus-drop address=138.249.125.0/24 comment="SBL700880"
+/ip firewall address-list add list=spamhaus-drop address=139.183.192.0/18 comment="SBL675599"
+/ip firewall address-list add list=spamhaus-drop address=140.82.64.0/19 comment="SBL502921"
+/ip firewall address-list add list=spamhaus-drop address=140.82.96.0/20 comment="SBL502920"
+/ip firewall address-list add list=spamhaus-drop address=140.222.0.0/16 comment="SBL693942"
+/ip firewall address-list add list=spamhaus-drop address=141.98.8.0/24 comment="SBL642215"
+/ip firewall address-list add list=spamhaus-drop address=141.98.9.0/24 comment="SBL692929"
+/ip firewall address-list add list=spamhaus-drop address=141.98.10.0/24 comment="SBL694569"
+/ip firewall address-list add list=spamhaus-drop address=141.98.11.0/24 comment="SBL620221"
+/ip firewall address-list add list=spamhaus-drop address=141.178.0.0/16 comment="SBL268203"
+/ip firewall address-list add list=spamhaus-drop address=141.206.128.0/20 comment="SBL502911"
+/ip firewall address-list add list=spamhaus-drop address=142.102.0.0/16 comment="SBL307428"
+/ip firewall address-list add list=spamhaus-drop address=143.92.32.0/20 comment="SBL654967"
+/ip firewall address-list add list=spamhaus-drop address=143.92.43.0/24 comment="SBL612606"
+/ip firewall address-list add list=spamhaus-drop address=143.92.48.0/20 comment="SBL664725"
+/ip firewall address-list add list=spamhaus-drop address=143.222.0.0/16 comment="SBL691991"
+/ip firewall address-list add list=spamhaus-drop address=144.215.0.0/16 comment="SBL641808"
+/ip firewall address-list add list=spamhaus-drop address=145.231.0.0/16 comment="SBL268204"
+/ip firewall address-list add list=spamhaus-drop address=146.3.0.0/16 comment="SBL220725"
+/ip firewall address-list add list=spamhaus-drop address=146.19.5.0/24 comment="SBL626016"
+/ip firewall address-list add list=spamhaus-drop address=146.19.125.0/24 comment="SBL683364"
+/ip firewall address-list add list=spamhaus-drop address=146.47.0.0/16 comment="SBL642235"
+/ip firewall address-list add list=spamhaus-drop address=146.51.0.0/16 comment="SBL458201"
+/ip firewall address-list add list=spamhaus-drop address=146.106.0.0/16 comment="SBL385377"
+/ip firewall address-list add list=spamhaus-drop address=146.185.222.0/24 comment="SBL634453"
+/ip firewall address-list add list=spamhaus-drop address=146.252.0.0/16 comment="SBL418513"
+/ip firewall address-list add list=spamhaus-drop address=147.7.0.0/16 comment="SBL268216"
+/ip firewall address-list add list=spamhaus-drop address=147.16.0.0/14 comment="SBL302620"
+/ip firewall address-list add list=spamhaus-drop address=147.45.47.0/24 comment="SBL647085"
+/ip firewall address-list add list=spamhaus-drop address=147.45.124.0/23 comment="SBL654216"
+/ip firewall address-list add list=spamhaus-drop address=147.78.224.0/22 comment="SBL463008"
+/ip firewall address-list add list=spamhaus-drop address=147.90.182.0/24 comment="SBL700378"
+/ip firewall address-list add list=spamhaus-drop address=147.90.214.0/24 comment="SBL700964"
+/ip firewall address-list add list=spamhaus-drop address=147.90.219.0/24 comment="SBL700930"
+/ip firewall address-list add list=spamhaus-drop address=147.119.0.0/16 comment="SBL267344"
+/ip firewall address-list add list=spamhaus-drop address=148.148.0.0/16 comment="SBL312498"
+/ip firewall address-list add list=spamhaus-drop address=148.178.0.0/16 comment="SBL79700"
+/ip firewall address-list add list=spamhaus-drop address=148.185.0.0/16 comment="SBL272522"
+/ip firewall address-list add list=spamhaus-drop address=148.248.0.0/16 comment="SBL84763"
+/ip firewall address-list add list=spamhaus-drop address=149.18.83.0/24 comment="SBL690005"
+/ip firewall address-list add list=spamhaus-drop address=149.57.11.0/24 comment="SBL671785"
+/ip firewall address-list add list=spamhaus-drop address=149.57.16.0/24 comment="SBL671786"
+/ip firewall address-list add list=spamhaus-drop address=150.10.0.0/16 comment="SBL222568"
+/ip firewall address-list add list=spamhaus-drop address=150.22.128.0/17 comment="SBL235649"
+/ip firewall address-list add list=spamhaus-drop address=150.25.0.0/16 comment="SBL268451"
+/ip firewall address-list add list=spamhaus-drop address=150.40.98.0/24 comment="SBL701171"
+/ip firewall address-list add list=spamhaus-drop address=150.129.212.0/22 comment="SBL277063"
+/ip firewall address-list add list=spamhaus-drop address=150.242.120.0/22 comment="SBL277066"
+/ip firewall address-list add list=spamhaus-drop address=151.131.0.0/16 comment="SBL691992"
+/ip firewall address-list add list=spamhaus-drop address=151.243.11.0/24 comment="SBL701301"
+/ip firewall address-list add list=spamhaus-drop address=152.109.0.0/16 comment="SBL307830"
+/ip firewall address-list add list=spamhaus-drop address=153.14.0.0/16 comment="SBL220726"
+/ip firewall address-list add list=spamhaus-drop address=153.51.160.0/22 comment="SBL693984"
+/ip firewall address-list add list=spamhaus-drop address=153.93.0.0/16 comment="SBL268208"
+/ip firewall address-list add list=spamhaus-drop address=154.23.189.0/24 comment="SBL699775"
+/ip firewall address-list add list=spamhaus-drop address=154.81.166.0/24 comment="SBL701277"
+/ip firewall address-list add list=spamhaus-drop address=154.85.48.0/21 comment="SBL639393"
+/ip firewall address-list add list=spamhaus-drop address=154.209.190.0/24 comment="SBL637315"
+/ip firewall address-list add list=spamhaus-drop address=154.211.12.0/24 comment="SBL636079"
+/ip firewall address-list add list=spamhaus-drop address=154.216.188.0/24 comment="SBL655979"
+/ip firewall address-list add list=spamhaus-drop address=154.220.66.0/24 comment="SBL689111"
+/ip firewall address-list add list=spamhaus-drop address=155.66.0.0/16 comment="SBL267343"
+/ip firewall address-list add list=spamhaus-drop address=155.71.0.0/16 comment="SBL410855"
+/ip firewall address-list add list=spamhaus-drop address=155.73.0.0/16 comment="SBL257918"
+/ip firewall address-list add list=spamhaus-drop address=155.94.203.0/24 comment="SBL681005"
+/ip firewall address-list add list=spamhaus-drop address=155.103.68.0/22 comment="SBL698394"
+/ip firewall address-list add list=spamhaus-drop address=155.159.0.0/16 comment="SBL457565"
+/ip firewall address-list add list=spamhaus-drop address=155.212.236.0/24 comment="SBL693778"
+/ip firewall address-list add list=spamhaus-drop address=155.212.238.0/24 comment="SBL693135"
+/ip firewall address-list add list=spamhaus-drop address=155.233.0.0/16 comment="SBL530025"
+/ip firewall address-list add list=spamhaus-drop address=155.249.0.0/16 comment="SBL257915"
+/ip firewall address-list add list=spamhaus-drop address=156.234.43.0/24 comment="SBL699312"
+/ip firewall address-list add list=spamhaus-drop address=156.247.40.0/24 comment="SBL699315"
+/ip firewall address-list add list=spamhaus-drop address=156.247.54.0/24 comment="SBL698412"
+/ip firewall address-list add list=spamhaus-drop address=157.20.182.0/23 comment="SBL655831"
+/ip firewall address-list add list=spamhaus-drop address=157.115.0.0/16 comment="SBL268212"
+/ip firewall address-list add list=spamhaus-drop address=157.119.64.0/22 comment="SBL395347"
+/ip firewall address-list add list=spamhaus-drop address=157.148.116.0/24 comment="SBL656014"
+/ip firewall address-list add list=spamhaus-drop address=157.162.0.0/16 comment="SBL220085"
+/ip firewall address-list add list=spamhaus-drop address=157.186.0.0/16 comment="SBL186753"
+/ip firewall address-list add list=spamhaus-drop address=158.94.208.0/22 comment="SBL686264"
+/ip firewall address-list add list=spamhaus-drop address=158.173.51.0/24 comment="SBL692244"
+/ip firewall address-list add list=spamhaus-drop address=158.249.0.0/16 comment="SBL307429"
+/ip firewall address-list add list=spamhaus-drop address=158.255.72.0/24 comment="SBL701224"
+/ip firewall address-list add list=spamhaus-drop address=159.80.0.0/16 comment="SBL307427"
+/ip firewall address-list add list=spamhaus-drop address=159.219.0.0/16 comment="SBL254875"
+/ip firewall address-list add list=spamhaus-drop address=160.14.0.0/16 comment="SBL249299"
+/ip firewall address-list add list=spamhaus-drop address=160.65.0.0/16 comment="SBL693360"
+/ip firewall address-list add list=spamhaus-drop address=160.104.0.0/16 comment="SBL688302"
+/ip firewall address-list add list=spamhaus-drop address=160.116.0.0/16 comment="SBL458209"
+/ip firewall address-list add list=spamhaus-drop address=160.117.0.0/16 comment="SBL316955"
+/ip firewall address-list add list=spamhaus-drop address=160.121.0.0/16 comment="SBL458199"
+/ip firewall address-list add list=spamhaus-drop address=160.122.0.0/16 comment="SBL457567"
+/ip firewall address-list add list=spamhaus-drop address=160.180.0.0/16 comment="SBL272081"
+/ip firewall address-list add list=spamhaus-drop address=160.188.0.0/16 comment="SBL331922"
+/ip firewall address-list add list=spamhaus-drop address=160.240.0.0/16 comment="SBL253946"
+/ip firewall address-list add list=spamhaus-drop address=161.0.0.0/19 comment="SBL233406"
+/ip firewall address-list add list=spamhaus-drop address=161.0.68.0/22 comment="SBL291136"
+/ip firewall address-list add list=spamhaus-drop address=161.1.0.0/16 comment="SBL390711"
+/ip firewall address-list add list=spamhaus-drop address=161.60.0.0/16 comment="SBL635104"
+/ip firewall address-list add list=spamhaus-drop address=161.248.6.0/23 comment="SBL698504"
+/ip firewall address-list add list=spamhaus-drop address=161.248.178.0/23 comment="SBL687556"
+/ip firewall address-list add list=spamhaus-drop address=162.71.0.0/19 comment="SBL642393"
+/ip firewall address-list add list=spamhaus-drop address=162.217.160.0/21 comment="SBL698118"
+/ip firewall address-list add list=spamhaus-drop address=162.246.184.0/22 comment="SBL700863"
+/ip firewall address-list add list=spamhaus-drop address=162.249.20.0/22 comment="SBL325380"
+/ip firewall address-list add list=spamhaus-drop address=163.47.19.0/24 comment="SBL209997"
+/ip firewall address-list add list=spamhaus-drop address=163.50.0.0/16 comment="SBL247800"
+/ip firewall address-list add list=spamhaus-drop address=163.61.188.0/23 comment="SBL697980"
+/ip firewall address-list add list=spamhaus-drop address=163.61.216.0/24 comment="SBL698607"
+/ip firewall address-list add list=spamhaus-drop address=163.198.0.0/16 comment="SBL458207"
+/ip firewall address-list add list=spamhaus-drop address=163.250.0.0/16 comment="SBL287443"
+/ip firewall address-list add list=spamhaus-drop address=163.254.0.0/16 comment="SBL242814"
+/ip firewall address-list add list=spamhaus-drop address=164.6.0.0/16 comment="SBL268270"
+/ip firewall address-list add list=spamhaus-drop address=164.79.0.0/16 comment="SBL287439"
+/ip firewall address-list add list=spamhaus-drop address=164.88.0.0/16 comment="SBL458132"
+/ip firewall address-list add list=spamhaus-drop address=164.155.0.0/16 comment="SBL457563"
+/ip firewall address-list add list=spamhaus-drop address=164.215.103.0/24 comment="SBL634681"
+/ip firewall address-list add list=spamhaus-drop address=165.3.0.0/16 comment="SBL457564"
+/ip firewall address-list add list=spamhaus-drop address=165.102.0.0/16 comment="SBL229889"
+/ip firewall address-list add list=spamhaus-drop address=167.31.0.0/16 comment="SBL697060"
+/ip firewall address-list add list=spamhaus-drop address=167.74.0.0/18 comment="SBL178647"
+/ip firewall address-list add list=spamhaus-drop address=167.87.0.0/16 comment="SBL701163"
+/ip firewall address-list add list=spamhaus-drop address=167.148.201.0/24 comment="SBL700504"
+/ip firewall address-list add list=spamhaus-drop address=167.158.0.0/16 comment="SBL325621"
+/ip firewall address-list add list=spamhaus-drop address=167.185.0.0/16 comment="SBL293152"
+/ip firewall address-list add list=spamhaus-drop address=167.224.48.0/21 comment="SBL502895"
+/ip firewall address-list add list=spamhaus-drop address=167.249.200.0/22 comment="SBL286077"
+/ip firewall address-list add list=spamhaus-drop address=167.253.48.0/22 comment="SBL699892"
+/ip firewall address-list add list=spamhaus-drop address=168.0.212.0/22 comment="SBL286078"
+/ip firewall address-list add list=spamhaus-drop address=168.64.0.0/16 comment="SBL287441"
+/ip firewall address-list add list=spamhaus-drop address=168.80.0.0/15 comment="SBL458208"
+/ip firewall address-list add list=spamhaus-drop address=168.151.4.0/23 comment="SBL430375"
+/ip firewall address-list add list=spamhaus-drop address=168.151.21.0/24 comment="SBL536567"
+/ip firewall address-list add list=spamhaus-drop address=168.151.32.0/21 comment="SBL477397"
+/ip firewall address-list add list=spamhaus-drop address=168.151.44.0/22 comment="SBL477399"
+/ip firewall address-list add list=spamhaus-drop address=168.151.48.0/22 comment="SBL477401"
+/ip firewall address-list add list=spamhaus-drop address=168.151.52.0/23 comment="SBL477400"
+/ip firewall address-list add list=spamhaus-drop address=168.151.56.0/21 comment="SBL477405"
+/ip firewall address-list add list=spamhaus-drop address=168.151.64.0/22 comment="SBL477404"
+/ip firewall address-list add list=spamhaus-drop address=168.151.68.0/23 comment="SBL477403"
+/ip firewall address-list add list=spamhaus-drop address=168.151.72.0/21 comment="SBL477406"
+/ip firewall address-list add list=spamhaus-drop address=168.151.80.0/20 comment="SBL477408"
+/ip firewall address-list add list=spamhaus-drop address=168.151.96.0/19 comment="SBL477409"
+/ip firewall address-list add list=spamhaus-drop address=168.151.128.0/20 comment="SBL477407"
+/ip firewall address-list add list=spamhaus-drop address=168.151.145.0/24 comment="SBL477412"
+/ip firewall address-list add list=spamhaus-drop address=168.151.146.0/23 comment="SBL477413"
+/ip firewall address-list add list=spamhaus-drop address=168.151.148.0/22 comment="SBL477410"
+/ip firewall address-list add list=spamhaus-drop address=168.151.152.0/22 comment="SBL477411"
+/ip firewall address-list add list=spamhaus-drop address=168.151.157.0/24 comment="SBL477416"
+/ip firewall address-list add list=spamhaus-drop address=168.151.158.0/23 comment="SBL477415"
+/ip firewall address-list add list=spamhaus-drop address=168.151.160.0/20 comment="SBL477417"
+/ip firewall address-list add list=spamhaus-drop address=168.151.184.0/22 comment="SBL477414"
+/ip firewall address-list add list=spamhaus-drop address=168.151.192.0/20 comment="SBL477388"
+/ip firewall address-list add list=spamhaus-drop address=168.151.208.0/21 comment="SBL477389"
+/ip firewall address-list add list=spamhaus-drop address=168.151.216.0/22 comment="SBL477390"
+/ip firewall address-list add list=spamhaus-drop address=168.151.220.0/23 comment="SBL477391"
+/ip firewall address-list add list=spamhaus-drop address=168.151.224.0/22 comment="SBL536565"
+/ip firewall address-list add list=spamhaus-drop address=168.151.228.0/23 comment="SBL536566"
+/ip firewall address-list add list=spamhaus-drop address=168.151.248.0/22 comment="SBL477393"
+/ip firewall address-list add list=spamhaus-drop address=168.151.252.0/23 comment="SBL536575"
+/ip firewall address-list add list=spamhaus-drop address=168.181.52.0/22 comment="SBL291135"
+/ip firewall address-list add list=spamhaus-drop address=168.195.76.0/22 comment="SBL379851"
+/ip firewall address-list add list=spamhaus-drop address=168.196.236.0/22 comment="SBL405273"
+/ip firewall address-list add list=spamhaus-drop address=168.196.240.0/22 comment="SBL424251"
+/ip firewall address-list add list=spamhaus-drop address=168.198.0.0/16 comment="SBL458174"
+/ip firewall address-list add list=spamhaus-drop address=168.206.0.0/16 comment="SBL458172"
+/ip firewall address-list add list=spamhaus-drop address=168.227.140.0/22 comment="SBL396809"
+/ip firewall address-list add list=spamhaus-drop address=169.40.60.0/22 comment="SBL700954"
+/ip firewall address-list add list=spamhaus-drop address=169.129.0.0/16 comment="SBL530031"
+/ip firewall address-list add list=spamhaus-drop address=169.136.224.0/19 comment="SBL530361"
+/ip firewall address-list add list=spamhaus-drop address=170.67.0.0/16 comment="SBL8148"
+/ip firewall address-list add list=spamhaus-drop address=170.83.232.0/22 comment="SBL396810"
+/ip firewall address-list add list=spamhaus-drop address=170.113.0.0/16 comment="SBL102573"
+/ip firewall address-list add list=spamhaus-drop address=170.130.10.0/23 comment="SBL696238"
+/ip firewall address-list add list=spamhaus-drop address=170.130.43.0/24 comment="SBL690003"
+/ip firewall address-list add list=spamhaus-drop address=170.179.0.0/16 comment="SBL221379"
+/ip firewall address-list add list=spamhaus-drop address=170.247.220.0/22 comment="SBL379853"
+/ip firewall address-list add list=spamhaus-drop address=171.26.0.0/16 comment="SBL268364"
+/ip firewall address-list add list=spamhaus-drop address=172.94.0.0/17 comment="SBL688689"
+/ip firewall address-list add list=spamhaus-drop address=172.94.9.0/24 comment="SBL692903"
+/ip firewall address-list add list=spamhaus-drop address=172.111.128.0/17 comment="SBL688605"
+/ip firewall address-list add list=spamhaus-drop address=172.111.246.0/24 comment="SBL700859"
+/ip firewall address-list add list=spamhaus-drop address=172.247.38.0/24 comment="SBL608973"
+/ip firewall address-list add list=spamhaus-drop address=173.44.0.0/19 comment="SBL682084"
+/ip firewall address-list add list=spamhaus-drop address=173.239.214.0/24 comment="SBL700625"
+/ip firewall address-list add list=spamhaus-drop address=173.239.224.0/24 comment="SBL699478"
+/ip firewall address-list add list=spamhaus-drop address=173.244.55.0/24 comment="SBL694455"
+/ip firewall address-list add list=spamhaus-drop address=175.103.64.0/18 comment="SBL221380"
+/ip firewall address-list add list=spamhaus-drop address=176.65.132.0/24 comment="SBL686258"
+/ip firewall address-list add list=spamhaus-drop address=176.65.134.0/24 comment="SBL689704"
+/ip firewall address-list add list=spamhaus-drop address=176.65.139.0/24 comment="SBL692426"
+/ip firewall address-list add list=spamhaus-drop address=176.65.144.0/24 comment="SBL701006"
+/ip firewall address-list add list=spamhaus-drop address=176.65.148.0/22 comment="SBL679272"
+/ip firewall address-list add list=spamhaus-drop address=176.65.149.0/24 comment="SBL676058"
+/ip firewall address-list add list=spamhaus-drop address=176.98.187.0/24 comment="SBL689997"
+/ip firewall address-list add list=spamhaus-drop address=176.120.22.0/24 comment="SBL692137"
+/ip firewall address-list add list=spamhaus-drop address=176.126.192.0/23 comment="SBL493684"
+/ip firewall address-list add list=spamhaus-drop address=176.126.194.0/24 comment="SBL493685"
+/ip firewall address-list add list=spamhaus-drop address=176.223.116.0/23 comment="SBL493686"
+/ip firewall address-list add list=spamhaus-drop address=176.223.118.0/24 comment="SBL493687"
+/ip firewall address-list add list=spamhaus-drop address=176.223.188.0/24 comment="SBL700881"
+/ip firewall address-list add list=spamhaus-drop address=177.234.136.0/21 comment="SBL291134"
+/ip firewall address-list add list=spamhaus-drop address=178.16.52.0/22 comment="SBL683901"
+/ip firewall address-list add list=spamhaus-drop address=178.20.210.0/24 comment="SBL697977"
+/ip firewall address-list add list=spamhaus-drop address=179.43.175.0/24 comment="SBL628730"
+/ip firewall address-list add list=spamhaus-drop address=180.178.180.0/24 comment="SBL700636"
+/ip firewall address-list add list=spamhaus-drop address=180.178.191.0/24 comment="SBL700965"
+/ip firewall address-list add list=spamhaus-drop address=180.178.192.0/18 comment="SBL240529"
+/ip firewall address-list add list=spamhaus-drop address=180.222.32.0/19 comment="SBL132914"
+/ip firewall address-list add list=spamhaus-drop address=180.235.124.0/22 comment="SBL304782"
+/ip firewall address-list add list=spamhaus-drop address=181.177.64.0/18 comment="SBL214239"
+/ip firewall address-list add list=spamhaus-drop address=181.214.147.0/24 comment="SBL693543"
+/ip firewall address-list add list=spamhaus-drop address=181.232.172.0/23 comment="SBL691431"
+/ip firewall address-list add list=spamhaus-drop address=182.237.0.0/22 comment="SBL692456"
+/ip firewall address-list add list=spamhaus-drop address=185.7.214.0/24 comment="SBL638393"
+/ip firewall address-list add list=spamhaus-drop address=185.7.215.0/24 comment="SBL618817"
+/ip firewall address-list add list=spamhaus-drop address=185.11.61.0/24 comment="SBL690074"
+/ip firewall address-list add list=spamhaus-drop address=185.14.192.0/24 comment="SBL394686"
+/ip firewall address-list add list=spamhaus-drop address=185.19.40.0/24 comment="SBL694572"
+/ip firewall address-list add list=spamhaus-drop address=185.30.160.0/23 comment="SBL677547"
+/ip firewall address-list add list=spamhaus-drop address=185.30.168.0/22 comment="SBL448551"
+/ip firewall address-list add list=spamhaus-drop address=185.34.147.0/24 comment="SBL699733"
+/ip firewall address-list add list=spamhaus-drop address=185.36.80.0/24 comment="SBL619176"
+/ip firewall address-list add list=spamhaus-drop address=185.36.81.0/24 comment="SBL641912"
+/ip firewall address-list add list=spamhaus-drop address=185.36.82.0/23 comment="SBL619177"
+/ip firewall address-list add list=spamhaus-drop address=185.37.195.0/24 comment="SBL682242"
+/ip firewall address-list add list=spamhaus-drop address=185.42.164.0/24 comment="SBL679454"
+/ip firewall address-list add list=spamhaus-drop address=185.56.83.0/24 comment="SBL594400"
+/ip firewall address-list add list=spamhaus-drop address=185.64.23.0/24 comment="SBL492825"
+/ip firewall address-list add list=spamhaus-drop address=185.66.220.0/22 comment="SBL701228"
+/ip firewall address-list add list=spamhaus-drop address=185.68.152.0/22 comment="SBL687109"
+/ip firewall address-list add list=spamhaus-drop address=185.81.68.0/24 comment="SBL690075"
+/ip firewall address-list add list=spamhaus-drop address=185.93.89.0/24 comment="SBL678921"
+/ip firewall address-list add list=spamhaus-drop address=185.100.120.0/22 comment="SBL698132"
+/ip firewall address-list add list=spamhaus-drop address=185.110.0.0/22 comment="SBL461185"
+/ip firewall address-list add list=spamhaus-drop address=185.116.172.0/23 comment="SBL310726"
+/ip firewall address-list add list=spamhaus-drop address=185.116.175.0/24 comment="SBL310727"
+/ip firewall address-list add list=spamhaus-drop address=185.120.8.0/22 comment="SBL493891"
+/ip firewall address-list add list=spamhaus-drop address=185.121.188.0/22 comment="SBL701225"
+/ip firewall address-list add list=spamhaus-drop address=185.122.128.0/22 comment="SBL310728"
+/ip firewall address-list add list=spamhaus-drop address=185.127.44.0/22 comment="SBL461184"
+/ip firewall address-list add list=spamhaus-drop address=185.127.56.0/22 comment="SBL310729"
+/ip firewall address-list add list=spamhaus-drop address=185.127.68.0/22 comment="SBL300243"
+/ip firewall address-list add list=spamhaus-drop address=185.127.76.0/22 comment="SBL300242"
+/ip firewall address-list add list=spamhaus-drop address=185.129.8.0/22 comment="SBL310730"
+/ip firewall address-list add list=spamhaus-drop address=185.129.208.0/22 comment="SBL448437"
+/ip firewall address-list add list=spamhaus-drop address=185.130.36.0/22 comment="SBL310731"
+/ip firewall address-list add list=spamhaus-drop address=185.132.8.0/22 comment="SBL461193"
+/ip firewall address-list add list=spamhaus-drop address=185.132.53.0/24 comment="SBL692133"
+/ip firewall address-list add list=spamhaus-drop address=185.134.48.0/22 comment="SBL300238"
+/ip firewall address-list add list=spamhaus-drop address=185.137.98.0/24 comment="SBL627582"
+/ip firewall address-list add list=spamhaus-drop address=185.139.96.0/22 comment="SBL701226"
+/ip firewall address-list add list=spamhaus-drop address=185.144.180.0/22 comment="SBL463001"
+/ip firewall address-list add list=spamhaus-drop address=185.148.240.0/22 comment="SBL688519"
+/ip firewall address-list add list=spamhaus-drop address=185.152.192.0/22 comment="SBL701227"
+/ip firewall address-list add list=spamhaus-drop address=185.161.148.0/22 comment="SBL463010"
+/ip firewall address-list add list=spamhaus-drop address=185.165.78.0/24 comment="SBL700856"
+/ip firewall address-list add list=spamhaus-drop address=185.166.92.0/24 comment="SBL697030"
+/ip firewall address-list add list=spamhaus-drop address=185.169.4.0/24 comment="SBL642216"
+/ip firewall address-list add list=spamhaus-drop address=185.189.73.0/24 comment="SBL618811"
+/ip firewall address-list add list=spamhaus-drop address=185.192.36.0/22 comment="SBL412029"
+/ip firewall address-list add list=spamhaus-drop address=185.192.100.0/23 comment="SBL693218"
+/ip firewall address-list add list=spamhaus-drop address=185.192.103.0/24 comment="SBL700275"
+/ip firewall address-list add list=spamhaus-drop address=185.197.182.0/24 comment="SBL700882"
+/ip firewall address-list add list=spamhaus-drop address=185.212.240.0/22 comment="SBL635928"
+/ip firewall address-list add list=spamhaus-drop address=185.215.132.0/22 comment="SBL448554"
+/ip firewall address-list add list=spamhaus-drop address=185.215.247.0/24 comment="SBL680980"
+/ip firewall address-list add list=spamhaus-drop address=185.218.16.0/24 comment="SBL696770"
+/ip firewall address-list add list=spamhaus-drop address=185.230.14.0/24 comment="SBL681783"
+/ip firewall address-list add list=spamhaus-drop address=185.232.45.0/24 comment="SBL618810"
+/ip firewall address-list add list=spamhaus-drop address=185.235.167.0/24 comment="SBL700883"
+/ip firewall address-list add list=spamhaus-drop address=185.237.104.0/24 comment="SBL675590"
+/ip firewall address-list add list=spamhaus-drop address=185.238.176.0/22 comment="SBL463012"
+/ip firewall address-list add list=spamhaus-drop address=185.239.44.0/22 comment="SBL641968"
+/ip firewall address-list add list=spamhaus-drop address=185.239.84.0/22 comment="SBL690071"
+/ip firewall address-list add list=spamhaus-drop address=185.241.208.0/24 comment="SBL683002"
+/ip firewall address-list add list=spamhaus-drop address=185.241.211.0/24 comment="SBL696402"
+/ip firewall address-list add list=spamhaus-drop address=185.242.3.0/24 comment="SBL692424"
+/ip firewall address-list add list=spamhaus-drop address=185.243.96.0/24 comment="SBL691553"
+/ip firewall address-list add list=spamhaus-drop address=185.244.249.0/24 comment="SBL619773"
+/ip firewall address-list add list=spamhaus-drop address=185.245.62.0/23 comment="SBL699998"
+/ip firewall address-list add list=spamhaus-drop address=185.255.20.0/22 comment="SBL698770"
+/ip firewall address-list add list=spamhaus-drop address=185.255.192.0/22 comment="SBL424022"
+/ip firewall address-list add list=spamhaus-drop address=186.65.112.0/20 comment="SBL264087"
+/ip firewall address-list add list=spamhaus-drop address=186.179.0.0/18 comment="SBL264520"
+/ip firewall address-list add list=spamhaus-drop address=187.19.64.0/20 comment="SBL544023"
+/ip firewall address-list add list=spamhaus-drop address=188.124.50.0/24 comment="SBL693776"
+/ip firewall address-list add list=spamhaus-drop address=188.172.160.0/20 comment="SBL308891"
+/ip firewall address-list add list=spamhaus-drop address=188.208.48.0/22 comment="SBL461202"
+/ip firewall address-list add list=spamhaus-drop address=188.208.52.0/22 comment="SBL493690"
+/ip firewall address-list add list=spamhaus-drop address=188.213.23.0/24 comment="SBL493895"
+/ip firewall address-list add list=spamhaus-drop address=188.213.206.0/23 comment="SBL493695"
+/ip firewall address-list add list=spamhaus-drop address=188.213.214.0/23 comment="SBL493696"
+/ip firewall address-list add list=spamhaus-drop address=188.213.248.0/22 comment="SBL461203"
+/ip firewall address-list add list=spamhaus-drop address=188.213.252.0/22 comment="SBL461204"
+/ip firewall address-list add list=spamhaus-drop address=188.214.140.0/24 comment="SBL493896"
+/ip firewall address-list add list=spamhaus-drop address=188.214.155.0/24 comment="SBL493897"
+/ip firewall address-list add list=spamhaus-drop address=188.214.193.0/24 comment="SBL493898"
+/ip firewall address-list add list=spamhaus-drop address=188.215.72.0/23 comment="SBL699833"
+/ip firewall address-list add list=spamhaus-drop address=188.240.14.0/24 comment="SBL688281"
+/ip firewall address-list add list=spamhaus-drop address=188.241.177.0/24 comment="SBL655144"
+/ip firewall address-list add list=spamhaus-drop address=188.247.230.0/24 comment="SBL122292"
+/ip firewall address-list add list=spamhaus-drop address=190.168.128.0/18 comment="SBL543827"
+/ip firewall address-list add list=spamhaus-drop address=190.168.192.0/18 comment="SBL544039"
+/ip firewall address-list add list=spamhaus-drop address=190.185.108.0/22 comment="SBL424254"
+/ip firewall address-list add list=spamhaus-drop address=190.196.253.0/24 comment="SBL699954"
+/ip firewall address-list add list=spamhaus-drop address=191.101.31.0/24 comment="SBL692717"
+/ip firewall address-list add list=spamhaus-drop address=192.5.56.0/24 comment="SBL698157"
+/ip firewall address-list add list=spamhaus-drop address=192.5.103.0/24 comment="SBL212979"
+/ip firewall address-list add list=spamhaus-drop address=192.34.90.0/24 comment="SBL698156"
+/ip firewall address-list add list=spamhaus-drop address=192.35.52.0/23 comment="SBL636031"
+/ip firewall address-list add list=spamhaus-drop address=192.35.54.0/24 comment="SBL636032"
+/ip firewall address-list add list=spamhaus-drop address=192.40.29.0/24 comment="SBL210095"
+/ip firewall address-list add list=spamhaus-drop address=192.42.146.0/24 comment="SBL698134"
+/ip firewall address-list add list=spamhaus-drop address=192.54.110.0/24 comment="SBL221778"
+/ip firewall address-list add list=spamhaus-drop address=192.65.202.0/24 comment="SBL698158"
+/ip firewall address-list add list=spamhaus-drop address=192.73.17.0/24 comment="SBL698135"
+/ip firewall address-list add list=spamhaus-drop address=192.80.44.0/24 comment="SBL676712"
+/ip firewall address-list add list=spamhaus-drop address=192.88.104.0/24 comment="SBL649953"
+/ip firewall address-list add list=spamhaus-drop address=192.88.117.0/24 comment="SBL649971"
+/ip firewall address-list add list=spamhaus-drop address=192.88.118.0/24 comment="SBL648563"
+/ip firewall address-list add list=spamhaus-drop address=192.88.120.0/24 comment="SBL649955"
+/ip firewall address-list add list=spamhaus-drop address=192.88.122.0/24 comment="SBL649956"
+/ip firewall address-list add list=spamhaus-drop address=192.88.128.0/24 comment="SBL648564"
+/ip firewall address-list add list=spamhaus-drop address=192.88.129.0/24 comment="SBL649957"
+/ip firewall address-list add list=spamhaus-drop address=192.88.130.0/24 comment="SBL649958"
+/ip firewall address-list add list=spamhaus-drop address=192.88.131.0/24 comment="SBL649959"
+/ip firewall address-list add list=spamhaus-drop address=192.88.133.0/24 comment="SBL649960"
+/ip firewall address-list add list=spamhaus-drop address=192.94.211.0/24 comment="SBL682308"
+/ip firewall address-list add list=spamhaus-drop address=192.94.240.0/24 comment="SBL675008"
+/ip firewall address-list add list=spamhaus-drop address=192.96.87.0/24 comment="SBL650001"
+/ip firewall address-list add list=spamhaus-drop address=192.96.146.0/24 comment="SBL461490"
+/ip firewall address-list add list=spamhaus-drop address=192.100.88.0/24 comment="SBL96642"
+/ip firewall address-list add list=spamhaus-drop address=192.101.44.0/24 comment="SBL210168"
+/ip firewall address-list add list=spamhaus-drop address=192.101.181.0/24 comment="SBL210187"
+/ip firewall address-list add list=spamhaus-drop address=192.101.187.0/24 comment="SBL96646"
+/ip firewall address-list add list=spamhaus-drop address=192.101.208.0/20 comment="SBL521793"
+/ip firewall address-list add list=spamhaus-drop address=192.101.224.0/20 comment="SBL521792"
+/ip firewall address-list add list=spamhaus-drop address=192.101.240.0/21 comment="SBL97209"
+/ip firewall address-list add list=spamhaus-drop address=192.101.248.0/23 comment="SBL97208"
+/ip firewall address-list add list=spamhaus-drop address=192.104.73.0/24 comment="SBL700026"
+/ip firewall address-list add list=spamhaus-drop address=192.108.0.0/24 comment="SBL700020"
+/ip firewall address-list add list=spamhaus-drop address=192.109.138.0/24 comment="SBL682631"
+/ip firewall address-list add list=spamhaus-drop address=192.109.200.0/24 comment="SBL692428"
+/ip firewall address-list add list=spamhaus-drop address=192.111.228.0/24 comment="SBL676713"
+/ip firewall address-list add list=spamhaus-drop address=192.119.167.0/24 comment="SBL683468"
+/ip firewall address-list add list=spamhaus-drop address=192.119.173.0/24 comment="SBL683469"
+/ip firewall address-list add list=spamhaus-drop address=192.124.123.0/24 comment="SBL693940"
+/ip firewall address-list add list=spamhaus-drop address=192.132.100.0/24 comment="SBL613557"
+/ip firewall address-list add list=spamhaus-drop address=192.133.3.0/24 comment="SBL221771"
+/ip firewall address-list add list=spamhaus-drop address=192.139.74.0/24 comment="SBL676714"
+/ip firewall address-list add list=spamhaus-drop address=192.147.254.0/24 comment="SBL676715"
+/ip firewall address-list add list=spamhaus-drop address=192.150.239.0/24 comment="SBL676716"
+/ip firewall address-list add list=spamhaus-drop address=192.152.194.0/24 comment="SBL221768"
+/ip firewall address-list add list=spamhaus-drop address=192.153.55.0/24 comment="SBL676717"
+/ip firewall address-list add list=spamhaus-drop address=192.154.11.0/24 comment="SBL226063"
+/ip firewall address-list add list=spamhaus-drop address=192.159.99.0/24 comment="SBL682997"
+/ip firewall address-list add list=spamhaus-drop address=192.160.44.0/24 comment="SBL9493"
+/ip firewall address-list add list=spamhaus-drop address=192.162.199.0/24 comment="SBL694563"
+/ip firewall address-list add list=spamhaus-drop address=192.190.97.0/24 comment="SBL223556"
+/ip firewall address-list add list=spamhaus-drop address=192.195.150.0/24 comment="SBL223555"
+/ip firewall address-list add list=spamhaus-drop address=192.195.187.0/24 comment="SBL676719"
+/ip firewall address-list add list=spamhaus-drop address=192.203.188.0/24 comment="SBL676720"
+/ip firewall address-list add list=spamhaus-drop address=192.203.252.0/24 comment="SBL223554"
+/ip firewall address-list add list=spamhaus-drop address=192.206.114.0/24 comment="SBL226064"
+/ip firewall address-list add list=spamhaus-drop address=192.207.169.0/24 comment="SBL698154"
+/ip firewall address-list add list=spamhaus-drop address=192.226.16.0/20 comment="SBL245072"
+/ip firewall address-list add list=spamhaus-drop address=192.229.32.0/19 comment="SBL106075"
+/ip firewall address-list add list=spamhaus-drop address=192.231.66.0/24 comment="SBL221765"
+/ip firewall address-list add list=spamhaus-drop address=192.231.100.0/24 comment="SBL521574"
+/ip firewall address-list add list=spamhaus-drop address=192.231.165.0/24 comment="SBL698155"
+/ip firewall address-list add list=spamhaus-drop address=192.234.55.0/24 comment="SBL698133"
+/ip firewall address-list add list=spamhaus-drop address=192.234.156.0/24 comment="SBL521493"
+/ip firewall address-list add list=spamhaus-drop address=192.234.189.0/24 comment="SBL221779"
+/ip firewall address-list add list=spamhaus-drop address=192.234.220.0/24 comment="SBL693938"
+/ip firewall address-list add list=spamhaus-drop address=192.245.101.0/24 comment="SBL210097"
+/ip firewall address-list add list=spamhaus-drop address=192.245.188.0/24 comment="SBL521494"
+/ip firewall address-list add list=spamhaus-drop address=192.251.231.0/24 comment="SBL419281"
+/ip firewall address-list add list=spamhaus-drop address=192.252.16.0/20 comment="SBL502925"
+/ip firewall address-list add list=spamhaus-drop address=192.252.176.0/20 comment="SBL655316"
+/ip firewall address-list add list=spamhaus-drop address=192.253.240.0/20 comment="SBL688701"
+/ip firewall address-list add list=spamhaus-drop address=192.253.248.0/24 comment="SBL692904"
+/ip firewall address-list add list=spamhaus-drop address=192.253.254.0/24 comment="SBL700860"
+/ip firewall address-list add list=spamhaus-drop address=193.3.164.0/24 comment="SBL618824"
+/ip firewall address-list add list=spamhaus-drop address=193.24.123.0/24 comment="SBL676666"
+/ip firewall address-list add list=spamhaus-drop address=193.26.115.0/24 comment="SBL687501"
+/ip firewall address-list add list=spamhaus-drop address=193.30.144.0/20 comment="SBL618910"
+/ip firewall address-list add list=spamhaus-drop address=193.30.241.0/24 comment="SBL694568"
+/ip firewall address-list add list=spamhaus-drop address=193.32.66.0/23 comment="SBL493700"
+/ip firewall address-list add list=spamhaus-drop address=193.32.162.0/24 comment="SBL636059"
+/ip firewall address-list add list=spamhaus-drop address=193.46.255.0/24 comment="SBL682862"
+/ip firewall address-list add list=spamhaus-drop address=193.139.0.0/16 comment="SBL268277"
+/ip firewall address-list add list=spamhaus-drop address=193.142.146.0/23 comment="SBL648581"
+/ip firewall address-list add list=spamhaus-drop address=193.143.1.0/24 comment="SBL634458"
+/ip firewall address-list add list=spamhaus-drop address=193.178.158.0/24 comment="SBL699557"
+/ip firewall address-list add list=spamhaus-drop address=193.202.82.0/23 comment="SBL687479"
+/ip firewall address-list add list=spamhaus-drop address=193.226.76.0/24 comment="SBL690001"
+/ip firewall address-list add list=spamhaus-drop address=193.233.200.0/24 comment="SBL619587"
+/ip firewall address-list add list=spamhaus-drop address=193.233.248.0/22 comment="SBL686883"
+/ip firewall address-list add list=spamhaus-drop address=193.233.255.0/24 comment="SBL625301"
+/ip firewall address-list add list=spamhaus-drop address=193.239.154.0/23 comment="SBL520298"
+/ip firewall address-list add list=spamhaus-drop address=193.242.153.0/24 comment="SBL689988"
+/ip firewall address-list add list=spamhaus-drop address=193.243.0.0/17 comment="SBL241018"
+/ip firewall address-list add list=spamhaus-drop address=194.0.234.0/24 comment="SBL654211"
+/ip firewall address-list add list=spamhaus-drop address=194.11.246.0/24 comment="SBL671713"
+/ip firewall address-list add list=spamhaus-drop address=194.26.29.0/24 comment="SBL689989"
+/ip firewall address-list add list=spamhaus-drop address=194.26.69.0/24 comment="SBL689990"
+/ip firewall address-list add list=spamhaus-drop address=194.26.192.0/24 comment="SBL687515"
+/ip firewall address-list add list=spamhaus-drop address=194.38.20.0/22 comment="SBL691383"
+/ip firewall address-list add list=spamhaus-drop address=194.38.21.0/24 comment="SBL690096"
+/ip firewall address-list add list=spamhaus-drop address=194.38.22.0/24 comment="SBL691355"
+/ip firewall address-list add list=spamhaus-drop address=194.41.60.0/23 comment="SBL493702"
+/ip firewall address-list add list=spamhaus-drop address=194.62.244.0/22 comment="SBL682240"
+/ip firewall address-list add list=spamhaus-drop address=194.85.250.0/24 comment="SBL689982"
+/ip firewall address-list add list=spamhaus-drop address=194.102.227.0/24 comment="SBL690000"
+/ip firewall address-list add list=spamhaus-drop address=194.116.236.0/24 comment="SBL701048"
+/ip firewall address-list add list=spamhaus-drop address=194.180.64.0/20 comment="SBL679673"
+/ip firewall address-list add list=spamhaus-drop address=195.24.237.0/24 comment="SBL694574"
+/ip firewall address-list add list=spamhaus-drop address=195.96.32.0/19 comment="SBL679674"
+/ip firewall address-list add list=spamhaus-drop address=195.133.16.0/24 comment="SBL689981"
+/ip firewall address-list add list=spamhaus-drop address=195.162.249.0/24 comment="SBL700955"
+/ip firewall address-list add list=spamhaus-drop address=195.162.250.0/23 comment="SBL700956"
+/ip firewall address-list add list=spamhaus-drop address=195.162.252.0/24 comment="SBL700957"
+/ip firewall address-list add list=spamhaus-drop address=195.177.92.0/24 comment="SBL672494"
+/ip firewall address-list add list=spamhaus-drop address=195.178.110.0/24 comment="SBL677468"
+/ip firewall address-list add list=spamhaus-drop address=195.178.148.0/23 comment="SBL688920"
+/ip firewall address-list add list=spamhaus-drop address=195.181.224.0/20 comment="SBL594334"
+/ip firewall address-list add list=spamhaus-drop address=196.10.61.0/24 comment="SBL530026"
+/ip firewall address-list add list=spamhaus-drop address=196.10.62.0/23 comment="SBL530030"
+/ip firewall address-list add list=spamhaus-drop address=196.10.64.0/19 comment="SBL458171"
+/ip firewall address-list add list=spamhaus-drop address=196.15.64.0/18 comment="SBL458198"
+/ip firewall address-list add list=spamhaus-drop address=196.16.0.0/14 comment="SBL364590"
+/ip firewall address-list add list=spamhaus-drop address=196.49.11.0/24 comment="SBL675329"
+/ip firewall address-list add list=spamhaus-drop address=196.216.1.0/24 comment="SBL698159"
+/ip firewall address-list add list=spamhaus-drop address=196.223.43.0/24 comment="SBL675328"
+/ip firewall address-list add list=spamhaus-drop address=196.251.64.0/18 comment="SBL678968"
+/ip firewall address-list add list=spamhaus-drop address=196.251.65.0/24 comment="SBL700367"
+/ip firewall address-list add list=spamhaus-drop address=196.251.66.0/23 comment="SBL675237"
+/ip firewall address-list add list=spamhaus-drop address=196.251.69.0/24 comment="SBL675241"
+/ip firewall address-list add list=spamhaus-drop address=196.251.80.0/23 comment="SBL675244"
+/ip firewall address-list add list=spamhaus-drop address=196.251.85.0/24 comment="SBL675254"
+/ip firewall address-list add list=spamhaus-drop address=196.251.92.0/22 comment="SBL675251"
+/ip firewall address-list add list=spamhaus-drop address=196.251.92.0/24 comment="SBL699923"
+/ip firewall address-list add list=spamhaus-drop address=196.251.96.0/24 comment="SBL675252"
+/ip firewall address-list add list=spamhaus-drop address=196.251.98.0/23 comment="SBL675253"
+/ip firewall address-list add list=spamhaus-drop address=196.251.100.0/24 comment="SBL699724"
+/ip firewall address-list add list=spamhaus-drop address=196.251.102.0/24 comment="SBL700258"
+/ip firewall address-list add list=spamhaus-drop address=196.251.107.0/24 comment="SBL689238"
+/ip firewall address-list add list=spamhaus-drop address=196.251.112.0/22 comment="SBL675238"
+/ip firewall address-list add list=spamhaus-drop address=196.251.116.0/23 comment="SBL675239"
+/ip firewall address-list add list=spamhaus-drop address=196.251.118.0/24 comment="SBL675240"
+/ip firewall address-list add list=spamhaus-drop address=196.251.121.0/24 comment="SBL699726"
+/ip firewall address-list add list=spamhaus-drop address=196.251.122.0/24 comment="SBL699622"
+/ip firewall address-list add list=spamhaus-drop address=197.11.156.0/24 comment="SBL696992"
+/ip firewall address-list add list=spamhaus-drop address=197.231.248.0/22 comment="SBL698608"
+/ip firewall address-list add list=spamhaus-drop address=197.234.221.0/24 comment="SBL430939"
+/ip firewall address-list add list=spamhaus-drop address=198.13.64.0/21 comment="SBL679727"
+/ip firewall address-list add list=spamhaus-drop address=198.13.72.0/23 comment="SBL679728"
+/ip firewall address-list add list=spamhaus-drop address=198.17.78.0/24 comment="SBL693937"
+/ip firewall address-list add list=spamhaus-drop address=198.17.197.0/24 comment="SBL676721"
+/ip firewall address-list add list=spamhaus-drop address=198.20.16.0/20 comment="SBL107773"
+/ip firewall address-list add list=spamhaus-drop address=198.37.0.0/22 comment="SBL624890"
+/ip firewall address-list add list=spamhaus-drop address=198.41.4.0/22 comment="SBL698164"
+/ip firewall address-list add list=spamhaus-drop address=198.45.32.0/20 comment="SBL110170"
+/ip firewall address-list add list=spamhaus-drop address=198.45.64.0/19 comment="SBL177843"
+/ip firewall address-list add list=spamhaus-drop address=198.46.0.0/21 comment="SBL693936"
+/ip firewall address-list add list=spamhaus-drop address=198.46.8.0/23 comment="SBL693935"
+/ip firewall address-list add list=spamhaus-drop address=198.51.77.0/24 comment="SBL685478"
+/ip firewall address-list add list=spamhaus-drop address=198.51.78.0/23 comment="SBL685479"
+/ip firewall address-list add list=spamhaus-drop address=198.51.80.0/23 comment="SBL685480"
+/ip firewall address-list add list=spamhaus-drop address=198.51.161.0/24 comment="SBL688014"
+/ip firewall address-list add list=spamhaus-drop address=198.54.232.0/24 comment="SBL458233"
+/ip firewall address-list add list=spamhaus-drop address=198.56.0.0/21 comment="SBL698138"
+/ip firewall address-list add list=spamhaus-drop address=198.56.64.0/18 comment="SBL178648"
+/ip firewall address-list add list=spamhaus-drop address=198.57.64.0/20 comment="SBL101250"
+/ip firewall address-list add list=spamhaus-drop address=198.62.0.0/21 comment="SBL698430"
+/ip firewall address-list add list=spamhaus-drop address=198.62.16.0/20 comment="SBL641798"
+/ip firewall address-list add list=spamhaus-drop address=198.62.70.0/24 comment="SBL210101"
+/ip firewall address-list add list=spamhaus-drop address=198.62.76.0/24 comment="SBL210161"
+/ip firewall address-list add list=spamhaus-drop address=198.62.119.0/24 comment="SBL698139"
+/ip firewall address-list add list=spamhaus-drop address=198.96.160.0/24 comment="SBL698140"
+/ip firewall address-list add list=spamhaus-drop address=198.96.224.0/20 comment="SBL110171"
+/ip firewall address-list add list=spamhaus-drop address=198.97.8.0/22 comment="SBL693934"
+/ip firewall address-list add list=spamhaus-drop address=198.97.12.0/24 comment="SBL693933"
+/ip firewall address-list add list=spamhaus-drop address=198.99.106.0/24 comment="SBL698141"
+/ip firewall address-list add list=spamhaus-drop address=198.99.178.0/24 comment="SBL698143"
+/ip firewall address-list add list=spamhaus-drop address=198.99.245.0/24 comment="SBL96862"
+/ip firewall address-list add list=spamhaus-drop address=198.102.222.0/24 comment="SBL221777"
+/ip firewall address-list add list=spamhaus-drop address=198.133.88.0/22 comment="SBL693932"
+/ip firewall address-list add list=spamhaus-drop address=198.133.120.0/24 comment="SBL522183"
+/ip firewall address-list add list=spamhaus-drop address=198.134.139.0/24 comment="SBL693931"
+/ip firewall address-list add list=spamhaus-drop address=198.135.205.0/24 comment="SBL700027"
+/ip firewall address-list add list=spamhaus-drop address=198.135.237.0/24 comment="SBL693930"
+/ip firewall address-list add list=spamhaus-drop address=198.136.189.0/24 comment="SBL700022"
+/ip firewall address-list add list=spamhaus-drop address=198.137.160.0/24 comment="SBL693929"
+/ip firewall address-list add list=spamhaus-drop address=198.140.157.0/24 comment="SBL676722"
+/ip firewall address-list add list=spamhaus-drop address=198.148.212.0/24 comment="SBL221776"
+/ip firewall address-list add list=spamhaus-drop address=198.151.16.0/20 comment="SBL244694"
+/ip firewall address-list add list=spamhaus-drop address=198.151.138.0/24 comment="SBL96863"
+/ip firewall address-list add list=spamhaus-drop address=198.151.152.0/22 comment="SBL23969"
+/ip firewall address-list add list=spamhaus-drop address=198.153.0.0/21 comment="SBL693928"
+/ip firewall address-list add list=spamhaus-drop address=198.153.32.0/20 comment="SBL503548"
+/ip firewall address-list add list=spamhaus-drop address=198.160.205.0/24 comment="SBL221774"
+/ip firewall address-list add list=spamhaus-drop address=198.160.212.0/22 comment="SBL698160"
+/ip firewall address-list add list=spamhaus-drop address=198.160.216.0/24 comment="SBL698161"
+/ip firewall address-list add list=spamhaus-drop address=198.160.231.0/24 comment="SBL331917"
+/ip firewall address-list add list=spamhaus-drop address=198.160.232.0/22 comment="SBL698910"
+/ip firewall address-list add list=spamhaus-drop address=198.160.236.0/24 comment="SBL698911"
+/ip firewall address-list add list=spamhaus-drop address=198.169.201.0/24 comment="SBL212980"
+/ip firewall address-list add list=spamhaus-drop address=198.177.175.0/24 comment="SBL210085"
+/ip firewall address-list add list=spamhaus-drop address=198.177.176.0/22 comment="SBL210086"
+/ip firewall address-list add list=spamhaus-drop address=198.177.180.0/24 comment="SBL210087"
+/ip firewall address-list add list=spamhaus-drop address=198.177.214.0/24 comment="SBL212981"
+/ip firewall address-list add list=spamhaus-drop address=198.177.216.0/24 comment="SBL676723"
+/ip firewall address-list add list=spamhaus-drop address=198.178.193.0/24 comment="SBL700028"
+/ip firewall address-list add list=spamhaus-drop address=198.179.22.0/24 comment="SBL217199"
+/ip firewall address-list add list=spamhaus-drop address=198.180.189.0/24 comment="SBL689235"
+/ip firewall address-list add list=spamhaus-drop address=198.180.196.0/24 comment="SBL698162"
+/ip firewall address-list add list=spamhaus-drop address=198.181.0.0/22 comment="SBL693927"
+/ip firewall address-list add list=spamhaus-drop address=198.182.246.0/24 comment="SBL693926"
+/ip firewall address-list add list=spamhaus-drop address=198.183.32.0/19 comment="SBL96708"
+/ip firewall address-list add list=spamhaus-drop address=198.183.238.0/24 comment="SBL689236"
+/ip firewall address-list add list=spamhaus-drop address=198.184.193.0/24 comment="SBL212982"
+/ip firewall address-list add list=spamhaus-drop address=198.186.25.0/24 comment="SBL23976"
+/ip firewall address-list add list=spamhaus-drop address=198.187.192.0/24 comment="SBL223552"
+/ip firewall address-list add list=spamhaus-drop address=198.187.207.0/24 comment="SBL676724"
+/ip firewall address-list add list=spamhaus-drop address=198.187.208.0/23 comment="SBL676725"
+/ip firewall address-list add list=spamhaus-drop address=198.187.210.0/24 comment="SBL676726"
+/ip firewall address-list add list=spamhaus-drop address=198.190.173.0/24 comment="SBL212764"
+/ip firewall address-list add list=spamhaus-drop address=198.193.0.0/16 comment="SBL697049"
+/ip firewall address-list add list=spamhaus-drop address=198.195.0.0/16 comment="SBL697050"
+/ip firewall address-list add list=spamhaus-drop address=198.195.238.0/23 comment="SBL697282"
+/ip firewall address-list add list=spamhaus-drop address=198.196.0.0/16 comment="SBL697053"
+/ip firewall address-list add list=spamhaus-drop address=198.198.0.0/16 comment="SBL679669"
+/ip firewall address-list add list=spamhaus-drop address=198.200.0.0/21 comment="SBL462737"
+/ip firewall address-list add list=spamhaus-drop address=198.200.8.0/23 comment="SBL462736"
+/ip firewall address-list add list=spamhaus-drop address=198.202.223.0/24 comment="SBL689237"
+/ip firewall address-list add list=spamhaus-drop address=198.202.237.0/24 comment="SBL217198"
+/ip firewall address-list add list=spamhaus-drop address=198.204.0.0/21 comment="SBL8179"
+/ip firewall address-list add list=spamhaus-drop address=198.206.140.0/24 comment="SBL301221"
+/ip firewall address-list add list=spamhaus-drop address=198.206.152.0/24 comment="SBL701041"
+/ip firewall address-list add list=spamhaus-drop address=198.212.132.0/24 comment="SBL223551"
+/ip firewall address-list add list=spamhaus-drop address=198.235.160.0/20 comment="SBL641799"
+/ip firewall address-list add list=spamhaus-drop address=198.240.64.0/18 comment="SBL264086"
+/ip firewall address-list add list=spamhaus-drop address=198.241.64.0/18 comment="SBL96706"
+/ip firewall address-list add list=spamhaus-drop address=198.244.32.0/21 comment="SBL676727"
+/ip firewall address-list add list=spamhaus-drop address=198.244.40.0/22 comment="SBL676728"
+/ip firewall address-list add list=spamhaus-drop address=198.244.44.0/23 comment="SBL676729"
+/ip firewall address-list add list=spamhaus-drop address=198.244.46.0/24 comment="SBL676730"
+/ip firewall address-list add list=spamhaus-drop address=198.246.162.0/24 comment="SBL462727"
+/ip firewall address-list add list=spamhaus-drop address=198.252.32.0/19 comment="SBL187517"
+/ip firewall address-list add list=spamhaus-drop address=198.252.174.0/24 comment="SBL676731"
+/ip firewall address-list add list=spamhaus-drop address=199.5.16.0/21 comment="SBL698146"
+/ip firewall address-list add list=spamhaus-drop address=199.5.24.0/23 comment="SBL698148"
+/ip firewall address-list add list=spamhaus-drop address=199.5.135.0/24 comment="SBL698145"
+/ip firewall address-list add list=spamhaus-drop address=199.5.152.0/23 comment="SBL96745"
+/ip firewall address-list add list=spamhaus-drop address=199.5.194.0/24 comment="SBL521558"
+/ip firewall address-list add list=spamhaus-drop address=199.5.229.0/24 comment="SBL221780"
+/ip firewall address-list add list=spamhaus-drop address=199.26.137.0/24 comment="SBL212765"
+/ip firewall address-list add list=spamhaus-drop address=199.26.207.0/24 comment="SBL221772"
+/ip firewall address-list add list=spamhaus-drop address=199.26.251.0/24 comment="SBL221782"
+/ip firewall address-list add list=spamhaus-drop address=199.33.146.0/24 comment="SBL521991"
+/ip firewall address-list add list=spamhaus-drop address=199.33.222.0/24 comment="SBL221781"
+/ip firewall address-list add list=spamhaus-drop address=199.34.128.0/18 comment="SBL96704"
+/ip firewall address-list add list=spamhaus-drop address=199.38.0.0/21 comment="SBL525955"
+/ip firewall address-list add list=spamhaus-drop address=199.38.252.0/22 comment="SBL693106"
+/ip firewall address-list add list=spamhaus-drop address=199.59.8.0/21 comment="SBL618473"
+/ip firewall address-list add list=spamhaus-drop address=199.67.8.0/21 comment="SBL693921"
+/ip firewall address-list add list=spamhaus-drop address=199.67.96.0/19 comment="SBL698130"
+/ip firewall address-list add list=spamhaus-drop address=199.71.192.0/20 comment="SBL147763"
+/ip firewall address-list add list=spamhaus-drop address=199.73.64.0/20 comment="SBL502551"
+/ip firewall address-list add list=spamhaus-drop address=199.84.16.0/20 comment="SBL503515"
+/ip firewall address-list add list=spamhaus-drop address=199.84.55.0/24 comment="SBL210094"
+/ip firewall address-list add list=spamhaus-drop address=199.84.56.0/22 comment="SBL210092"
+/ip firewall address-list add list=spamhaus-drop address=199.84.60.0/24 comment="SBL210093"
+/ip firewall address-list add list=spamhaus-drop address=199.84.64.0/19 comment="SBL96702"
+/ip firewall address-list add list=spamhaus-drop address=199.84.216.0/21 comment="SBL698149"
+/ip firewall address-list add list=spamhaus-drop address=199.84.224.0/21 comment="SBL698150"
+/ip firewall address-list add list=spamhaus-drop address=199.88.251.0/24 comment="SBL520065"
+/ip firewall address-list add list=spamhaus-drop address=199.89.16.0/20 comment="SBL156916"
+/ip firewall address-list add list=spamhaus-drop address=199.89.198.0/24 comment="SBL212766"
+/ip firewall address-list add list=spamhaus-drop address=199.103.64.0/22 comment="SBL647171"
+/ip firewall address-list add list=spamhaus-drop address=199.106.8.0/21 comment="SBL642241"
+/ip firewall address-list add list=spamhaus-drop address=199.107.96.0/22 comment="SBL635119"
+/ip firewall address-list add list=spamhaus-drop address=199.107.152.0/21 comment="SBL672877"
+/ip firewall address-list add list=spamhaus-drop address=199.108.212.0/22 comment="SBL624891"
+/ip firewall address-list add list=spamhaus-drop address=199.108.236.0/22 comment="SBL624892"
+/ip firewall address-list add list=spamhaus-drop address=199.120.12.0/22 comment="SBL698144"
+/ip firewall address-list add list=spamhaus-drop address=199.120.160.0/24 comment="SBL676732"
+/ip firewall address-list add list=spamhaus-drop address=199.120.163.0/24 comment="SBL6658"
+/ip firewall address-list add list=spamhaus-drop address=199.164.242.0/24 comment="SBL676735"
+/ip firewall address-list add list=spamhaus-drop address=199.165.32.0/19 comment="SBL97023"
+/ip firewall address-list add list=spamhaus-drop address=199.165.237.0/24 comment="SBL526140"
+/ip firewall address-list add list=spamhaus-drop address=199.165.238.0/24 comment="SBL526141"
+/ip firewall address-list add list=spamhaus-drop address=199.166.200.0/22 comment="SBL6026"
+/ip firewall address-list add list=spamhaus-drop address=199.166.214.0/23 comment="SBL521507"
+/ip firewall address-list add list=spamhaus-drop address=199.175.142.0/23 comment="SBL693919"
+/ip firewall address-list add list=spamhaus-drop address=199.175.144.0/21 comment="SBL693918"
+/ip firewall address-list add list=spamhaus-drop address=199.175.152.0/22 comment="SBL693920"
+/ip firewall address-list add list=spamhaus-drop address=199.175.156.0/24 comment="SBL693917"
+/ip firewall address-list add list=spamhaus-drop address=199.178.64.0/19 comment="SBL623099"
+/ip firewall address-list add list=spamhaus-drop address=199.178.144.0/20 comment="SBL635120"
+/ip firewall address-list add list=spamhaus-drop address=199.178.160.0/21 comment="SBL642242"
+/ip firewall address-list add list=spamhaus-drop address=199.178.168.0/23 comment="SBL642243"
+/ip firewall address-list add list=spamhaus-drop address=199.180.8.0/22 comment="SBL693916"
+/ip firewall address-list add list=spamhaus-drop address=199.180.12.0/23 comment="SBL693914"
+/ip firewall address-list add list=spamhaus-drop address=199.180.14.0/24 comment="SBL693915"
+/ip firewall address-list add list=spamhaus-drop address=199.184.0.0/21 comment="SBL629517"
+/ip firewall address-list add list=spamhaus-drop address=199.184.8.0/22 comment="SBL629518"
+/ip firewall address-list add list=spamhaus-drop address=199.184.12.0/23 comment="SBL629519"
+/ip firewall address-list add list=spamhaus-drop address=199.184.82.0/24 comment="SBL210159"
+/ip firewall address-list add list=spamhaus-drop address=199.184.223.0/24 comment="SBL522828"
+/ip firewall address-list add list=spamhaus-drop address=199.184.248.0/24 comment="SBL700029"
+/ip firewall address-list add list=spamhaus-drop address=199.185.144.0/20 comment="SBL503521"
+/ip firewall address-list add list=spamhaus-drop address=199.186.26.0/23 comment="SBL673042"
+/ip firewall address-list add list=spamhaus-drop address=199.187.16.0/21 comment="SBL578949"
+/ip firewall address-list add list=spamhaus-drop address=199.187.24.0/22 comment="SBL578950"
+/ip firewall address-list add list=spamhaus-drop address=199.187.32.0/20 comment="SBL668423"
+/ip firewall address-list add list=spamhaus-drop address=199.187.48.0/21 comment="SBL668424"
+/ip firewall address-list add list=spamhaus-drop address=199.196.192.0/19 comment="SBL106606"
+/ip firewall address-list add list=spamhaus-drop address=199.198.160.0/20 comment="SBL96701"
+/ip firewall address-list add list=spamhaus-drop address=199.198.176.0/21 comment="SBL109341"
+/ip firewall address-list add list=spamhaus-drop address=199.198.184.0/23 comment="SBL109342"
+/ip firewall address-list add list=spamhaus-drop address=199.198.188.0/22 comment="SBL109343"
+/ip firewall address-list add list=spamhaus-drop address=199.201.238.0/24 comment="SBL676736"
+/ip firewall address-list add list=spamhaus-drop address=199.201.239.0/24 comment="SBL676737"
+/ip firewall address-list add list=spamhaus-drop address=199.223.0.0/20 comment="SBL180441"
+/ip firewall address-list add list=spamhaus-drop address=199.230.64.0/19 comment="SBL97024"
+/ip firewall address-list add list=spamhaus-drop address=199.231.8.0/21 comment="SBL533523"
+/ip firewall address-list add list=spamhaus-drop address=199.233.85.0/24 comment="SBL212984"
+/ip firewall address-list add list=spamhaus-drop address=199.233.96.0/24 comment="SBL210099"
+/ip firewall address-list add list=spamhaus-drop address=199.241.0.0/21 comment="SBL521778"
+/ip firewall address-list add list=spamhaus-drop address=199.245.138.0/24 comment="SBL9923"
+/ip firewall address-list add list=spamhaus-drop address=199.246.215.0/24 comment="SBL103499"
+/ip firewall address-list add list=spamhaus-drop address=199.248.32.0/20 comment="SBL693912"
+/ip firewall address-list add list=spamhaus-drop address=199.248.48.0/21 comment="SBL693910"
+/ip firewall address-list add list=spamhaus-drop address=199.248.56.0/22 comment="SBL693913"
+/ip firewall address-list add list=spamhaus-drop address=199.248.60.0/23 comment="SBL693911"
+/ip firewall address-list add list=spamhaus-drop address=199.249.64.0/19 comment="SBL179270"
+/ip firewall address-list add list=spamhaus-drop address=199.253.32.0/20 comment="SBL245070"
+/ip firewall address-list add list=spamhaus-drop address=199.253.48.0/21 comment="SBL245071"
+/ip firewall address-list add list=spamhaus-drop address=199.253.224.0/20 comment="SBL180442"
+/ip firewall address-list add list=spamhaus-drop address=199.254.32.0/20 comment="SBL156983"
+/ip firewall address-list add list=spamhaus-drop address=199.254.190.0/24 comment="SBL676738"
+/ip firewall address-list add list=spamhaus-drop address=200.0.60.0/23 comment="SBL291133"
+/ip firewall address-list add list=spamhaus-drop address=200.1.0.0/22 comment="SBL689627"
+/ip firewall address-list add list=spamhaus-drop address=200.1.4.0/23 comment="SBL689628"
+/ip firewall address-list add list=spamhaus-drop address=200.13.64.0/20 comment="SBL544031"
+/ip firewall address-list add list=spamhaus-drop address=200.22.0.0/16 comment="SBL84896"
+/ip firewall address-list add list=spamhaus-drop address=200.23.137.0/24 comment="SBL692906"
+/ip firewall address-list add list=spamhaus-drop address=200.23.165.0/24 comment="SBL691436"
+/ip firewall address-list add list=spamhaus-drop address=200.33.170.0/24 comment="SBL692907"
+/ip firewall address-list add list=spamhaus-drop address=200.33.187.0/24 comment="SBL693108"
+/ip firewall address-list add list=spamhaus-drop address=200.34.30.0/23 comment="SBL692908"
+/ip firewall address-list add list=spamhaus-drop address=200.34.135.0/24 comment="SBL692909"
+/ip firewall address-list add list=spamhaus-drop address=200.34.156.0/24 comment="SBL692910"
+/ip firewall address-list add list=spamhaus-drop address=200.71.124.0/22 comment="SBL237882"
+/ip firewall address-list add list=spamhaus-drop address=200.189.44.0/22 comment="SBL291132"
+/ip firewall address-list add list=spamhaus-drop address=201.148.168.0/22 comment="SBL247631"
+/ip firewall address-list add list=spamhaus-drop address=202.12.101.0/24 comment="SBL642244"
+/ip firewall address-list add list=spamhaus-drop address=202.27.100.0/22 comment="SBL271129"
+/ip firewall address-list add list=spamhaus-drop address=202.40.32.0/19 comment="SBL222855"
+/ip firewall address-list add list=spamhaus-drop address=202.40.64.0/18 comment="SBL221383"
+/ip firewall address-list add list=spamhaus-drop address=202.46.96.0/20 comment="SBL655235"
+/ip firewall address-list add list=spamhaus-drop address=202.52.38.0/24 comment="SBL213943"
+/ip firewall address-list add list=spamhaus-drop address=202.59.234.0/23 comment="SBL213944"
+/ip firewall address-list add list=spamhaus-drop address=202.61.128.0/18 comment="SBL669380"
+/ip firewall address-list add list=spamhaus-drop address=202.61.141.0/24 comment="SBL648580"
+/ip firewall address-list add list=spamhaus-drop address=202.69.136.0/21 comment="SBL695357"
+/ip firewall address-list add list=spamhaus-drop address=202.78.164.0/24 comment="SBL694379"
+/ip firewall address-list add list=spamhaus-drop address=202.79.173.0/24 comment="SBL613433"
+/ip firewall address-list add list=spamhaus-drop address=202.95.7.0/24 comment="SBL677364"
+/ip firewall address-list add list=spamhaus-drop address=202.95.8.0/21 comment="SBL664724"
+/ip firewall address-list add list=spamhaus-drop address=202.122.64.0/19 comment="SBL677425"
+/ip firewall address-list add list=spamhaus-drop address=202.131.208.0/20 comment="SBL641025"
+/ip firewall address-list add list=spamhaus-drop address=202.148.32.0/20 comment="SBL264045"
+/ip firewall address-list add list=spamhaus-drop address=202.152.192.0/20 comment="SBL641026"
+/ip firewall address-list add list=spamhaus-drop address=202.159.80.0/20 comment="SBL643375"
+/ip firewall address-list add list=spamhaus-drop address=202.168.80.0/22 comment="SBL689689"
+/ip firewall address-list add list=spamhaus-drop address=202.170.75.0/24 comment="SBL700534"
+/ip firewall address-list add list=spamhaus-drop address=202.183.0.0/19 comment="SBL221385"
+/ip firewall address-list add list=spamhaus-drop address=202.189.80.0/20 comment="SBL270956"
+/ip firewall address-list add list=spamhaus-drop address=203.9.0.0/19 comment="SBL221390"
+/ip firewall address-list add list=spamhaus-drop address=203.26.150.0/24 comment="SBL693520"
+/ip firewall address-list add list=spamhaus-drop address=203.91.73.0/24 comment="SBL654190"
+/ip firewall address-list add list=spamhaus-drop address=203.128.0.0/23 comment="SBL694815"
+/ip firewall address-list add list=spamhaus-drop address=203.132.96.0/19 comment="SBL682232"
+/ip firewall address-list add list=spamhaus-drop address=203.159.90.0/24 comment="SBL687516"
+/ip firewall address-list add list=spamhaus-drop address=203.160.52.0/22 comment="SBL677747"
+/ip firewall address-list add list=spamhaus-drop address=203.171.224.0/20 comment="SBL675010"
+/ip firewall address-list add list=spamhaus-drop address=203.188.171.0/24 comment="SBL696249"
+/ip firewall address-list add list=spamhaus-drop address=203.189.234.0/23 comment="SBL693100"
+/ip firewall address-list add list=spamhaus-drop address=203.191.64.0/18 comment="SBL258585"
+/ip firewall address-list add list=spamhaus-drop address=203.195.0.0/18 comment="SBL410856"
+/ip firewall address-list add list=spamhaus-drop address=203.202.232.0/24 comment="SBL701051"
+/ip firewall address-list add list=spamhaus-drop address=204.14.80.0/22 comment="SBL492818"
+/ip firewall address-list add list=spamhaus-drop address=204.19.38.0/23 comment="SBL210079"
+/ip firewall address-list add list=spamhaus-drop address=204.27.155.0/24 comment="SBL521496"
+/ip firewall address-list add list=spamhaus-drop address=204.27.202.0/24 comment="SBL693909"
+/ip firewall address-list add list=spamhaus-drop address=204.27.218.0/24 comment="SBL693908"
+/ip firewall address-list add list=spamhaus-drop address=204.29.212.0/24 comment="SBL676739"
+/ip firewall address-list add list=spamhaus-drop address=204.29.220.0/22 comment="SBL700023"
+/ip firewall address-list add list=spamhaus-drop address=204.29.224.0/24 comment="SBL700024"
+/ip firewall address-list add list=spamhaus-drop address=204.44.32.0/20 comment="SBL104258"
+/ip firewall address-list add list=spamhaus-drop address=204.44.208.0/20 comment="SBL503530"
+/ip firewall address-list add list=spamhaus-drop address=204.44.224.0/20 comment="SBL110044"
+/ip firewall address-list add list=spamhaus-drop address=204.52.184.0/24 comment="SBL521497"
+/ip firewall address-list add list=spamhaus-drop address=204.52.255.0/24 comment="SBL13483"
+/ip firewall address-list add list=spamhaus-drop address=204.56.16.0/20 comment="SBL693907"
+/ip firewall address-list add list=spamhaus-drop address=204.58.188.0/22 comment="SBL622861"
+/ip firewall address-list add list=spamhaus-drop address=204.61.96.0/19 comment="SBL532255"
+/ip firewall address-list add list=spamhaus-drop address=204.62.177.0/24 comment="SBL521498"
+/ip firewall address-list add list=spamhaus-drop address=204.63.64.0/18 comment="SBL533524"
+/ip firewall address-list add list=spamhaus-drop address=204.74.32.0/19 comment="SBL532252"
+/ip firewall address-list add list=spamhaus-drop address=204.75.147.0/24 comment="SBL223550"
+/ip firewall address-list add list=spamhaus-drop address=204.75.174.0/24 comment="SBL101322"
+/ip firewall address-list add list=spamhaus-drop address=204.75.228.0/24 comment="SBL210096"
+/ip firewall address-list add list=spamhaus-drop address=204.76.16.0/21 comment="SBL693905"
+/ip firewall address-list add list=spamhaus-drop address=204.76.24.0/22 comment="SBL693904"
+/ip firewall address-list add list=spamhaus-drop address=204.76.28.0/24 comment="SBL693906"
+/ip firewall address-list add list=spamhaus-drop address=204.76.203.0/24 comment="SBL673234"
+/ip firewall address-list add list=spamhaus-drop address=204.80.180.0/24 comment="SBL521781"
+/ip firewall address-list add list=spamhaus-drop address=204.80.198.0/24 comment="SBL217200"
+/ip firewall address-list add list=spamhaus-drop address=204.80.210.0/24 comment="SBL698170"
+/ip firewall address-list add list=spamhaus-drop address=204.86.16.0/20 comment="SBL181088"
+/ip firewall address-list add list=spamhaus-drop address=204.87.199.0/24 comment="SBL210160"
+/ip firewall address-list add list=spamhaus-drop address=204.87.234.0/24 comment="SBL521856"
+/ip firewall address-list add list=spamhaus-drop address=204.88.160.0/20 comment="SBL530315"
+/ip firewall address-list add list=spamhaus-drop address=204.89.202.0/24 comment="SBL613528"
+/ip firewall address-list add list=spamhaus-drop address=204.89.224.0/24 comment="SBL11667"
+/ip firewall address-list add list=spamhaus-drop address=204.91.96.0/20 comment="SBL623100"
+/ip firewall address-list add list=spamhaus-drop address=204.107.132.0/24 comment="SBL521499"
+/ip firewall address-list add list=spamhaus-drop address=204.107.208.0/24 comment="SBL96699"
+/ip firewall address-list add list=spamhaus-drop address=204.110.8.0/21 comment="SBL672878"
+/ip firewall address-list add list=spamhaus-drop address=204.110.144.0/20 comment="SBL530313"
+/ip firewall address-list add list=spamhaus-drop address=204.110.176.0/21 comment="SBL698165"
+/ip firewall address-list add list=spamhaus-drop address=204.110.184.0/23 comment="SBL698166"
+/ip firewall address-list add list=spamhaus-drop address=204.115.112.0/22 comment="SBL698167"
+/ip firewall address-list add list=spamhaus-drop address=204.115.116.0/24 comment="SBL698168"
+/ip firewall address-list add list=spamhaus-drop address=204.115.128.0/21 comment="SBL521782"
+/ip firewall address-list add list=spamhaus-drop address=204.126.32.0/20 comment="SBL530310"
+/ip firewall address-list add list=spamhaus-drop address=204.126.48.0/21 comment="SBL532262"
+/ip firewall address-list add list=spamhaus-drop address=204.126.56.0/22 comment="SBL532260"
+/ip firewall address-list add list=spamhaus-drop address=204.126.60.0/23 comment="SBL532261"
+/ip firewall address-list add list=spamhaus-drop address=204.126.244.0/23 comment="SBL96747"
+/ip firewall address-list add list=spamhaus-drop address=204.128.32.0/20 comment="SBL503533"
+/ip firewall address-list add list=spamhaus-drop address=204.128.151.0/24 comment="SBL212985"
+/ip firewall address-list add list=spamhaus-drop address=204.128.180.0/24 comment="SBL210100"
+/ip firewall address-list add list=spamhaus-drop address=204.130.16.0/20 comment="SBL301223"
+/ip firewall address-list add list=spamhaus-drop address=204.130.134.0/24 comment="SBL693903"
+/ip firewall address-list add list=spamhaus-drop address=204.130.195.0/24 comment="SBL521501"
+/ip firewall address-list add list=spamhaus-drop address=204.140.104.0/21 comment="SBL624894"
+/ip firewall address-list add list=spamhaus-drop address=204.140.112.0/21 comment="SBL624895"
+/ip firewall address-list add list=spamhaus-drop address=204.140.120.0/22 comment="SBL624896"
+/ip firewall address-list add list=spamhaus-drop address=204.146.240.0/20 comment="SBL623101"
+/ip firewall address-list add list=spamhaus-drop address=204.147.64.0/21 comment="SBL287254"
+/ip firewall address-list add list=spamhaus-drop address=204.147.96.0/20 comment="SBL503525"
+/ip firewall address-list add list=spamhaus-drop address=204.147.240.0/20 comment="SBL502924"
+/ip firewall address-list add list=spamhaus-drop address=204.153.116.0/22 comment="SBL693902"
+/ip firewall address-list add list=spamhaus-drop address=204.153.160.0/23 comment="SBL697970"
+/ip firewall address-list add list=spamhaus-drop address=204.153.196.0/22 comment="SBL693901"
+/ip firewall address-list add list=spamhaus-drop address=204.155.80.0/21 comment="SBL629586"
+/ip firewall address-list add list=spamhaus-drop address=204.155.88.0/22 comment="SBL629587"
+/ip firewall address-list add list=spamhaus-drop address=204.155.92.0/23 comment="SBL629588"
+/ip firewall address-list add list=spamhaus-drop address=204.155.94.0/24 comment="SBL629589"
+/ip firewall address-list add list=spamhaus-drop address=204.178.16.0/20 comment="SBL623892"
+/ip firewall address-list add list=spamhaus-drop address=204.179.64.0/20 comment="SBL635121"
+/ip firewall address-list add list=spamhaus-drop address=204.187.156.0/22 comment="SBL697972"
+/ip firewall address-list add list=spamhaus-drop address=204.187.160.0/19 comment="SBL697961"
+/ip firewall address-list add list=spamhaus-drop address=204.187.192.0/19 comment="SBL641809"
+/ip firewall address-list add list=spamhaus-drop address=204.187.224.0/20 comment="SBL641810"
+/ip firewall address-list add list=spamhaus-drop address=204.187.240.0/21 comment="SBL641811"
+/ip firewall address-list add list=spamhaus-drop address=204.187.248.0/22 comment="SBL697962"
+/ip firewall address-list add list=spamhaus-drop address=204.187.252.0/23 comment="SBL697960"
+/ip firewall address-list add list=spamhaus-drop address=204.194.16.0/22 comment="SBL668425"
+/ip firewall address-list add list=spamhaus-drop address=204.194.40.0/21 comment="SBL668426"
+/ip firewall address-list add list=spamhaus-drop address=204.194.48.0/21 comment="SBL692952"
+/ip firewall address-list add list=spamhaus-drop address=204.225.153.0/24 comment="SBL676741"
+/ip firewall address-list add list=spamhaus-drop address=204.225.226.0/23 comment="SBL676742"
+/ip firewall address-list add list=spamhaus-drop address=204.227.32.0/19 comment="SBL534264"
+/ip firewall address-list add list=spamhaus-drop address=204.232.0.0/18 comment="SBL103685"
+/ip firewall address-list add list=spamhaus-drop address=204.235.16.0/20 comment="SBL530321"
+/ip firewall address-list add list=spamhaus-drop address=204.235.240.0/24 comment="SBL678355"
+/ip firewall address-list add list=spamhaus-drop address=204.235.242.0/24 comment="SBL678356"
+/ip firewall address-list add list=spamhaus-drop address=204.235.252.0/24 comment="SBL678357"
+/ip firewall address-list add list=spamhaus-drop address=204.238.40.0/24 comment="SBL521519"
+/ip firewall address-list add list=spamhaus-drop address=204.238.121.0/24 comment="SBL698169"
+/ip firewall address-list add list=spamhaus-drop address=204.238.137.0/24 comment="SBL223547"
+/ip firewall address-list add list=spamhaus-drop address=204.238.170.0/24 comment="SBL217201"
+/ip firewall address-list add list=spamhaus-drop address=204.238.183.0/24 comment="SBL221024"
+/ip firewall address-list add list=spamhaus-drop address=204.239.132.0/23 comment="SBL622862"
+/ip firewall address-list add list=spamhaus-drop address=204.239.134.0/23 comment="SBL622869"
+/ip firewall address-list add list=spamhaus-drop address=204.239.200.0/23 comment="SBL622863"
+/ip firewall address-list add list=spamhaus-drop address=205.137.0.0/20 comment="SBL116418"
+/ip firewall address-list add list=spamhaus-drop address=205.142.40.0/22 comment="SBL693898"
+/ip firewall address-list add list=spamhaus-drop address=205.142.104.0/22 comment="SBL98307"
+/ip firewall address-list add list=spamhaus-drop address=205.142.136.0/22 comment="SBL693897"
+/ip firewall address-list add list=spamhaus-drop address=205.142.208.0/22 comment="SBL693896"
+/ip firewall address-list add list=spamhaus-drop address=205.144.0.0/20 comment="SBL96698"
+/ip firewall address-list add list=spamhaus-drop address=205.148.128.0/18 comment="SBL277040"
+/ip firewall address-list add list=spamhaus-drop address=205.151.128.0/19 comment="SBL180437"
+/ip firewall address-list add list=spamhaus-drop address=205.151.216.0/24 comment="SBL521481"
+/ip firewall address-list add list=spamhaus-drop address=205.153.132.0/22 comment="SBL693895"
+/ip firewall address-list add list=spamhaus-drop address=205.153.160.0/22 comment="SBL693894"
+/ip firewall address-list add list=spamhaus-drop address=205.159.26.0/24 comment="SBL676743"
+/ip firewall address-list add list=spamhaus-drop address=205.159.174.0/24 comment="SBL221762"
+/ip firewall address-list add list=spamhaus-drop address=205.159.201.0/24 comment="SBL521489"
+/ip firewall address-list add list=spamhaus-drop address=205.159.241.0/24 comment="SBL521490"
+/ip firewall address-list add list=spamhaus-drop address=205.166.77.0/24 comment="SBL219931"
+/ip firewall address-list add list=spamhaus-drop address=205.166.84.0/24 comment="SBL210098"
+/ip firewall address-list add list=spamhaus-drop address=205.166.87.0/24 comment="SBL522824"
+/ip firewall address-list add list=spamhaus-drop address=205.166.130.0/24 comment="SBL221342"
+/ip firewall address-list add list=spamhaus-drop address=205.166.154.0/24 comment="SBL676744"
+/ip firewall address-list add list=spamhaus-drop address=205.166.168.0/24 comment="SBL223549"
+/ip firewall address-list add list=spamhaus-drop address=205.166.183.0/24 comment="SBL521492"
+/ip firewall address-list add list=spamhaus-drop address=205.166.211.0/24 comment="SBL221761"
+/ip firewall address-list add list=spamhaus-drop address=205.172.140.0/22 comment="SBL698151"
+/ip firewall address-list add list=spamhaus-drop address=205.172.244.0/22 comment="SBL96743"
+/ip firewall address-list add list=spamhaus-drop address=205.175.160.0/19 comment="SBL104260"
+/ip firewall address-list add list=spamhaus-drop address=205.189.71.0/24 comment="SBL105802"
+/ip firewall address-list add list=spamhaus-drop address=205.189.72.0/23 comment="SBL105804"
+/ip firewall address-list add list=spamhaus-drop address=205.189.207.0/24 comment="SBL521478"
+/ip firewall address-list add list=spamhaus-drop address=205.196.28.0/22 comment="SBL96838"
+/ip firewall address-list add list=spamhaus-drop address=205.196.48.0/23 comment="SBL96840"
+/ip firewall address-list add list=spamhaus-drop address=205.196.51.0/24 comment="SBL96841"
+/ip firewall address-list add list=spamhaus-drop address=205.196.52.0/24 comment="SBL695088"
+/ip firewall address-list add list=spamhaus-drop address=205.196.53.0/24 comment="SBL695089"
+/ip firewall address-list add list=spamhaus-drop address=205.196.54.0/24 comment="SBL693893"
+/ip firewall address-list add list=spamhaus-drop address=205.196.55.0/24 comment="SBL695090"
+/ip firewall address-list add list=spamhaus-drop address=205.196.56.0/22 comment="SBL96843"
+/ip firewall address-list add list=spamhaus-drop address=205.196.60.0/23 comment="SBL96844"
+/ip firewall address-list add list=spamhaus-drop address=205.196.62.0/24 comment="SBL96845"
+/ip firewall address-list add list=spamhaus-drop address=205.196.67.0/24 comment="SBL96846"
+/ip firewall address-list add list=spamhaus-drop address=205.196.68.0/23 comment="SBL96847"
+/ip firewall address-list add list=spamhaus-drop address=205.196.71.0/24 comment="SBL96848"
+/ip firewall address-list add list=spamhaus-drop address=205.196.72.0/22 comment="SBL96849"
+/ip firewall address-list add list=spamhaus-drop address=205.196.76.0/24 comment="SBL96850"
+/ip firewall address-list add list=spamhaus-drop address=205.196.96.0/23 comment="SBL96851"
+/ip firewall address-list add list=spamhaus-drop address=205.196.99.0/24 comment="SBL96852"
+/ip firewall address-list add list=spamhaus-drop address=205.196.100.0/22 comment="SBL96853"
+/ip firewall address-list add list=spamhaus-drop address=205.196.104.0/21 comment="SBL96854"
+/ip firewall address-list add list=spamhaus-drop address=205.196.112.0/22 comment="SBL96855"
+/ip firewall address-list add list=spamhaus-drop address=205.196.116.0/24 comment="SBL96856"
+/ip firewall address-list add list=spamhaus-drop address=205.196.151.0/24 comment="SBL700958"
+/ip firewall address-list add list=spamhaus-drop address=205.196.152.0/24 comment="SBL700959"
+/ip firewall address-list add list=spamhaus-drop address=205.196.154.0/24 comment="SBL700960"
+/ip firewall address-list add list=spamhaus-drop address=205.196.157.0/24 comment="SBL700961"
+/ip firewall address-list add list=spamhaus-drop address=205.196.159.0/24 comment="SBL700962"
+/ip firewall address-list add list=spamhaus-drop address=205.196.164.0/24 comment="SBL96858"
+/ip firewall address-list add list=spamhaus-drop address=205.196.165.0/24 comment="SBL695094"
+/ip firewall address-list add list=spamhaus-drop address=205.196.192.0/21 comment="SBL96859"
+/ip firewall address-list add list=spamhaus-drop address=205.196.200.0/24 comment="SBL96860"
+/ip firewall address-list add list=spamhaus-drop address=205.203.0.0/19 comment="SBL104616"
+/ip firewall address-list add list=spamhaus-drop address=205.203.224.0/19 comment="SBL104251"
+/ip firewall address-list add list=spamhaus-drop address=205.207.75.0/24 comment="SBL96903"
+/ip firewall address-list add list=spamhaus-drop address=205.207.134.0/24 comment="SBL210088"
+/ip firewall address-list add list=spamhaus-drop address=205.210.29.0/24 comment="SBL521480"
+/ip firewall address-list add list=spamhaus-drop address=205.210.107.0/24 comment="SBL210089"
+/ip firewall address-list add list=spamhaus-drop address=205.210.139.0/24 comment="SBL212767"
+/ip firewall address-list add list=spamhaus-drop address=205.210.171.0/24 comment="SBL243632"
+/ip firewall address-list add list=spamhaus-drop address=205.210.172.0/22 comment="SBL243633"
+/ip firewall address-list add list=spamhaus-drop address=205.210.249.0/24 comment="SBL521482"
+/ip firewall address-list add list=spamhaus-drop address=205.211.172.0/24 comment="SBL521483"
+/ip firewall address-list add list=spamhaus-drop address=205.211.179.0/24 comment="SBL521484"
+/ip firewall address-list add list=spamhaus-drop address=205.214.96.0/19 comment="SBL104252"
+/ip firewall address-list add list=spamhaus-drop address=205.214.128.0/19 comment="SBL104253"
+/ip firewall address-list add list=spamhaus-drop address=205.215.236.0/22 comment="SBL634281"
+/ip firewall address-list add list=spamhaus-drop address=205.233.156.0/24 comment="SBL521486"
+/ip firewall address-list add list=spamhaus-drop address=205.233.220.0/24 comment="SBL521487"
+/ip firewall address-list add list=spamhaus-drop address=205.233.224.0/20 comment="SBL156985"
+/ip firewall address-list add list=spamhaus-drop address=205.236.18.0/24 comment="SBL521488"
+/ip firewall address-list add list=spamhaus-drop address=205.236.185.0/24 comment="SBL210091"
+/ip firewall address-list add list=spamhaus-drop address=205.236.189.0/24 comment="SBL9442"
+/ip firewall address-list add list=spamhaus-drop address=205.237.8.0/24 comment="SBL625051"
+/ip firewall address-list add list=spamhaus-drop address=205.237.10.0/23 comment="SBL625052"
+/ip firewall address-list add list=spamhaus-drop address=205.237.12.0/22 comment="SBL625053"
+/ip firewall address-list add list=spamhaus-drop address=205.237.16.0/22 comment="SBL624902"
+/ip firewall address-list add list=spamhaus-drop address=206.41.128.0/20 comment="SBL502936"
+/ip firewall address-list add list=spamhaus-drop address=206.41.160.0/19 comment="SBL209495"
+/ip firewall address-list add list=spamhaus-drop address=206.51.29.0/24 comment="SBL210090"
+/ip firewall address-list add list=spamhaus-drop address=206.80.224.0/21 comment="SBL698152"
+/ip firewall address-list add list=spamhaus-drop address=206.83.128.0/21 comment="SBL693892"
+/ip firewall address-list add list=spamhaus-drop address=206.121.28.0/22 comment="SBL673043"
+/ip firewall address-list add list=spamhaus-drop address=206.121.32.0/23 comment="SBL673044"
+/ip firewall address-list add list=spamhaus-drop address=206.123.128.0/19 comment="SBL692931"
+/ip firewall address-list add list=spamhaus-drop address=206.123.145.0/24 comment="SBL679708"
+/ip firewall address-list add list=spamhaus-drop address=206.123.156.0/24 comment="SBL692905"
+/ip firewall address-list add list=spamhaus-drop address=206.125.16.0/20 comment="SBL503526"
+/ip firewall address-list add list=spamhaus-drop address=206.130.180.0/24 comment="SBL96905"
+/ip firewall address-list add list=spamhaus-drop address=206.130.188.0/24 comment="SBL212986"
+/ip firewall address-list add list=spamhaus-drop address=206.130.237.0/24 comment="SBL96904"
+/ip firewall address-list add list=spamhaus-drop address=206.130.240.0/24 comment="SBL96902"
+/ip firewall address-list add list=spamhaus-drop address=206.135.228.0/22 comment="SBL698920"
+/ip firewall address-list add list=spamhaus-drop address=206.135.252.0/22 comment="SBL698918"
+/ip firewall address-list add list=spamhaus-drop address=206.136.208.0/20 comment="SBL623102"
+/ip firewall address-list add list=spamhaus-drop address=206.143.128.0/17 comment="SBL226353"
+/ip firewall address-list add list=spamhaus-drop address=206.170.48.0/21 comment="SBL624903"
+/ip firewall address-list add list=spamhaus-drop address=206.170.56.0/22 comment="SBL624904"
+/ip firewall address-list add list=spamhaus-drop address=206.183.160.0/21 comment="SBL613559"
+/ip firewall address-list add list=spamhaus-drop address=206.197.77.0/24 comment="SBL221760"
+/ip firewall address-list add list=spamhaus-drop address=206.197.166.0/24 comment="SBL676746"
+/ip firewall address-list add list=spamhaus-drop address=206.197.171.0/24 comment="SBL693891"
+/ip firewall address-list add list=spamhaus-drop address=206.197.226.0/24 comment="SBL693890"
+/ip firewall address-list add list=spamhaus-drop address=206.209.48.0/20 comment="SBL504465"
+/ip firewall address-list add list=spamhaus-drop address=206.209.80.0/20 comment="SBL156986"
+/ip firewall address-list add list=spamhaus-drop address=206.209.192.0/20 comment="SBL530334"
+/ip firewall address-list add list=spamhaus-drop address=206.220.132.0/22 comment="SBL701205"
+/ip firewall address-list add list=spamhaus-drop address=206.221.0.0/20 comment="SBL530332"
+/ip firewall address-list add list=spamhaus-drop address=206.221.96.0/20 comment="SBL530331"
+/ip firewall address-list add list=spamhaus-drop address=206.221.192.0/20 comment="SBL530328"
+/ip firewall address-list add list=spamhaus-drop address=206.224.160.0/19 comment="SBL96697"
+/ip firewall address-list add list=spamhaus-drop address=206.225.64.0/22 comment="SBL693887"
+/ip firewall address-list add list=spamhaus-drop address=206.226.0.0/19 comment="SBL177387"
+/ip firewall address-list add list=spamhaus-drop address=206.226.32.0/19 comment="SBL177459"
+/ip firewall address-list add list=spamhaus-drop address=206.251.50.0/24 comment="SBL695859"
+/ip firewall address-list add list=spamhaus-drop address=206.251.56.0/22 comment="SBL689940"
+/ip firewall address-list add list=spamhaus-drop address=207.22.192.0/18 comment="SBL107317"
+/ip firewall address-list add list=spamhaus-drop address=207.45.56.0/21 comment="SBL96864"
+/ip firewall address-list add list=spamhaus-drop address=207.45.96.0/21 comment="SBL698153"
+/ip firewall address-list add list=spamhaus-drop address=207.45.104.0/21 comment="SBL693886"
+/ip firewall address-list add list=spamhaus-drop address=207.45.224.0/20 comment="SBL89255"
+/ip firewall address-list add list=spamhaus-drop address=207.70.192.0/19 comment="SBL641800"
+/ip firewall address-list add list=spamhaus-drop address=207.105.108.0/22 comment="SBL624906"
+/ip firewall address-list add list=spamhaus-drop address=207.110.64.0/18 comment="SBL177484"
+/ip firewall address-list add list=spamhaus-drop address=207.183.64.0/19 comment="SBL502907"
+/ip firewall address-list add list=spamhaus-drop address=207.183.96.0/20 comment="SBL387691"
+/ip firewall address-list add list=spamhaus-drop address=207.183.192.0/19 comment="SBL104254"
+/ip firewall address-list add list=spamhaus-drop address=207.228.200.0/22 comment="SBL678358"
+/ip firewall address-list add list=spamhaus-drop address=207.244.0.0/18 comment="SBL502898"
+/ip firewall address-list add list=spamhaus-drop address=207.252.136.0/21 comment="SBL642247"
+/ip firewall address-list add list=spamhaus-drop address=208.75.88.0/22 comment="SBL294938"
+/ip firewall address-list add list=spamhaus-drop address=208.90.32.0/21 comment="SBL294939"
+/ip firewall address-list add list=spamhaus-drop address=208.98.64.0/18 comment="SBL642249"
+/ip firewall address-list add list=spamhaus-drop address=208.187.240.0/22 comment="SBL642250"
+/ip firewall address-list add list=spamhaus-drop address=208.217.32.0/20 comment="SBL623103"
+/ip firewall address-list add list=spamhaus-drop address=209.17.192.0/19 comment="SBL502942"
+/ip firewall address-list add list=spamhaus-drop address=209.50.160.0/19 comment="SBL692221"
+/ip firewall address-list add list=spamhaus-drop address=209.66.0.0/18 comment="SBL502941"
+/ip firewall address-list add list=spamhaus-drop address=209.66.128.0/19 comment="SBL180438"
+/ip firewall address-list add list=spamhaus-drop address=209.79.220.0/22 comment="SBL624912"
+/ip firewall address-list add list=spamhaus-drop address=209.95.64.0/19 comment="SBL502940"
+/ip firewall address-list add list=spamhaus-drop address=209.95.192.0/19 comment="SBL107139"
+/ip firewall address-list add list=spamhaus-drop address=209.99.184.0/21 comment="SBL697040"
+/ip firewall address-list add list=spamhaus-drop address=209.120.205.0/24 comment="SBL630035"
+/ip firewall address-list add list=spamhaus-drop address=209.126.88.0/22 comment="SBL697885"
+/ip firewall address-list add list=spamhaus-drop address=209.148.16.0/20 comment="SBL502902"
+/ip firewall address-list add list=spamhaus-drop address=209.159.128.0/20 comment="SBL294940"
+/ip firewall address-list add list=spamhaus-drop address=209.161.64.0/19 comment="SBL502939"
+/ip firewall address-list add list=spamhaus-drop address=209.182.64.0/19 comment="SBL104261"
+/ip firewall address-list add list=spamhaus-drop address=209.186.20.0/22 comment="SBL623895"
+/ip firewall address-list add list=spamhaus-drop address=209.186.24.0/21 comment="SBL623894"
+/ip firewall address-list add list=spamhaus-drop address=209.186.224.0/21 comment="SBL623903"
+/ip firewall address-list add list=spamhaus-drop address=209.186.232.0/22 comment="SBL623904"
+/ip firewall address-list add list=spamhaus-drop address=209.186.236.0/24 comment="SBL623905"
+/ip firewall address-list add list=spamhaus-drop address=209.233.156.0/22 comment="SBL645263"
+/ip firewall address-list add list=spamhaus-drop address=210.56.48.0/21 comment="SBL669376"
+/ip firewall address-list add list=spamhaus-drop address=210.57.128.0/18 comment="SBL233459"
+/ip firewall address-list add list=spamhaus-drop address=210.87.69.0/24 comment="SBL698605"
+/ip firewall address-list add list=spamhaus-drop address=211.102.0.0/17 comment="SBL677403"
+/ip firewall address-list add list=spamhaus-drop address=211.102.136.0/22 comment="SBL696215"
+/ip firewall address-list add list=spamhaus-drop address=211.102.140.0/22 comment="SBL696216"
+/ip firewall address-list add list=spamhaus-drop address=212.68.164.0/22 comment="SBL693284"
+/ip firewall address-list add list=spamhaus-drop address=212.237.152.0/21 comment="SBL594332"
+/ip firewall address-list add list=spamhaus-drop address=213.5.130.0/24 comment="SBL691331"
+/ip firewall address-list add list=spamhaus-drop address=213.176.24.0/22 comment="SBL699429"
+/ip firewall address-list add list=spamhaus-drop address=213.177.179.0/24 comment="SBL691432"
+/ip firewall address-list add list=spamhaus-drop address=213.209.159.0/24 comment="SBL691429"
+/ip firewall address-list add list=spamhaus-drop address=216.7.96.0/20 comment="SBL682309"
+/ip firewall address-list add list=spamhaus-drop address=216.9.224.0/22 comment="SBL677075"
+/ip firewall address-list add list=spamhaus-drop address=216.26.224.0/19 comment="SBL692222"
+/ip firewall address-list add list=spamhaus-drop address=216.63.240.0/22 comment="SBL624913"
+/ip firewall address-list add list=spamhaus-drop address=216.93.48.0/21 comment="SBL697971"
+/ip firewall address-list add list=spamhaus-drop address=216.93.96.0/19 comment="SBL641801"
+/ip firewall address-list add list=spamhaus-drop address=216.137.144.0/20 comment="SBL530314"
+/ip firewall address-list add list=spamhaus-drop address=216.179.128.0/17 comment="SBL103083"
+/ip firewall address-list add list=spamhaus-drop address=216.189.29.0/24 comment="SBL693269"
+/ip firewall address-list add list=spamhaus-drop address=216.238.36.0/22 comment="SBL699893"
+/ip firewall address-list add list=spamhaus-drop address=216.250.16.0/20 comment="SBL530358"
+/ip firewall address-list add list=spamhaus-drop address=217.60.77.0/24 comment="SBL700377"
+/ip firewall address-list add list=spamhaus-drop address=217.60.102.0/24 comment="SBL699566"
+/ip firewall address-list add list=spamhaus-drop address=217.60.103.0/24 comment="SBL699567"
+/ip firewall address-list add list=spamhaus-drop address=217.60.195.0/24 comment="SBL697968"
+/ip firewall address-list add list=spamhaus-drop address=217.60.197.0/24 comment="SBL700885"
+/ip firewall address-list add list=spamhaus-drop address=217.60.199.0/24 comment="SBL695849"
+/ip firewall address-list add list=spamhaus-drop address=217.60.241.0/24 comment="SBL697916"
+/ip firewall address-list add list=spamhaus-drop address=217.60.250.0/24 comment="SBL694808"
+/ip firewall address-list add list=spamhaus-drop address=217.69.174.0/24 comment="SBL701127"
+/ip firewall address-list add list=spamhaus-drop address=218.99.0.0/16 comment="SBL675600"
+/ip firewall address-list add list=spamhaus-drop address=221.128.128.0/17 comment="SBL677746"
+/ip firewall address-list add list=spamhaus-drop address=222.123.0.0/16 comment="SBL695320"
+/ip firewall address-list add list=spamhaus-drop address=223.26.48.0/20 comment="SBL656504"
+/ip firewall address-list add list=spamhaus-drop address=223.29.226.0/24 comment="SBL683017"
+/ip firewall address-list add list=spamhaus-drop address=223.155.16.0/24 comment="SBL656595"
+/ip firewall address-list add list=spamhaus-drop address=223.169.0.0/16 comment="SBL208009"
+/ip firewall address-list add list=spamhaus-drop address=223.254.0.0/16 comment="SBL212803"
