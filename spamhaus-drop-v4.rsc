@@ -235,7 +235,7 @@
 /ip firewall address-list add list=spamhaus-drop address=62.60.134.0/24 comment="SBL700391"
 /ip firewall address-list add list=spamhaus-drop address=62.60.135.0/24 comment="SBL689243"
 /ip firewall address-list add list=spamhaus-drop address=62.60.188.0/22 comment="SBL657458"
-/ip firewall address-list add list=spamhaus-drop address=62.60.226.0/24 comment="SBL671779,SBL697779"
+/ip firewall address-list add list=spamhaus-drop address=62.60.226.0/24 comment="SBL697779,SBL671779"
 /ip firewall address-list add list=spamhaus-drop address=62.204.41.0/24 comment="SBL690073"
 /ip firewall address-list add list=spamhaus-drop address=63.80.8.0/22 comment="SBL623896"
 /ip firewall address-list add list=spamhaus-drop address=64.15.0.0/20 comment="SBL530365"
