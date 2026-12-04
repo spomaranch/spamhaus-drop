@@ -1,4 +1,4 @@
-# Spamhaus DROP (IPv4) converted for RouterOS - 1757 entries
+# Spamhaus DROP (IPv4) converted for RouterOS - 1758 entries
 /ip firewall address-list remove [find list=spamhaus-drop]
 /ip firewall address-list add list=spamhaus-drop address=1.10.16.0/20 comment="SBL256894"
 /ip firewall address-list add list=spamhaus-drop address=1.19.0.0/16 comment="SBL434604"
@@ -1338,6 +1338,8 @@
 /ip firewall address-list add list=spamhaus-drop address=199.84.56.0/22 comment="SBL210092"
 /ip firewall address-list add list=spamhaus-drop address=199.84.60.0/24 comment="SBL210093"
 /ip firewall address-list add list=spamhaus-drop address=199.84.64.0/19 comment="SBL96702"
+/ip firewall address-list add list=spamhaus-drop address=199.84.184.0/21 comment="SBL701668"
+/ip firewall address-list add list=spamhaus-drop address=199.84.192.0/20 comment="SBL701669"
 /ip firewall address-list add list=spamhaus-drop address=199.84.216.0/21 comment="SBL698149"
 /ip firewall address-list add list=spamhaus-drop address=199.84.224.0/21 comment="SBL698150"
 /ip firewall address-list add list=spamhaus-drop address=199.88.251.0/24 comment="SBL520065"
@@ -1516,7 +1518,6 @@
 /ip firewall address-list add list=spamhaus-drop address=204.130.134.0/24 comment="SBL693903"
 /ip firewall address-list add list=spamhaus-drop address=204.130.195.0/24 comment="SBL521501"
 /ip firewall address-list add list=spamhaus-drop address=204.140.104.0/21 comment="SBL624894"
-/ip firewall address-list add list=spamhaus-drop address=204.140.112.0/21 comment="SBL624895"
 /ip firewall address-list add list=spamhaus-drop address=204.140.120.0/22 comment="SBL624896"
 /ip firewall address-list add list=spamhaus-drop address=204.146.240.0/20 comment="SBL623101"
 /ip firewall address-list add list=spamhaus-drop address=204.147.64.0/21 comment="SBL287254"
