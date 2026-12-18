@@ -1,4 +1,4 @@
-# Spamhaus DROP (IPv6) converted for RouterOS - 90 entries
+# Spamhaus DROP (IPv6) converted for RouterOS - 91 entries
 /ipv6 firewall address-list remove [find list=spamhaus-drop]
 /ipv6 firewall address-list add list=spamhaus-drop address=2001:678:254::/48 comment="SBL697648"
 /ipv6 firewall address-list add list=spamhaus-drop address=2001:678:6c0::/48 comment="SBL624855"
@@ -66,6 +66,7 @@
 /ipv6 firewall address-list add list=spamhaus-drop address=2a0d:e7c7:ffff::/48 comment="SBL494346"
 /ipv6 firewall address-list add list=spamhaus-drop address=2a0e:b107:1a10::/44 comment="SBL647147"
 /ipv6 firewall address-list add list=spamhaus-drop address=2a0f:1580::/32 comment="SBL692425"
+/ipv6 firewall address-list add list=spamhaus-drop address=2a0f:8a40::/29 comment="SBL642218"
 /ipv6 firewall address-list add list=spamhaus-drop address=2a10:2f01:215::/48 comment="SBL647148"
 /ipv6 firewall address-list add list=spamhaus-drop address=2a10:9700::/29 comment="SBL635189"
 /ipv6 firewall address-list add list=spamhaus-drop address=2a11:2081::/32 comment="SBL689992"
